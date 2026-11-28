@@ -5312,11 +5312,12 @@ comedians:
     name: Matt McCarthy
     aliases: []
     tmdb_id: 2004307
-    youtube_channel_id: null
+    youtube_channel_id: UCxPOBnMX5H7LG3CuqIj65sA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 5 people named Matt McCarthy (2004307, 2267827, 4063371, 1580159, 3030006); picked 2004307'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: matt-mccusker
     name: Matt McCusker
     aliases: []
@@ -5349,19 +5350,21 @@ comedians:
     name: Matteo Lane
     aliases: []
     tmdb_id: 1722348
-    youtube_channel_id: null
+    youtube_channel_id: UCHtaXqDklDTydmwgLj5siMg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: matthew-broussard
     name: Matthew Broussard
     aliases: []
     tmdb_id: 3082799
-    youtube_channel_id: null
+    youtube_channel_id: UCXmGv-nIy80LINFCNzxz4_g
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Matthew Broussard (3082799, 238079); picked 3082799'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mau-nieto
     name: Mau Nieto
     aliases: []
@@ -5387,18 +5390,20 @@ comedians:
     name: Maz Jobrani
     aliases: []
     tmdb_id: 2252
-    youtube_channel_id: null
+    youtube_channel_id: UCwI6DzqXhYL-DTwPcOZ-WDQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: megan-gailey
     name: Megan Gailey
     aliases: []
     tmdb_id: 1736688
-    youtube_channel_id: null
+    youtube_channel_id: UC2bbcOVufcm--YYpM0KvGjA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mel-brooks
     name: Mel Brooks
     aliases: []
@@ -5417,13 +5422,14 @@ comedians:
     name: Melissa Villaseñor
     aliases: []
     tmdb_id: 1695631
-    youtube_channel_id: null
+    youtube_channel_id: UCU0r6EjxzvPKJCRktCZwu8A
     followed: false
     tracked: true
     flags:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mervyn-rozz
     name: Mervyn Rozz
     aliases: []
@@ -5439,6 +5445,8 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is MMA Che (UC8qJ5LhpoW1jeqx5yLAiC_w)'
+    youtube_attempted: '2026-11-28'
   - slug: michael-ian-black
     name: Michael Ian Black
     aliases: []
@@ -5457,37 +5465,41 @@ comedians:
     name: Michael Kosta
     aliases: []
     tmdb_id: 1681997
-    youtube_channel_id: null
+    youtube_channel_id: UCP-PAwRgTIYnhH8Yp760RqQ
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Michael Kosta (1681997, 2887151); picked 1681997'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: michael-mcintyre
     name: Michael McIntyre
     aliases: []
     tmdb_id: 77297
-    youtube_channel_id: null
+    youtube_channel_id: UCUFrBvQ96A-KeU6NgpemQXA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 7 people named Michael McIntyre (77297, 2404306, 1959734, 1815190, 3895012, 1815189, 4784610); picked 77297'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: michelle-buteau
     name: Michelle Buteau
     aliases: []
     tmdb_id: 1475128
-    youtube_channel_id: null
+    youtube_channel_id: UC2oajMKHu6EFXMyF3BRJqZQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: michelle-wolf
     name: Michelle Wolf
     aliases: []
     tmdb_id: 1710444
-    youtube_channel_id: null
+    youtube_channel_id: UCAgD0g88yjBGT9R-GRBglHA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Michelle Wolf (1710444, 5207173); picked 1710444'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mick-foley
     name: Mick Foley
     aliases: []
@@ -5513,10 +5525,11 @@ comedians:
     name: Mike Birbiglia
     aliases: []
     tmdb_id: 113373
-    youtube_channel_id: null
+    youtube_channel_id: UCbbU6V8nL2vtFBte7lPAm4A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mike-bubbins
     name: Mike Bubbins
     aliases: []
@@ -5535,10 +5548,11 @@ comedians:
     name: Mike Destefano
     aliases: []
     tmdb_id: 1237217
-    youtube_channel_id: null
+    youtube_channel_id: UCq58pvr8lP0SO13o6tvGMqA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mike-epps
     name: Mike Epps
     aliases: []
@@ -5557,10 +5571,11 @@ comedians:
     name: Mike Feeney
     aliases: []
     tmdb_id: 2726095
-    youtube_channel_id: null
+    youtube_channel_id: UCWXmlrnkUu-lspNajyfaUMA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mike-hanford
     name: Mike Hanford
     aliases: []
@@ -5572,10 +5587,11 @@ comedians:
     name: Mike Recine
     aliases: []
     tmdb_id: 3769417
-    youtube_channel_id: null
+    youtube_channel_id: UCa40acYtfg_nU5Dr6clPJng
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mike-rice
     name: Mike Rice
     aliases: []
@@ -5594,19 +5610,21 @@ comedians:
     name: Mike Vecchione
     aliases: []
     tmdb_id: 2081963
-    youtube_channel_id: null
+    youtube_channel_id: UCTOiBLeiJqYE8XaEyO8Ao8Q
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Mike Vecchione (2081963, 2829413); picked 2081963'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mike-yard
     name: Mike Yard
     aliases: []
     tmdb_id: 2247532
-    youtube_channel_id: null
+    youtube_channel_id: UCzjkYn9SB3cKKdCWNl5mflg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: miles-jupp
     name: Miles Jupp
     aliases: []
@@ -5625,11 +5643,12 @@ comedians:
     name: Milton Jones
     aliases: []
     tmdb_id: 1243624
-    youtube_channel_id: null
+    youtube_channel_id: UCCd487leVKVyKMwuAfGZXyw
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 4 people named Milton Jones (1243624, 5046499, 4104361, 6085302); picked 1243624'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: miranda-sings
     name: Miranda Sings
     aliases: []
@@ -5641,18 +5660,20 @@ comedians:
     name: Mitch Hedberg
     aliases: []
     tmdb_id: 59255
-    youtube_channel_id: null
+    youtube_channel_id: UCC4q7dezpC-qI1dfpyPICcw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mo-amer
     name: Mo Amer
     aliases: []
     tmdb_id: 1293978
-    youtube_channel_id: null
+    youtube_channel_id: UClGJSS1OKJw89jfZL7eyT-A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: mo-gilligan
     name: Mo Gilligan
     aliases: []
@@ -5685,10 +5706,11 @@ comedians:
     name: Moms Mabley
     aliases: []
     tmdb_id: 149094
-    youtube_channel_id: null
+    youtube_channel_id: UC5YA1tPhjoQs5ggRAJmK-1A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: monique
     name: Mo'Nique
     aliases: []
@@ -5700,6 +5722,8 @@ comedians:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is Monique Parent (UCgdUicXOtV5eqfuDSEVMRmA)'
+    youtube_attempted: '2026-11-28'
   - slug: morgan-jay
     name: Morgan Jay
     aliases: []
@@ -5711,11 +5735,12 @@ comedians:
     name: Morgan Murphy
     aliases: []
     tmdb_id: 210386
-    youtube_channel_id: null
+    youtube_channel_id: UCg5Spz3h0q7bSA6RfoMd2og
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 3 people named Morgan Murphy (210386, 4481237, 3589823); picked 210386'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: morgana-oreilly
     name: Morgana O'Reilly
     aliases: []
@@ -5727,10 +5752,11 @@ comedians:
     name: Mort Sahl
     aliases: []
     tmdb_id: 151937
-    youtube_channel_id: null
+    youtube_channel_id: UCpJO2w-kmkTCpIOsYWIgz6A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: moses-storm
     name: Moses Storm
     aliases: []
@@ -5742,10 +5768,11 @@ comedians:
     name: Moshe Kasher
     aliases: []
     tmdb_id: 491911
-    youtube_channel_id: null
+    youtube_channel_id: UCTkSg6-YQqbHMPMnaoJQQdA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-28'
   - slug: ms-pat
     name: Ms. Pat
     aliases: []
