@@ -5777,19 +5777,21 @@ comedians:
     name: Ms. Pat
     aliases: []
     tmdb_id: null
-    youtube_channel_id: null
+    youtube_channel_id: UCHOE0I7aoOUxVduPXoJh58w
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Ms. Patty (6201322)'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: myq-kaplan
     name: Myq Kaplan
     aliases: []
     tmdb_id: 1419927
-    youtube_channel_id: null
+    youtube_channel_id: UCyqrJXaKnwxKe1RGClfUsKw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: naomi-ekperigin
     name: Naomi Ekperigin
     aliases: []
@@ -5798,6 +5800,8 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is Couples Therapy Podcast (UCBMhZaDCebGNamziVMIHguw)'
+    youtube_attempted: '2026-11-29'
   - slug: natalia-valdebenito
     name: Natalia Valdebenito
     aliases: []
@@ -5816,10 +5820,11 @@ comedians:
     name: Natasha Leggero
     aliases: []
     tmdb_id: 1214835
-    youtube_channel_id: null
+    youtube_channel_id: UClgdcwt143fFmpRxTLRWrcQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: natasha-vaynblat
     name: Natasha Vaynblat
     aliases: []
@@ -5831,18 +5836,20 @@ comedians:
     name: Nate Bargatze
     aliases: []
     tmdb_id: 1337794
-    youtube_channel_id: null
+    youtube_channel_id: UC-mwdEvLrsxHBPJNYRrj96Q
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nate-craig
     name: Nate Craig
     aliases: []
     tmdb_id: 2637857
-    youtube_channel_id: null
+    youtube_channel_id: UC18yl4ktbEP4KArzHtp21mA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nate-jackson
     name: Nate Jackson
     aliases: []
@@ -5861,10 +5868,11 @@ comedians:
     name: Nathan Macintosh
     aliases: []
     tmdb_id: 4032471
-    youtube_channel_id: null
+    youtube_channel_id: UCbs4fXMjmtMeZ6KOe1WyZWQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: naveen-richard
     name: Naveen Richard
     aliases: []
@@ -5876,10 +5884,11 @@ comedians:
     name: Neal Brennan
     aliases: []
     tmdb_id: 57692
-    youtube_channel_id: null
+    youtube_channel_id: UChnbMXHvx7ttObiOWxaE9ow
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: neil-patrick-harris
     name: Neil Patrick Harris
     aliases: []
@@ -5912,10 +5921,11 @@ comedians:
     name: Nick Kroll
     aliases: []
     tmdb_id: 208519
-    youtube_channel_id: null
+    youtube_channel_id: UCKyvuK5q_T4e56GnUMHavpg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nick-mullen
     name: Nick Mullen
     aliases: []
@@ -5934,19 +5944,21 @@ comedians:
     name: Nick Swardson
     aliases: []
     tmdb_id: 32907
-    youtube_channel_id: null
+    youtube_channel_id: UCIQMAWNshNRHQwH6vIgyB5A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nick-thune
     name: Nick Thune
     aliases: []
     tmdb_id: 216147
-    youtube_channel_id: null
+    youtube_channel_id: UCKQEmZ6p6slj21uAlr2Yicg
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Nick Thune (216147, 3734527); picked 216147'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nick-whitmer
     name: Nick Whitmer
     aliases: []
@@ -5979,19 +5991,21 @@ comedians:
     name: Nikki Glaser
     aliases: []
     tmdb_id: 552243
-    youtube_channel_id: null
+    youtube_channel_id: UC3p-te_5-ADh9o76RxCbqew
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nimesh-patel
     name: Nimesh Patel
     aliases: []
     tmdb_id: 2240822
-    youtube_channel_id: null
+    youtube_channel_id: UCfcCtDUBliTW2mLqzJWuHDw
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 4 people named Nimesh Patel (2240822, 5373352, 5316321, 5796711); picked 2240822'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: nina-conti
     name: Nina Conti
     aliases: []
@@ -6031,18 +6045,20 @@ comedians:
     name: Nore Davis
     aliases: []
     tmdb_id: 2056594
-    youtube_channel_id: null
+    youtube_channel_id: UCZH4DSUrOQh55CdSKg0dhEg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: norm-macdonald
     name: Norm MacDonald
     aliases: []
     tmdb_id: 77075
-    youtube_channel_id: null
+    youtube_channel_id: UCWiHJYoHWyO56dlo_vjTleA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: oates
     name: Oates
     aliases: []
@@ -6096,10 +6112,11 @@ comedians:
     name: Pablo Francisco
     aliases: []
     tmdb_id: 87587
-    youtube_channel_id: null
+    youtube_channel_id: UCA-qkg31U6TWu6bnhCfrcqw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: papp-johnson
     name: Papp Johnson
     aliases: []
@@ -6111,11 +6128,12 @@ comedians:
     name: Pat Regan
     aliases: []
     tmdb_id: 2166900
-    youtube_channel_id: null
+    youtube_channel_id: UC1HaDuhDUyDHyKRzTaOYhGQ
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 4 people named Pat Regan (2166900, 4702055, 978297, 5538625); picked 2166900'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: patrice-oneal
     name: Patrice O'Neal
     aliases: []
@@ -6124,6 +6142,8 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_review: "youtube: no exact channel; closest is Patrice O'Neal - Topic (UC89U4mXuBUZ_6p58FgdaEkg)"
+    youtube_attempted: '2026-11-29'
   - slug: patrick-hastie
     name: Patrick Hastie
     aliases: []
@@ -6135,10 +6155,11 @@ comedians:
     name: Patton Oswalt
     aliases: []
     tmdb_id: 10872
-    youtube_channel_id: null
+    youtube_channel_id: UCgIcbuW3wHPTXkA_bQnnt3w
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: paul-chowdhry
     name: Paul Chowdhry
     aliases: []
@@ -6157,10 +6178,11 @@ comedians:
     name: Paul F. Tompkins
     aliases: []
     tmdb_id: 1219029
-    youtube_channel_id: null
+    youtube_channel_id: UCAMwpk9T71UBkyVOx73EDgg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: paul-foot
     name: Paul Foot
     aliases: []
@@ -6172,11 +6194,12 @@ comedians:
     name: Paul Mooney
     aliases: []
     tmdb_id: 81149
-    youtube_channel_id: null
+    youtube_channel_id: UC8IQqbcS5qFQdnI3Nym-Gqg
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 5 people named Paul Mooney (81149, 5352650, 6190990, 1919774, 2523413); picked 81149'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: paul-reiser
     name: Paul Reiser
     aliases: []
@@ -6188,11 +6211,12 @@ comedians:
     name: Paul Rodriguez
     aliases: []
     tmdb_id: 55259
-    youtube_channel_id: null
+    youtube_channel_id: UCOQVqG3fHwD7J5r2jUxZ8Xw
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 9 people named Paul Rodriguez (1246581, 55259, 1498779, 2846342, 2208327, 4551884, 3411618, 3373716, 6287529); picked 55259'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: paul-virzi
     name: Paul Virzi
     aliases: []
@@ -6204,10 +6228,11 @@ comedians:
     name: Paula Poundstone
     aliases: []
     tmdb_id: 196502
-    youtube_channel_id: null
+    youtube_channel_id: UCYAL04cUlAgQEl_9QBKKpRw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: pauly-shore
     name: Pauly Shore
     aliases: []
@@ -6226,19 +6251,21 @@ comedians:
     name: Pete Davidson
     aliases: []
     tmdb_id: 1427948
-    youtube_channel_id: null
+    youtube_channel_id: UCJY79qlBB6IebRkIUWJqC5A
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: pete-holmes
     name: Pete Holmes
     aliases: []
     tmdb_id: 1177838
-    youtube_channel_id: null
+    youtube_channel_id: UCawXRnfJ0RB_vZtxecZeMvA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 5 people named Pete Holmes (1177838, 4061023, 1180816, 2732550, 4891575); picked 1177838'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-29'
   - slug: peter-kay
     name: Peter Kay
     aliases: []

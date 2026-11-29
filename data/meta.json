@@ -1,30 +1,30 @@
 {
   "counts": {
-    "candidates_pending": 724,
+    "candidates_pending": 729,
     "comedians_tracked": 387,
-    "created_this_run": 1,
-    "merged_this_run": 156,
-    "rejected_by_rules_this_run": 3063,
+    "created_this_run": 0,
+    "merged_this_run": 155,
+    "rejected_by_rules_this_run": 3336,
     "released": 2075,
     "specials": 2081,
     "upcoming": 6
   },
-  "last_run": "2026-11-28T17:41:11+00:00",
+  "last_run": "2026-11-29T18:00:54+00:00",
   "mode": "nightly",
   "sources": {
     "news": {
       "status": "disabled"
     },
     "resolve": {
-      "needs_review": 138,
+      "needs_review": 140,
       "tmdb": 0,
       "tmdb_tried": 0,
       "youtube": 23,
       "youtube_tried": 25
     },
     "tmdb": {
-      "items": 59,
-      "seconds": 39.5,
+      "items": 57,
+      "seconds": 31.5,
       "status": "ok",
       "warnings": [
         "tmdb: movie 1171765: HTTP 404 for https://api.themoviedb.org/3/movie/1171765: {\"success\":false,\"status_code\":34,\"status_message\":\"The resource you requested could not be found.\"}"
@@ -35,17 +35,17 @@
     },
     "wikipedia": {
       "items": 105,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "status": "ok"
     },
     "youtube_feeds": {
-      "items": 3030,
-      "seconds": 38.7,
+      "items": 3297,
+      "seconds": 39.9,
       "status": "ok"
     },
     "youtube_search": {
-      "items": 46,
-      "seconds": 1.1,
+      "items": 50,
+      "seconds": 1.2,
       "status": "ok"
     }
   }
