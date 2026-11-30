@@ -16,6 +16,8 @@ from . import Context, SourceSkipped, make_candidate
 API = "https://api.themoviedb.org/3"
 COMEDY_GENRE = 35
 DOCUMENTARY_GENRE = 99
+ANIMATION_GENRE = 16
+FAMILY_GENRE = 10751
 SELF_CHARACTER = re.compile(r"^\s*(self|him\s*self|her\s*self|them\s*selves|themselves|himself|herself|narrator, self)\b", re.I)
 KIND = {"flatrate": "subscription", "free": "free", "ads": "ads"}
 
@@ -85,23 +87,24 @@ def collect(ctx: Context) -> list[dict]:
             page += 1
 
     if cfg.get("person_credits", True):
-        for slug, person in _tracked_people(ctx):
+        known = {k.split(":", 1)[1] for k in ctx.known_ids if k.startswith("tmdb:")}
+        for slug, person, name in _tracked_people(ctx):
+            full = slug in ctx.tmdb_history        # first look at this comedian: whole career
             try:
                 credits = _get(ctx, f"/person/{person}/movie_credits")
             except Exception as e:  # one bad person shouldn't stop the run
                 ctx.warn(f"tmdb: credits for {slug}: {e}")
                 continue
             for m in credits.get("cast", []):
+                flags = credit_flags(m, name)
+                if flags is None:
+                    continue
                 d = parse_iso_date(m.get("release_date"))
-                genres = m.get("genre_ids") or []
-                is_self = bool(SELF_CHARACTER.match(m.get("character") or ""))
-                # Specials are usually filed as Comedy, but plenty have no genre at all.
-                if genres and COMEDY_GENRE not in genres and not is_self:
+                if not full and d and not (start <= d <= end):
                     continue
-                if d and not (start <= d <= end):
-                    continue
-                movie_ids.setdefault(m["id"], set()).update(
-                    {"person_credit", f"credit_of:{slug}"} | ({"self_credit"} if is_self else set()))
+                if full and str(m["id"]) in known and not (d and start <= d <= end):
+                    continue                       # already in the database; nothing new to learn
+                movie_ids.setdefault(m["id"], set()).update({"person_credit", f"credit_of:{slug}"} | flags)
 
     out = []
     for mid, how in sorted(movie_ids.items()):
@@ -120,7 +123,35 @@ def collect(ctx: Context) -> list[dict]:
 def _tracked_people(ctx: Context):
     for c in ctx.comedians:
         if c.get("tracked") and c.get("tmdb_id"):
-            yield c["slug"], c["tmdb_id"]
+            yield c["slug"], c["tmdb_id"], c.get("name") or c["slug"]
+
+
+def names_in_title(title: str, name: str) -> bool:
+    t, n = f" {norm(title)} ", norm(name)
+    return bool(n) and (t.startswith(f" {n} ") or f" {n} " in t)
+
+
+def credit_flags(credit: dict, name: str) -> set[str] | None:
+    """Cheap filter on a person's credit list, before fetching details.
+
+    Keep a credit only if it could be their own special: the title names them, or they're
+    billed as themselves at the top. This drops their acting roles, cameos, roasts and
+    other people's shows without a details request each.
+    """
+    title = credit.get("title") or ""
+    genres = set(credit.get("genre_ids") or [])
+    if genres & {ANIMATION_GENRE, FAMILY_GENRE}:
+        return None
+    is_self = bool(SELF_CHARACTER.match(credit.get("character") or ""))
+    order = credit.get("order")
+    top = order is None or order == 0
+    named = names_in_title(title, name)
+    if not (named or (is_self and top)):
+        return None
+    if genres and COMEDY_GENRE not in genres and not (named and is_self):
+        return None
+    return ({"named_title"} if named else set()) | ({"self_credit"} if is_self else set()) | (
+        {"top_billed"} if top else set())
 
 
 def to_candidate(ctx: Context, m: dict, keyword_ids_: list[int], how: set[str]) -> dict | None:
@@ -130,25 +161,33 @@ def to_candidate(ctx: Context, m: dict, keyword_ids_: list[int], how: set[str]) 
     cast = sorted((m.get("credits") or {}).get("cast", []), key=lambda c: c.get("order", 99))
     cast_names = [c["name"] for c in cast]
 
-    performers, title = _performers_and_title(ctx, m.get("title") or "", cast_names)
-    known = bool(performers)
+    credited = [x.split(":", 1)[1] for x in sorted(how) if x.startswith("credit_of:")]
     evidence = [e for e in evidence if not e.startswith("credit_of:")]
     if "person_credit" in how and "keyword" not in evidence:
-        # A tracked comic's credit that TMDB didn't tag stand-up: keep it if it's shaped like a special.
+        # A tracked comic's credit that TMDB didn't tag stand-up. Decide from the details.
         rt = m.get("runtime") or 0
         genres = {g.get("id") for g in m.get("genres") or []}
-        if not 20 <= rt <= 100 or DOCUMENTARY_GENRE in genres:
+        if not 20 <= rt <= 100 or genres & {ANIMATION_GENRE, FAMILY_GENRE}:
             return None
-        plays_self = "self_credit" in how
-        named_title = known and ":" in (m.get("title") or "")
-        if not (plays_self or named_title):
+        names = [ctx.index.names.get(sl, sl) for sl in credited]
+        named = any(names_in_title(m.get("title") or "", n) for n in names)
+        is_self = "self_credit" in how
+        top_name = cast_names[0] if cast_names else None
+        top = top_name is None or any(norm(top_name) == norm(n) for n in names)
+        if DOCUMENTARY_GENRE in genres and not (named and is_self):
             return None
-        evidence.append("special_shaped_title" if named_title else "plays_self")
-        # Solo: they're the top-billed (or only) cast member.
-        credited = {x.split(":", 1)[1] for x in how if x.startswith("credit_of:")}
-        top = cast[0]["name"] if cast else None
-        if len(cast) <= 3 and (not top or any(ctx.index.lookup(top) == s for s in credited) or len(cast) == 1):
-            evidence.append("solo_credit")
+        solo = top and (len(cast) <= 6 or named)
+        if named and (is_self or top) and solo:
+            evidence += ["special_shaped_title", "solo_credit"]
+        elif is_self and solo and len(cast) <= 4:
+            evidence += ["plays_self", "solo_credit"]
+        elif named:
+            evidence.append("special_shaped_title")       # review: names them, but others are billed above
+        else:
+            return None
+        performers, title = names[:1], _strip_name(m.get("title") or "", names[:1])
+    else:
+        performers, title = _performers_and_title(ctx, m.get("title") or "", cast_names)
 
     release = _us_release(m, region) or m.get("release_date") or None
     platforms = []
@@ -175,6 +214,14 @@ def to_candidate(ctx: Context, m: dict, keyword_ids_: list[int], how: set[str]) 
         showcase=showcase,
         trusted=True,
     )
+
+
+def _strip_name(raw: str, names: list[str]) -> str:
+    for n in names:
+        if norm(raw).startswith(norm(n) + " "):
+            rest = raw[len(n):].strip(" :-–—")
+            return rest or raw
+    return raw
 
 
 def _performers_and_title(ctx: Context, raw: str, cast_names: list[str]) -> tuple[list[str], str]:

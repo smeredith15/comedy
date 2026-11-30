@@ -152,3 +152,58 @@ def test_rejections_are_logged_but_youtube_noise_is_not(state, config):
           "evidence": ["short"], "ids": {}, "platforms": []}
     pipeline.process(state, config, [tm, yt], TODAY)
     assert list(state.rejected) == [tm["id"]]
+
+
+def test_credit_filter_keeps_only_their_own_specials():
+    from specials.sources.tmdb import credit_flags
+    me = "Bob Sample"
+    assert credit_flags({"title": "Bob Sample: That Ain't Right", "character": "Himself", "order": 0,
+                         "genre_ids": [35]}, me) == {"named_title", "self_credit", "top_billed"}
+    assert credit_flags({"title": "Zero to Sixty", "character": "Self", "order": 0, "genre_ids": [35]}, me)
+    assert credit_flags({"title": "Madagascar 3: Europe's Most Wanted", "character": "Marty", "order": 1,
+                         "genre_ids": [16, 35]}, me) is None                       # an acting role
+    assert credit_flags({"title": "Comedy Central Roast of Somebody", "character": "Himself", "order": 4,
+                         "genre_ids": [35]}, me) is None                           # someone else's show
+    assert credit_flags({"title": "Dickie Roberts: Former Child Star", "character": "Sidney", "order": 0,
+                         "genre_ids": [35]}, me) is None                           # top-billed, but acting
+
+
+def test_add_comedians_by_hand_and_by_issue(state):
+    from ruamel.yaml.comments import CommentedMap
+    state.comedians.append(CommentedMap({"name": "Elon Sample"}))            # hand-edited `- name:` line
+    state.comedians.append(comedians.new_comedian("Ron Example", tracked=False))  # found by a collector
+    assert comedians.normalize(state) == 1
+    assert state.comedian("elon-sample")["tracked"] is True
+    slug, status = comedians.add(state, "Ron Example")
+    assert (slug, status) == ("ron-example", "now tracked")
+    assert comedians.add(state, "Christian Placeholder", youtube="https://youtube.com/@cplace",
+                         tmdb="https://www.themoviedb.org/person/4242-christian")[1] == "added"
+    c = state.comedian("christian-placeholder")
+    assert c["youtube_handle"] == "@cplace" and c["tmdb_id"] == 4242
+
+    body = "### Comedians\n\nAnn One\nBen Two\n- Cy Three\n\n### YouTube channel (optional)\n\n_No response_"
+    http = FakeHttp({"/repos/me/repo/issues": [{"number": 9, "url": "https://api.github.com/repos/me/repo/issues/9",
+                                                "body": body}]})
+    assert review.apply_add_requests(http, "tok", "me/repo", state) == 3
+    assert all(state.comedian(s)["tracked"] for s in ("ann-one", "ben-two", "cy-three"))
+    assert http.calls[-1][2]["state"] == "closed"
+
+
+def test_new_comedians_get_their_whole_career_checked(repo, config, state):
+    state.comedians.append(comedians.new_comedian("Bob Sample", tracked=True))
+    state.comedian("bob-sample")["tmdb_id"] = 31
+    old = tmdb_movie(301, "Bob Sample: That Ain't Right", ["Bob Sample"], 59, "2007-08-01", keyword=False)
+    old["genres"] = [{"id": 35, "name": "Comedy"}]
+    routes = {
+        "/3/search/keyword": {"results": [{"id": 9716, "name": "stand-up comedy"}]},
+        "/3/discover/movie": {"total_pages": 1, "results": []},
+        "/3/person/31/movie_credits": {"cast": [
+            {"id": 301, "title": "Bob Sample: That Ain't Right", "character": "Himself", "order": 0,
+             "genre_ids": [35], "release_date": "2007-08-01"}]},
+        "/3/movie/301": old,
+    }
+    pipeline.run(state, config, FakeHttp(routes), today=TODAY, env=ENV, sources=["tmdb"])
+    assert "bob-sample--that-aint-right--2007" in state.specials        # 19 years before the 60-day window
+    assert state.comedian("bob-sample")["tmdb_history_checked"] == TODAY.isoformat()
+    # The next night only looks at recent credits again.
+    assert pipeline.history_due(state, config, TODAY) == set()

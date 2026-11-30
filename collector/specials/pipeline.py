@@ -64,6 +64,22 @@ def resolve_distributors(state: State, config: Config, ctx: Context) -> int:
     return changed
 
 
+def history_due(state: State, config: Config, today: dt.date) -> set:
+    """Comedians whose whole TMDB career should be checked this run: new ones, then every N days."""
+    from .util import parse_iso_date
+    cfg = config.collector("tmdb")
+    every = int(cfg.get("history_rescan_days", 180))
+    cap = int(cfg.get("history_per_night", 400))
+    due = []
+    for c in state.comedians:
+        if not (c.get("tracked") and c.get("tmdb_id")):
+            continue
+        last = parse_iso_date(c.get("tmdb_history_checked"))
+        if not last or (today - last).days >= every:
+            due.append((c.get("tmdb_history_checked") or "", c["slug"]))
+    return {slug for _, slug in sorted(due)[:cap]}
+
+
 def make_context(state: State, config: Config, http, today: dt.date, since_year: int | None = None,
                  env: dict | None = None) -> Context:
     ctx = Context(http=http, config=config, index=NameIndex(state.comedians), today=today,
@@ -305,7 +321,14 @@ def run(state: State, config: Config, http, *, today: dt.date, since_year: int |
         except Exception as e:
             report.sources["resolve"]["distributors_error"] = redact(str(e), ctx.env)[:200]
         ctx = make_context(state, config, http, today, since_year, env)
+    ctx.tmdb_history = history_due(state, config, today)
     collected = collect(ctx, SOURCES if sources is None else sources, report)
+    if (report.sources.get("tmdb") or {}).get("status") == "ok":
+        for c in state.comedians:
+            if c.get("slug") in ctx.tmdb_history:
+                c["tmdb_history_checked"] = iso(today)
+        if ctx.tmdb_history:
+            report.sources["tmdb"]["careers_checked"] = len(ctx.tmdb_history)
     if extra:
         collected.extend(extra)
         report.sources["reports"] = {"status": "ok", "items": len(extra)}

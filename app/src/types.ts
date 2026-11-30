@@ -36,7 +36,7 @@ export interface Db {
   region?: string;
   counts?: Record<string, number>;
   specials: Special[];
-  comedians: Record<string, { name: string; followed?: boolean }>;
+  comedians: Record<string, { name: string; followed?: boolean; tracked?: boolean }>;
   platforms: Record<string, PlatformInfo>;
   redirects: Record<string, string>;
 }

@@ -1,6 +1,7 @@
 import { data, follows, marks, toggleFollow } from '../store';
 import { route } from '../router';
 import { Empty, List } from '../components/ui';
+import { addComedianUrl } from './Settings';
 
 export function ComedianPage() {
   const db = data.value!;
@@ -24,6 +25,13 @@ export function ComedianPage() {
           {following ? 'Following' : 'Follow'}
         </button>
       </div>
+      {!c?.tracked && addComedianUrl([c?.name || slug]) && (
+        <p class="card small">
+          {c?.name || slug} isn't on the comedian list, so only specials found by chance show up here.{' '}
+          <a href={addComedianUrl([c?.name || slug])!} target="_blank" rel="noopener">Track this comedian</a> to
+          collect their whole career.
+        </p>
+      )}
       {specials.length ? <List items={specials} /> : <Empty>No specials in the database yet.</Empty>}
     </div>
   );

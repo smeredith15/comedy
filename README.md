@@ -43,7 +43,7 @@ nightly GitHub Action
 
 | Source | What it catches | Access |
 |---|---|---|
-| **TMDB** | Specials on streaming services and TV (Netflix, Max, Prime Video, Hulu, Peacock, Paramount+…), with announced dates, runtimes, IMDb IDs and where to watch. Found two ways: everything tagged "stand-up comedy", plus each tracked comedian's credits where they appear as Self in a 20–100 minute comedy (many specials aren't tagged). Every tracked comedian's TMDB ID is looked up each night until found | Free API token (non-commercial use) |
+| **TMDB** | Specials on streaming services and TV (Netflix, Max, Prime Video, Hulu, Peacock, Paramount+…), with announced dates, runtimes, IMDb IDs and where to watch. Found two ways: everything tagged "stand-up comedy", plus each tracked comedian's own credits: a 20–100 minute comedy where they're top-billed and named in the title, or billed as themselves (many specials aren't tagged). Acting roles, cameos, roasts and other people's shows are skipped. Every tracked comedian's TMDB ID is looked up each night until found | Free API token (non-commercial use) |
 | **Wikipedia** "YYYY in stand-up comedy" | Dated releases, including YouTube. The pages exist for 2015 on and are prose bullets ("January 15: Name's special *Title* on Netflix."); the italic title anchors the parser. Albums, deaths, awards and roasts on the same pages are skipped | MediaWiki API, no key |
 | **YouTube channel RSS** | New uploads from tracked comedians and distributors | No key, no quota |
 | **YouTube Data API** | Video length (`videos.list`), channel lookup by handle (`channels.list`), and a few searches a day for comedians nobody is tracking yet (`search.list` has a small daily cap) | Free API key |
@@ -92,18 +92,16 @@ nightly GitHub Action
 
 ### Adding comedians
 
-*Planned: today, add a name to the seed file and re-run `comedians import`, or add an entry to `comedians.yaml` by hand.*
+Every method below only needs a **name**. The next nightly run looks up their TMDB and YouTube IDs, then checks their **whole TMDB career** (not just the last 60 days), so older specials come in on the first night. If the TMDB match is unclear, for example several people with that name, it's listed under *Comedians to check* in the review issue instead of being trusted silently.
 
-Every method below only needs a **name**. The next nightly run looks up the IDs. If a match is unclear, for example a musician with the same name, it goes to the review queue instead of being guessed.
-
-- **From the app:** tap **Add comedian** in Settings, or **Track this comedian** on the page of any comedian who isn't on the list yet. This opens a pre-filled GitHub issue (label `add-comedian`) with optional fields for a Spotify artist link, a YouTube channel, the status (tracked or probation) and which functions to use them for. The nightly run adds the comedian, replies on the issue with what it matched, and closes it.
-- **GitHub web editor (works from your phone):** add a line like `- name: Josh Johnson` to `data/comedians.yaml`.
+- **From the app:** tap **Add comedians** in Settings (paste one name per line, as many as you like), or **Track this comedian** on the page of a comedian who's in the database but not on the list. Either opens a pre-filled GitHub issue (label `add-comedian`) with optional fields for a YouTube channel and a TMDB link. The nightly run adds them, replies on the issue with what it did, and closes it.
+- **GitHub web editor (works from your phone):** add a line like `- name: Josh Johnson` to `data/comedians.yaml`, or a name to the end of `data/seeds/pandora_comedians.txt`. The nightly run fills in the rest.
 - **Command line:**
   ```bash
-  python -m specials comedians add "Josh Johnson" \
-      --spotify https://open.spotify.com/artist/… \
-      --youtube @handle --status probation --only playlist
+  python -m specials comedians add "Josh Johnson" "Another Name"
+  python -m specials comedians add "Josh Johnson" --youtube @handle --tmdb https://www.themoviedb.org/person/…
   ```
+  (*Planned with the playlist builder:* Spotify links, probation status and per-function flags.)
 
 **Starting list.** `data/seeds/pandora_comedians.txt` holds the names from the Pandora station. The import step removes duplicates and strips suffixes like "(Comedy)" and "(Comedian)". It also flags names that are shared with musicians, and comedians who also release music, so you can check them once.
 
@@ -209,10 +207,10 @@ The issue also lists comedians to check once: names Pandora shared with another 
 - **Home:** new this month, upcoming, and new from comedians you follow.
 - **Browse / search:** filter by platform, comedian, year, format, runtime, free only, and unseen only.
 - **Special:** watch links, Want to see / Seen / Not interested, rating, notes, and watch dates (rewatches are fine).
-- **Comedian:** every special by that comedian, a Follow button (personal), and **Track this comedian** for anyone not on the shared list yet (planned).
+- **Comedian:** every special by that comedian, a Follow button (personal), and **Track this comedian** for anyone not on the shared list yet.
 - **My lists:** Want to see, Seen, Not interested.
 - **Spin:** the random picker (described below).
-- **Settings:** your streaming services, region, **Add comedian** (planned), backup and restore, and a manual data refresh.
+- **Settings:** your streaming services, region, **Add comedians**, backup and restore, and a manual data refresh.
 
 **Spin**
 
@@ -273,7 +271,7 @@ The default weights can be edited in Settings. *Want to see* counts ×3, a follo
 │   │   ├── ids.py            # stable slugs, redirects
 │   │   ├── store.py          # jsonl/yaml ↔ SQLite cache
 │   │   ├── review.py         # review queue + GitHub issue + missing-special reports
-│   │   ├── comedians.py      # shared list: import, resolve IDs (add + add-comedian issues planned)
+│   │   ├── comedians.py      # shared list: import, add, resolve IDs
 │   │   ├── check.py          # `specials check`: confirm the API keys work
 │   │   ├── gaps.py           # `specials gaps`: coverage report, "why is X missing?"
 │   │   ├── export.py         # JSON for the app
@@ -294,7 +292,7 @@ The default weights can be edited in Settings. *Want to see* counts ×3, a follo
     └── ISSUE_TEMPLATE/
         ├── missing-special.yml
         ├── not-a-special.yml
-        └── add-comedian.yml  # planned
+        └── add-comedian.yml
 ```
 
 ---
@@ -330,7 +328,7 @@ pip install -e ".[dev]"
 cp .env.example .env                      # add TMDB_READ_TOKEN, YOUTUBE_API_KEY
 
 python -m specials comedians import ../data/seeds/pandora_comedians.txt
-python -m specials comedians add "Name"   # planned: add one by hand (see "Adding comedians")
+python -m specials comedians add "Name"   # add comedians by hand (see "Adding comedians")
 python -m specials comedians resolve      # find TMDB person + YouTube channel; unsure matches → review
                                           # (Spotify, Last.fm and Wikipedia IDs come with the playlist builder)
 python -m specials sources resolve        # look up the distributor channel IDs from their handles
@@ -360,7 +358,7 @@ npm run build
 
 ### 5. Nightly job
 - **Schedule:** `23 9 * * *`, which is about 4:23 AM Eastern.
-- **Steps** (playlist and add-comedian steps are planned): process `add-comedian` issues → resolve new comedian IDs → collect → classify → match → apply `overrides.yaml` → export → playlist `sync` (nightly) and `build` (weekly) → commit `data/` → build and deploy the app → update the review issue.
+- **Steps** (playlist steps are planned): apply ticked review boxes and `not-a-special` / `add-comedian` issues → pick up new names in the seed file and `comedians.yaml` → resolve new comedian IDs → check whole TMDB careers for new comedians (and everyone every 180 days) → collect → classify → match → apply `overrides.yaml` → export → playlist `sync` (nightly) and `build` (weekly) → commit `data/` → build and deploy the app → update the review issue.
 - **Deploy happens inside the nightly job.** Commits pushed with the default `GITHUB_TOKEN` don't trigger other workflows, so `nightly.yml` runs `pages.yml` itself as a reusable workflow.
 - **There's a commit every night.** `meta.json` changes on each run, which also keeps GitHub from turning off the schedule in a quiet repo.
 - **Permissions** are declared in the workflow file: `contents: write`, `pages: write`, `id-token: write`, `issues: write`.

@@ -9,7 +9,7 @@ include_showcases: false      # multi-comic showcase episodes
 include_audio_albums: false   # audio-only releases (later)
 
 # Titles containing these look like multi-comic showcases.
-showcase_title_hints: ["presents", "& friends", "and friends", "showcase", "the standups", "the stand-ups", "all-stars", "all stars", "lineup", "gala", "comedy festival"]
+showcase_title_hints: ["presents", "& friends", "and friends", "showcase", "the standups", "the stand-ups", "all-stars", "all stars", "lineup", "gala", "comedy festival", "roast", "celebration", "anniversary", "tribute", "hosted by", "best of", "all-star", "salute", "honoring", "awards"]
 
 match:
   date_window_days: 45        # dates within this many days count as the same release

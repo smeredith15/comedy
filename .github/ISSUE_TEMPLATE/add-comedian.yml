@@ -1,0 +1,25 @@
+name: Add comedians
+description: Track one or more comedians so their specials are collected
+title: "Add comedians"
+labels: ["add-comedian"]
+body:
+  - type: textarea
+    id: comedians
+    attributes:
+      label: Comedians
+      description: One name per line. Paste as many as you like.
+      placeholder: |
+        Christian Finnegan
+        Elon Gold
+    validations:
+      required: true
+  - type: input
+    id: youtube
+    attributes:
+      label: YouTube channel (optional)
+      description: Only when adding one comedian. A link, @handle or channel ID.
+  - type: input
+    id: tmdb
+    attributes:
+      label: TMDB page (optional)
+      description: Only when adding one comedian, if the automatic match picks the wrong person. A themoviedb.org/person/… link.

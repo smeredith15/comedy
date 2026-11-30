@@ -31,7 +31,8 @@ def build(state: State, config: Config) -> dict:
     for c in state.comedians:
         slug = c.get("slug")
         if slug in performers or c.get("followed"):
-            comedians[slug] = {"name": c.get("name")} | ({"followed": True} if c.get("followed") else {})
+            comedians[slug] = ({"name": c.get("name")} | ({"followed": True} if c.get("followed") else {})
+                               | ({"tracked": True} if c.get("tracked") else {}))
     for slug in performers - comedians.keys():
         comedians[slug] = {"name": slug.replace("-", " ").title()}
 

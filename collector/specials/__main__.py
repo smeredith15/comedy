@@ -60,6 +60,19 @@ def cmd_comedians_import(args) -> None:
           f"flagged for a one-time check {stats['flagged']}")
 
 
+def cmd_comedians_add(args) -> None:
+    repo, _ = _setup()
+    state = load_state(repo)
+    comedians.normalize(state)
+    one = len(args.names) == 1
+    for name in args.names:
+        slug, status = comedians.add(state, name, youtube=args.youtube if one else None,
+                                     tmdb=args.tmdb if one else None)
+        print(f"  {name}: {status} ({slug})")
+    save_state(state)
+    print("The next nightly run looks up their TMDB and YouTube IDs and checks their whole career.")
+
+
 def cmd_comedians_resolve(args) -> None:
     repo, config = _setup()
     state = load_state(repo)
@@ -112,9 +125,21 @@ def _run(args, since_year=None) -> None:
             except Exception as e:
                 print(f"  warning: couldn't read {label}: {e}")
         try:
+            n = review.apply_add_requests(http, token, slug, state)
+            if n:
+                print(f"  added/tracked {n} comedian(s) from add-comedian issues")
+        except Exception as e:
+            print(f"  warning: couldn't read add-comedian issues: {e}")
+        try:
             extra = review.fetch_reports(http, token, slug, Platforms(config.platforms))
         except Exception as e:
             print(f"  warning: couldn't read missing-special issues: {e}")
+    seed = repo.data / "seeds" / "pandora_comedians.txt"
+    if seed.exists():
+        added = comedians.import_seed(state, seed, retrack=False)["added"]   # names added to the seed file by hand
+        if added:
+            print(f"  {added} new name(s) from the seed file")
+    comedians.normalize(state)                                 # `- name: X` lines added to comedians.yaml
     rcfg = plain(config.sources).get("resolve") or {}
     report = pipeline.run(state, config, http, today=today(), since_year=since_year,
                           sources=_sources(args.sources), extra=extra,
@@ -200,6 +225,11 @@ def main(argv=None) -> None:
     ci = csub.add_parser("import", help="import names from a seed file")
     ci.add_argument("file")
     ci.set_defaults(func=cmd_comedians_import)
+    ca = csub.add_parser("add", help="add comedians by name (or start tracking a discovered one)")
+    ca.add_argument("names", nargs="+")
+    ca.add_argument("--youtube", help="@handle, channel URL or UC… ID (only with one name)")
+    ca.add_argument("--tmdb", help="TMDB person ID or URL (only with one name)")
+    ca.set_defaults(func=cmd_comedians_add)
     cr = csub.add_parser("resolve", help="find TMDB person + YouTube channel IDs")
     cr.add_argument("--limit", type=int, default=50, help="comedians per run (YouTube search = 100 quota units)")
     cr.add_argument("--retry", action="store_true", help="retry ones attempted recently")

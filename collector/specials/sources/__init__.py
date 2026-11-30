@@ -40,6 +40,7 @@ class Context:
     known_ids: dict = field(default_factory=dict)  # "tmdb:123" -> special id
     trusted_channels: dict = field(default_factory=dict)  # channel id -> {"name", "comedian"?}
     comedians: list = field(default_factory=list)        # comedians.yaml entries
+    tmdb_history: set = field(default_factory=set)      # slugs whose whole TMDB career is checked this run
     log: list = field(default_factory=list)
 
     @property

@@ -43,7 +43,7 @@ def clean_seed_name(raw: str) -> tuple[str, list[str]]:
     return " ".join(name.split()), flags
 
 
-def import_seed(state: State, path: Path) -> dict:
+def import_seed(state: State, path: Path, *, retrack: bool = True) -> dict:
     """Add names from the seed file. Returns counts."""
     existing = {c["slug"] for c in state.comedians}
     added, dupes, flagged = 0, 0, 0
@@ -57,7 +57,7 @@ def import_seed(state: State, path: Path) -> dict:
         slug = slugify(name)
         if slug in existing:
             c = state.comedian(slug)
-            if c is not None and not c.get("tracked"):
+            if retrack and c is not None and not c.get("tracked"):
                 c["tracked"] = True
             dupes += 1
             continue
@@ -174,3 +174,80 @@ def flagged(state: State) -> list[dict]:
             if (c.get("flags") and not c.get("checked"))
             or c.get("needs_review") or c.get("tmdb_review") or c.get("youtube_review")]
 
+
+
+# --- adding comedians ----------------------------------------------------------------
+
+def normalize(state: State) -> int:
+    """Fill in entries added by hand as just `- name: Josh Johnson`; merge duplicates. Returns how many changed."""
+    changed = 0
+    seen: dict[str, dict] = {}
+    keep = []
+    for c in list(state.comedians):
+        if not isinstance(c, dict) or not (c.get("name") or c.get("slug")):
+            changed += 1
+            continue
+        if not c.get("slug"):
+            name, flags = clean_seed_name(str(c["name"]))
+            full = new_comedian(name, tracked=c.get("tracked", True), flags=flags)
+            for k, v in c.items():
+                if k != "name" and v is not None:
+                    full[k] = v
+            c = full
+            changed += 1
+        if c["slug"] in seen:                       # same person twice: keep the first, keep it tracked
+            first = seen[c["slug"]]
+            first["tracked"] = bool(first.get("tracked") or c.get("tracked"))
+            for k in ("tmdb_id", "youtube_channel_id"):
+                first[k] = first.get(k) or c.get(k)
+            changed += 1
+            continue
+        seen[c["slug"]] = c
+        keep.append(c)
+    if changed:
+        state.comedians.clear()
+        state.comedians.extend(keep)
+    return changed
+
+
+def _youtube_ref(value: str | None) -> dict:
+    """'@handle', a channel URL, or a UC… channel ID → fields for comedians.yaml."""
+    v = (value or "").strip()
+    if not v:
+        return {}
+    m = re.search(r"(UC[0-9A-Za-z_-]{22})", v)
+    if m:
+        return {"youtube_channel_id": m[1]}
+    m = re.search(r"@([0-9A-Za-z_.\-]+)", v)
+    return {"youtube_handle": "@" + m[1]} if m else {}
+
+
+def _tmdb_ref(value: str | None) -> int | None:
+    m = re.search(r"(?:person/)?(\d+)", (value or "").strip())
+    return int(m[1]) if m else None
+
+
+def add(state: State, name: str, *, youtube: str | None = None, tmdb: str | None = None) -> tuple[str, str]:
+    """Add (or start tracking) one comedian. Returns (slug, 'added' | 'now tracked' | 'already tracked')."""
+    clean, flags = clean_seed_name(name)
+    slug = slugify(clean)
+    c = state.comedian(slug)
+    if c is None:
+        c = new_comedian(clean, tracked=True, flags=flags)
+        state.comedians.append(c)
+        status = "added"
+    elif not c.get("tracked"):
+        c["tracked"] = True
+        status = "now tracked"
+    else:
+        status = "already tracked"
+    for k, v in _youtube_ref(youtube).items():
+        c[k] = v
+        c.pop("youtube_attempted", None)
+    if _tmdb_ref(tmdb):
+        c["tmdb_id"] = _tmdb_ref(tmdb)
+        c.pop("tmdb_review", None)
+    if status != "already tracked":
+        for k in ("tmdb_attempted", "youtube_attempted", "tmdb_history_checked"):
+            c.pop(k, None)                          # look them up and check their whole career tonight
+    return slug, status

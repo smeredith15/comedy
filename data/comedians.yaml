@@ -1580,6 +1580,13 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+  - slug: christian-finnegan
+    name: Christian Finnegan
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: true
   - slug: christina-catherine-martinez
     name: Christina Catherine Martinez
     aliases: []
@@ -2424,6 +2431,13 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+  - slug: elon-gold
+    name: Elon Gold
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: true
   - slug: emily-catalano
     name: Emily Catalano
     aliases: []
@@ -6801,6 +6815,13 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+  - slug: ron-taylor
+    name: Ron Taylor
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: true
   - slug: ron-white
     name: Ron White
     aliases: []
