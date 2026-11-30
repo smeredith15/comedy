@@ -136,10 +136,18 @@ def resolve(state: State, ctx, *, limit: int, retry_after_days: int = 30,
 
     tracked = [c for c in state.comedians if c.get("tracked")]
     if ctx.env.get("TMDB_READ_TOKEN"):
-        for c in [c for c in tracked if not c.get("tmdb_id") and due(c, "tmdb_attempted")][:tmdb_limit]:
+        rescore = [c for c in tracked if c.get("tmdb_id") and "people named" in (c.get("tmdb_review") or "")
+                   and not c.get("tmdb_rescored")]       # picked by popularity before; pick again by credits
+        todo = [c for c in tracked if not c.get("tmdb_id") and due(c, "tmdb_attempted")] + rescore
+        for c in todo[:tmdb_limit]:
             stats["tmdb_tried"] += 1
             pid, note = tmdb.find_person(ctx, c["name"])
-            if pid:
+            if c in rescore:
+                c["tmdb_rescored"] = True
+            if pid and pid != c.get("tmdb_id"):
+                if c.get("tmdb_id"):
+                    stats["tmdb_changed"] = stats.get("tmdb_changed", 0) + 1
+                    c.pop("tmdb_history_checked", None)     # new person: check their whole career
                 c["tmdb_id"] = pid
                 stats["tmdb"] += 1
             _note(c, "tmdb_review", note)

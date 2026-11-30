@@ -186,14 +186,22 @@ def _tmdb_check(state: State, http, env, who, title, c) -> list[str]:
             continue
         kws = [k["name"] for k in (d.get("keywords") or {}).get("keywords", [])]
         tagged = any("stand-up" in k or "stand up" in k for k in kws)
-        cast = [x["name"] for x in (d.get("credits") or {}).get("cast", [])[:3]]
+        cast_full = (d.get("credits") or {}).get("cast", [])
+        cast = [x["name"] for x in cast_full[:3]]
         status = "✅ already in the database" if str(m["id"]) in known else "❌ not in the database"
         why = []
         if str(m["id"]) not in known:
-            if not tagged and not (c and c.get("tmdb_id")):
-                why.append("not tagged stand-up on TMDB, and the comedian has no TMDB ID, so their credits aren't checked")
-            elif not tagged:
-                why.append("not tagged stand-up; it's only picked up from the comedian's credits if they're billed as Self")
+            same_name = [x for x in cast_full if norm(x.get("name", "")) == norm(who)]
+            if c and c.get("tmdb_id") and same_name and all(x.get("id") != c["tmdb_id"] for x in same_name):
+                why.append(f"TMDB credits a different {who} (person {same_name[0].get('id')}) than the one on "
+                           f"your list ({c['tmdb_id']}). Put `tmdb_id: {same_name[0].get('id')}` in "
+                           "data/comedians.yaml, or paste their TMDB link into the Add comedians form")
+            elif not c:
+                why.append("the comedian isn't in the database, so neither their credits nor their name are searched")
+            elif not tagged and not norm(d.get("title") or "").startswith(norm(who)) and not c.get("tracked"):
+                why.append("not tagged stand-up, its title doesn't start with their name, and they aren't tracked")
+            elif not c.get("tmdb_title_search_checked") and not c.get("tmdb_history_checked"):
+                why.append("their name and credits haven't been searched yet; the next nightly run does it")
             if d.get("original_language") not in (None, "en"):
                 why.append(f"language is {d.get('original_language')}")
             rt = d.get("runtime") or 0

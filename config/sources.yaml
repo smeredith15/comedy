@@ -10,6 +10,8 @@ collectors:
     person_credits: true      # also check the movie credits of tracked comedians with a TMDB ID
     history_rescan_days: 180  # re-check each comedian's whole career this often (new ones right away)
     history_per_night: 400    # cap on whole-career checks per run
+    title_search: true        # also search TMDB titles for each comedian's name ("Name: Title")
+    title_search_per_night: 300  # untracked performers searched per run (tracked ones go with their career check)
     max_pages: 200
   wikipedia:
     enabled: true
