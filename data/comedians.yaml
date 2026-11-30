@@ -56,6 +56,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 10 people named Adam Burke (2000112, 5562055, 948709, 3685734, 6103211, 3025686, 5115903, 6103202, 5816244, 5122860); picked 3025686'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-carolla
     name: Adam Carolla
     aliases: []
@@ -65,6 +66,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 2 people named Adam Carolla (76245, 5867477); picked 76245'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-cayton-holland
     name: Adam Cayton-Holland
     aliases: []
@@ -73,6 +75,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-conover
     name: Adam Conover
     aliases: []
@@ -103,6 +106,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 5 people named Adam Newman (1746467, 3971136, 4619966, 4571432, 4185007); picked 1746467'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-pally
     name: Adam Pally
     aliases: []
@@ -119,6 +123,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 2 people named Adam Ray (1637555, 2898495); picked 1637555'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-rowe
     name: Adam Rowe
     aliases: []
@@ -128,6 +133,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 5 people named Adam Rowe (1795138, 2323306, 6474102, 2631728, 4475391); picked 1795138'
+    tmdb_history_checked: '2026-11-30'
   - slug: adam-sandler
     name: Adam Sandler
     aliases: []
@@ -137,6 +143,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 2 people named Adam Sandler (19292, 4247431); picked 19292'
+    tmdb_history_checked: '2026-11-30'
   - slug: adel-karam
     name: Adel Karam
     aliases: []
@@ -194,6 +201,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: al-murray
     name: Al Murray
     aliases: []
@@ -252,6 +260,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 3 people named Albert Brooks (13, 2333452, 4871938); picked 13'
+    tmdb_history_checked: '2026-11-30'
   - slug: alec-baldwin
     name: Alec Baldwin
     aliases: []
@@ -316,6 +325,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ali-wong
     name: Ali Wong
     aliases: []
@@ -324,6 +334,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: alice-fraser
     name: Alice Fraser
     aliases: []
@@ -333,6 +344,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 2 people named Alice Fraser (1514458, 2584453); picked 1514458'
+    tmdb_history_checked: '2026-11-30'
   - slug: alice-wetterlund
     name: Alice Wetterlund
     aliases: []
@@ -355,6 +367,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ally-beardsley
     name: Ally Beardsley
     aliases: []
@@ -384,6 +397,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: alvin-williams
     name: Alvin Williams
     aliases: []
@@ -399,6 +413,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: amin-jensen
     name: Amin Jensen
     aliases: []
@@ -428,6 +443,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: amy-silverberg
     name: Amy Silverberg
     aliases: []
@@ -436,6 +452,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: andrea-martin
     name: Andrea Martin
     aliases: []
@@ -458,6 +475,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: andrew-schulz
     name: Andrew Schulz
     aliases: []
@@ -467,6 +485,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'tmdb: 5 people named Andrew Schulz (1880755, 2925957, 1487027, 2489410, 6447025); picked 1880755'
+    tmdb_history_checked: '2026-11-30'
   - slug: andy-field
     name: Andy Field
     aliases: []
@@ -510,6 +529,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: andy-zaltzman
     name: Andy Zaltzman
     aliases: []
@@ -519,6 +539,7 @@ comedians:
     tracked: true
     resolve_attempted: '2026-11-19'
     needs_review: 'youtube: no exact channel; closest is The Bugle (UCY9DZKa4SilQC4k9rhS3-5g)'
+    tmdb_history_checked: '2026-11-30'
   - slug: angela-barnes
     name: Angela Barnes
     aliases: []
@@ -564,6 +585,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: aparna-nancherla
     name: Aparna Nancherla
     aliases: []
@@ -572,6 +594,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: aravind-sa
     name: Aravind SA
     aliases: []
@@ -594,6 +617,7 @@ comedians:
     followed: false
     tracked: true
     resolve_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: aries-spears
     name: Aries Spears
     aliases: []
@@ -666,6 +690,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: aziz-ansari
     name: Aziz Ansari
     aliases: []
@@ -675,6 +700,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: baron-vaughn
     name: Baron Vaughn
     aliases: []
@@ -684,6 +710,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: barry-crimmins
     name: Barry Crimmins
     aliases: []
@@ -786,6 +813,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bernie Mac - Topic (UCHDIFX38Q5yifi8T-IXnguA)'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bernie-wood
     name: Bernie Wood
     aliases: []
@@ -809,6 +837,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bianca-del-rio
     name: Bianca Del Rio
     aliases: []
@@ -843,6 +872,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Bill Bellamy (77896, 2620750, 4137751); picked 77896'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bill-burr
     name: Bill Burr
     aliases: []
@@ -852,6 +882,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bill-cosby
     name: Bill Cosby
     aliases: []
@@ -869,6 +900,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Bill Hicks (77193, 2984725, 5561031); picked 77193'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bill-maher
     name: Bill Maher
     aliases: []
@@ -885,6 +917,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: billy-gardell
     name: Billy Gardell
     aliases: []
@@ -894,6 +927,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: blake-hammond
     name: Blake Hammond
     aliases: []
@@ -917,6 +951,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bo-johnson
     name: Bo Johnson
     aliases: []
@@ -947,6 +982,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bob-saget
     name: Bob Saget
     aliases: []
@@ -956,6 +992,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bob-the-drag-queen
     name: Bob the Drag Queen
     aliases: []
@@ -977,6 +1014,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bad Friends (UCRBpynZV0b7ww2XMCfC17qg)'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bobcat-goldthwait
     name: Bobcat Goldthwait
     aliases: []
@@ -987,6 +1025,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bobcat Goldthwait - Topic (UCldENHUiDlMlHzYz_c-vRbg)'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bonnie-mcfarlane
     name: Bonnie McFarlane
     aliases: []
@@ -997,6 +1036,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bonnie McFarlane - Topic (UCiozIR1JJOcI1C-FgySjajQ)'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brad-howe
     name: Brad Howe
     aliases: []
@@ -1028,6 +1068,7 @@ comedians:
     tmdb_review: 'tmdb: 8 people named Brad Williams (1231673, 3175936, 3842469, 1259799, 2941778, 4260418, 4905922, 5686300); picked 1231673'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brandie-posey
     name: Brandie Posey
     aliases: []
@@ -1094,6 +1135,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is BrentWeinbach (UCw98-O5dJwfmnZKrblUiTLQ)'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: bret-ernst
     name: Bret Ernst
     aliases: []
@@ -1103,6 +1145,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brett-erickson
     name: Brett Erickson
     aliases: []
@@ -1120,6 +1163,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Brett Goldstein (21422, 577752, 1410349); picked 21422'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brian-babylon
     name: Brian Babylon
     aliases: []
@@ -1154,6 +1198,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Brian Holtzman (4697416, 4497032); picked 4697416'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brian-posehn
     name: Brian Posehn
     aliases: []
@@ -1163,6 +1208,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brian-regan
     name: Brian Regan
     aliases: []
@@ -1173,6 +1219,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Brian Regan (83995, 60543, 1577591, 2378658); picked 83995'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: brian-roe
     name: Brian Roe
     aliases: []
@@ -1218,6 +1265,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Brody Scopes (UCa_1_rkTDQ73wOITSItDqng)'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: bron-lewis
     name: Bron Lewis
     aliases: []
@@ -1237,6 +1285,7 @@ comedians:
     checked: false
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: bryan-callen
     name: Bryan Callen
     aliases: []
@@ -1331,6 +1380,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Casey James Salengo - Topic (UCdQVhvUFRzstkxOR02oeutQ)'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: catherine-cohen
     name: Catherine Cohen
     aliases: []
@@ -1347,6 +1397,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: celeste-barber
     name: Celeste Barber
     aliases: []
@@ -1371,6 +1422,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Chad Daniels (1698816, 3029673); picked 1698816'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chad-ridgely
     name: Chad Ridgely
     aliases: []
@@ -1422,6 +1474,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chelsea-peretti
     name: Chelsea Peretti
     aliases: []
@@ -1431,6 +1484,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chico-bean
     name: Chico Bean
     aliases: []
@@ -1461,6 +1515,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-distefano
     name: Chris Distefano
     aliases: []
@@ -1474,6 +1529,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is chrisdcomedy (UCon_vk_hDDMjhecQq-9Dc4Q)'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-fleming
     name: Chris Fleming
     aliases: []
@@ -1484,6 +1540,7 @@ comedians:
     tmdb_review: 'tmdb: 8 people named Chris Fleming (2051375, 4099915, 4541856, 6216683, 2099926, 2867916, 4913842, 6302599); picked 2051375'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-gethard
     name: Chris Gethard
     aliases: []
@@ -1493,6 +1550,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-grace
     name: Chris Grace
     aliases: []
@@ -1509,6 +1567,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-parker
     name: Chris Parker
     aliases: []
@@ -1529,6 +1588,7 @@ comedians:
     tmdb_review: 'tmdb: 11 people named Chris Porter (3220994, 934364, 4279404, 5119542, 4316072, 5259094, 3749958, 5420052, 5985032, 1572735, 5336168); picked 934364'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-ramsey
     name: Chris Ramsey
     aliases: []
@@ -1545,6 +1605,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-rock
     name: Chris Rock
     aliases: []
@@ -1556,6 +1617,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Chris Rock - Topic (UCtw2Si4a4YKr69xFNIwaE_g)'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-spencer
     name: Chris Spencer
     aliases: []
@@ -1573,6 +1635,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Chris Tucker (66, 2788182, 6189510, 3279428, 5783114); picked 66'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: chris-weir
     name: Chris Weir
     aliases: []
@@ -1583,10 +1646,13 @@ comedians:
   - slug: christian-finnegan
     name: Christian Finnegan
     aliases: []
-    tmdb_id: null
-    youtube_channel_id: null
+    tmdb_id: 1196614
+    youtube_channel_id: UCugGBVjxiZiek23R_d00Mtw
     followed: false
     tracked: true
+    tmdb_attempted: '2026-11-30'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: christina-catherine-martinez
     name: Christina Catherine Martinez
     aliases: []
@@ -1619,6 +1685,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is christophertitustv (UCNUTZU0Xh8Aem_RlYkSSLrQ)'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: claudia-oshry
     name: Claudia Oshry
     aliases: []
@@ -1663,6 +1730,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: colin-quinn
     name: Colin Quinn
     aliases: []
@@ -1673,6 +1741,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Colin Quinn (1219901, 2972498, 5029823); picked 1219901'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: colleen-ballinger
     name: Colleen Ballinger
     aliases: []
@@ -1703,6 +1772,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: conner-omalley
     name: Conner O'Malley
     aliases: []
@@ -1734,6 +1804,7 @@ comedians:
     tmdb_review: 'tmdb: 6 people named Craig Ferguson (24264, 586533, 2320225, 2900620, 6467912, 5979677); picked 24264'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: cristela-alonzo
     name: Cristela Alonzo
     aliases: []
@@ -1743,6 +1814,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: d-l-hughley
     name: D. L. Hughley
     aliases: []
@@ -1780,6 +1852,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: dan-levy
     name: Dan Levy
     aliases: []
@@ -1804,6 +1877,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Dan Mintz (224512, 205018, 3948623); picked 224512'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: dan-rath
     name: Dan Rath
     aliases: []
@@ -1820,6 +1894,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-20'
+    tmdb_history_checked: '2026-11-30'
   - slug: dana-carvey
     name: Dana Carvey
     aliases: []
@@ -1829,6 +1904,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dana-gould
     name: Dana Gould
     aliases: []
@@ -1838,6 +1914,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dane-cook
     name: Dane Cook
     aliases: []
@@ -1861,6 +1938,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: daniel-muggleton
     name: Daniel Muggleton
     aliases: []
@@ -1878,6 +1956,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Daniel Sloss (1122344, 5866088); picked 1122344'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: daniel-tosh
     name: Daniel Tosh
     aliases: []
@@ -1889,6 +1968,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is tosh show (UCLc1NRldPFA6lI3It3JMBVA)'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: daniel-van-kirk
     name: Daniel Van Kirk
     aliases: []
@@ -1898,6 +1978,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: danny-bhoy
     name: Danny Bhoy
     aliases: []
@@ -1907,6 +1988,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dans-karagannis
     name: Dans Karagannis
     aliases: []
@@ -1944,6 +2026,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dave-chappelle
     name: Dave Chappelle
     aliases: []
@@ -1953,6 +2036,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dave-hughes
     name: Dave Hughes
     aliases: []
@@ -1998,6 +2082,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named David Brenner (1224212, 6051, 1572879, 4799646); picked 1224212'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: david-cross
     name: David Cross
     aliases: []
@@ -2011,6 +2096,7 @@ comedians:
     tmdb_review: 'tmdb: 10 people named David Cross (212, 127442, 1583790, 4104496, 5410648, 4140423, 4997430, 2776090, 4485708, 5985150); picked 212'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: david-gborie
     name: David Gborie
     aliases: []
@@ -2020,6 +2106,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: david-nihill
     name: David Nihill
     aliases: []
@@ -2036,6 +2123,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: david-spade
     name: David Spade
     aliases: []
@@ -2045,6 +2133,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: david-steinberg
     name: David Steinberg
     aliases: []
@@ -2075,6 +2164,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: demi-adejuyigbe
     name: Demi Adejuyigbe
     aliases: []
@@ -2091,6 +2181,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dennis-miller
     name: Dennis Miller
     aliases: []
@@ -2102,6 +2193,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is earl6021 (UCzY8X_NC4_yE-uankRlE-1g)'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: deon-cole
     name: Deon Cole
     aliases: []
@@ -2111,6 +2203,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: deray-davis
     name: DeRay Davis
     aliases: []
@@ -2141,6 +2234,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: diane-spencer
     name: Diane Spencer
     aliases: []
@@ -2164,6 +2258,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dino-archie
     name: Dino Archie
     aliases: []
@@ -2187,6 +2282,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: don-rickles
     name: Don Rickles
     aliases: []
@@ -2207,6 +2303,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Donald Glover (119589, 3376295); picked 119589'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: doug-benson
     name: Doug Benson
     aliases: []
@@ -2217,6 +2314,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Doug Benson (143073, 5032362); picked 143073'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: doug-stanhope
     name: Doug Stanhope
     aliases: []
@@ -2227,6 +2325,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Doug Stanhope (82994, 3201947); picked 82994'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: dov-davidoff
     name: Dov Davidoff
     aliases: []
@@ -2236,6 +2335,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-21'
+    tmdb_history_checked: '2026-11-30'
   - slug: drew-lynch
     name: Drew Lynch
     aliases: []
@@ -2246,6 +2346,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Drew Lynch (2478796, 94094, 5192861, 5534497, 5792911); picked 2478796'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: drew-michael
     name: Drew Michael
     aliases: []
@@ -2270,6 +2371,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Duncan Trussell Family Hour (UCTofCOHO5Pik4GrqwDzk2Gw)'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: dustin-nickerson
     name: Dustin Nickerson
     aliases: []
@@ -2286,6 +2388,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: dwayne-perkins
     name: Dwayne Perkins
     aliases: []
@@ -2331,6 +2434,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Ed Byrne (95664, 5307128); picked 95664'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: ed-gamble
     name: Ed Gamble
     aliases: []
@@ -2362,6 +2466,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Eddie Griffin (62842, 6030249, 6030248, 2336187); picked 62842'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: eddie-izzard
     name: Eddie Izzard
     aliases: []
@@ -2385,6 +2490,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Eddie Murphy (776, 1551813, 1414933, 5927370); picked 776'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: eddie-pepitone
     name: Eddie Pepitone
     aliases: []
@@ -2394,6 +2500,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: edy-modica
     name: Edy Modica
     aliases: []
@@ -2424,6 +2531,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: elliott-morgan
     name: Elliott Morgan
     aliases: []
@@ -2434,10 +2542,13 @@ comedians:
   - slug: elon-gold
     name: Elon Gold
     aliases: []
-    tmdb_id: null
-    youtube_channel_id: null
+    tmdb_id: 144227
+    youtube_channel_id: UCiEzx9WQFf1D2kJkk1VZjSA
     followed: false
     tracked: true
+    tmdb_attempted: '2026-11-30'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: emily-catalano
     name: Emily Catalano
     aliases: []
@@ -2447,6 +2558,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: emily-heller
     name: Emily Heller
     aliases: []
@@ -2456,6 +2568,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: emily-wilson
     name: Emily Wilson
     aliases: []
@@ -2472,6 +2585,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: emo-philips
     name: Emo Philips
     aliases: []
@@ -2481,6 +2595,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: eric-andre
     name: Eric Andre
     aliases: []
@@ -2491,6 +2606,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Eric Andre (934159, 3883252, 6541402); picked 934159'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: eric-rushton
     name: Eric Rushton
     aliases: []
@@ -2528,6 +2644,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: eunji-kim
     name: Eunji Kim
     aliases: []
@@ -2551,6 +2668,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: fakkah-fuzz
     name: Fakkah Fuzz
     aliases: []
@@ -2575,6 +2693,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Ignore That Feeling (UCtVUDIntTxokVtpV7GWXf0g)'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: fin-taylor
     name: Fin Taylor
     aliases: []
@@ -2591,6 +2710,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: finlay-christie
     name: Finlay Christie
     aliases: []
@@ -2608,6 +2728,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Flip Wilson (103903, 1672174); picked 103903'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: flula-borg
     name: Flula Borg
     aliases: []
@@ -2618,6 +2739,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Flula (UCTbC3hJmqKotBt4s2BGRjrA)'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: fortune-feimster
     name: Fortune Feimster
     aliases: []
@@ -2627,6 +2749,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: frank-caliendo
     name: Frank Caliendo
     aliases: []
@@ -2636,6 +2759,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: frank-skinner
     name: Frank Skinner
     aliases: []
@@ -2673,6 +2797,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: gabe-kea
     name: Gabe Kea
     aliases: []
@@ -2689,6 +2814,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_history_checked: '2026-11-30'
   - slug: gabriel-iglesias
     name: Gabriel Iglesias
     aliases: []
@@ -2753,6 +2879,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: gary-owen
     name: Gary Owen
     aliases: []
@@ -2787,6 +2914,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Geoff Tate (1618531, 2434163); picked 1618531'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: geoff-tice
     name: Geoff Tice
     aliases: []
@@ -2810,6 +2938,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: george-carlin
     name: George Carlin
     aliases: []
@@ -2819,6 +2948,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: george-civeris
     name: George Civeris
     aliases: []
@@ -2847,6 +2977,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is George Wallace TV (UC_3hRmxF1S_Fwok-Bj1q1jQ)'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: gerry-dee
     name: Gerry Dee
     aliases: []
@@ -2870,6 +3001,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: gilda-radner
     name: Gilda Radner
     aliases: []
@@ -2879,6 +3011,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: gina-yashere
     name: Gina Yashere
     aliases: []
@@ -2888,6 +3021,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: ginger-billy
     name: Ginger Billy
     aliases: []
@@ -2914,6 +3048,7 @@ comedians:
     checked: false
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: grace-jarvis
     name: Grace Jarvis
     aliases: []
@@ -2937,6 +3072,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: greg-davies
     name: Greg Davies
     aliases: []
@@ -2947,6 +3083,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Greg Davies (1240641, 5316600); picked 1240641'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: greg-fitzsimmons
     name: Greg Fitzsimmons
     aliases: []
@@ -2956,6 +3093,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: greg-giraldo
     name: Greg Giraldo
     aliases: []
@@ -2965,6 +3103,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: greg-proops
     name: Greg Proops
     aliases: []
@@ -2974,6 +3113,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: greg-warren
     name: Greg Warren
     aliases: []
@@ -2984,6 +3124,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Greg Warren (1904470, 2223477); picked 1904470'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: gus-tate
     name: Gus Tate
     aliases: []
@@ -3022,6 +3163,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Hampton Yount (1796125, 2600432); picked 1796125'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: handren-seavey
     name: Handren Seavey
     aliases: []
@@ -3066,6 +3208,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: hari-kondabolu
     name: Hari Kondabolu
     aliases: []
@@ -3075,6 +3218,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: harith-iskander
     name: Harith Iskander
     aliases: []
@@ -3091,6 +3235,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: harry-anderson
     name: Harry Anderson
     aliases: []
@@ -3107,6 +3252,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: hazel-brugger
     name: Hazel Brugger
     aliases: []
@@ -3131,6 +3277,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Helen Hong (1552816, 6462852); picked 1552816'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: henry-phillips
     name: Henry Phillips
     aliases: []
@@ -3141,6 +3288,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Henry Phillips (139541, 2841532, 3579230, 2841555, 4742740); picked 139541'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: henry-rollins
     name: Henry Rollins
     aliases: []
@@ -3165,6 +3313,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Howard Kremer (4079066, 1505911); picked 4079066'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: ian-abramson
     name: Ian Abramson
     aliases: []
@@ -3189,6 +3338,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Ian Edwards (160007, 4658881, 3361702, 2364279, 4742163); picked 4742163'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: ian-fidance
     name: Ian Fidance
     aliases: []
@@ -3212,6 +3362,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-23'
+    tmdb_history_checked: '2026-11-30'
   - slug: ian-lara
     name: Ian Lara
     aliases: []
@@ -3221,6 +3372,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: ilana-glazer
     name: Ilana Glazer
     aliases: []
@@ -3237,6 +3389,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: irene-tu
     name: Irene Tu
     aliases: []
@@ -3324,6 +3477,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Jack Whitehall (212285, 6007707); picked 212285'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jackie-kashian
     name: Jackie Kashian
     aliases: []
@@ -3333,6 +3487,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jackie-mason
     name: Jackie Mason
     aliases: []
@@ -3349,6 +3504,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jake-johannsen
     name: Jake Johannsen
     aliases: []
@@ -3359,6 +3515,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Jake Johannsen (176029, 1234617, 4103056); picked 176029'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jake-schick
     name: Jake Schick
     aliases: []
@@ -3382,6 +3539,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: james-austin-johnson
     name: James Austin Johnson
     aliases: []
@@ -3402,6 +3560,7 @@ comedians:
     tmdb_review: 'tmdb: 20 people named James Davis (2198141, 1458334, 1807720, 1557359, 6118902, 1097028, 5387295, 1072418, 2952569, 4332860, 3113778, 4438181, 4626972, 5367961, 4679825, 3520334, 3728769, 6492408, 2673124, 2526098); picked 2198141'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: james-donald-forbes-mccaan
     name: James Donald Forbes McCaan
     aliases: []
@@ -3436,6 +3595,7 @@ comedians:
     tmdb_review: 'tmdb: 15 people named Jamie Lee (3150813, 2205532, 2676108, 1700698, 4550533, 2238072, 5099839, 3803092, 3928582, 2675239, 1425761, 6466014, 4291104, 2770471, 4694304); picked 2205532'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jan-uuspold
     name: Jan Uuspõld
     aliases: []
@@ -3453,6 +3613,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Janeane Garofalo - Topic (UCINUa33AFA93pKrN0uyFHsg)'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: janeane-garofalo-album-version-of-her-october-26
     name: Janeane Garofalo album version of her October 26
     aliases: []
@@ -3505,6 +3666,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Jason Cheny (5099516, 4490363); picked 5099516'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jason-manford
     name: Jason Manford
     aliases: []
@@ -3521,6 +3683,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jasper-redd
     name: Jasper Redd
     aliases: []
@@ -3530,6 +3693,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jatty-robinson
     name: Jatty Robinson
     aliases: []
@@ -3563,6 +3727,7 @@ comedians:
     checked: false
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jay-leno
     name: Jay Leno
     aliases: []
@@ -3572,6 +3737,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jay-mohr
     name: Jay Mohr
     aliases: []
@@ -3581,6 +3747,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jay-pharoah
     name: Jay Pharoah
     aliases: []
@@ -3639,6 +3806,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jeff-innocent
     name: Jeff Innocent
     aliases: []
@@ -3683,6 +3851,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jenny-slate
     name: Jenny Slate
     aliases: []
@@ -3692,6 +3861,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jenny-tian
     name: Jenny Tian
     aliases: []
@@ -3709,6 +3879,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is jennyzigrino (UCPl5cP3lwSWu7IznhW46KVQ)'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jeremiah-watkins
     name: Jeremiah Watkins
     aliases: []
@@ -3732,6 +3903,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jerrod-carmichael
     name: Jerrod Carmichael
     aliases: []
@@ -3742,6 +3914,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Jerrod Carmichael - Topic (UCJr5oXZxe06Mn5AfRLrRcnw)'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jerry-law
     name: Jerry Law
     aliases: []
@@ -3758,6 +3931,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jesse-joyce
     name: Jesse Joyce
     aliases: []
@@ -3767,6 +3941,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jessi-klein
     name: Jessi Klein
     aliases: []
@@ -3776,6 +3951,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-24'
+    tmdb_history_checked: '2026-11-30'
   - slug: jessica-kirson
     name: Jessica Kirson
     aliases: []
@@ -3785,6 +3961,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jesus-sepulveda
     name: Jesus Sepulveda
     aliases: []
@@ -3816,6 +3993,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: "youtube: no exact channel; closest is Jim Breuer's Breuniverse (UCSKahHRdCJatNTZpBFh2Ibw)"
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jim-carrey
     name: Jim Carrey
     aliases: []
@@ -3826,6 +4004,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Jim Carrey (206, 6178767, 6250524); picked 206'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jim-florentine
     name: Jim Florentine
     aliases: []
@@ -3842,6 +4021,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jim-jefferies
     name: Jim Jefferies
     aliases: []
@@ -3851,6 +4031,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jim-norton
     name: Jim Norton
     aliases: []
@@ -3861,6 +4042,7 @@ comedians:
     tmdb_review: 'tmdb: 6 people named Jim Norton (14950, 135855, 2437943, 4838366, 6307369, 6438444); picked 14950'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jimeoin
     name: Jimeoin
     aliases: []
@@ -3878,6 +4060,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Jimmy Carr (59077, 4408626, 4655917, 2571361, 5066900); picked 59077'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jimmy-dore
     name: Jimmy Dore
     aliases: []
@@ -3894,6 +4077,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jimmy-pardo
     name: Jimmy Pardo
     aliases: []
@@ -3903,6 +4087,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jin-hao-li
     name: Jin Hao Li
     aliases: []
@@ -3927,6 +4112,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Jo Brand (117352, 5727230); picked 117352'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jo-caulfield
     name: Jo Caulfield
     aliases: []
@@ -3943,6 +4129,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jo-koy
     name: Jo Koy
     aliases: []
@@ -3952,6 +4139,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joan-rivers
     name: Joan Rivers
     aliases: []
@@ -3962,6 +4150,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is The Joan Rivers Show: Unboxed (UCECA-pU2M1XmnaWjqNGxdHw)'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joe-derosa
     name: Joe Derosa
     aliases: []
@@ -3971,6 +4160,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joe-dombrowski
     name: Joe Dombrowski
     aliases: []
@@ -4008,6 +4198,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joe-mande
     name: Joe Mande
     aliases: []
@@ -4017,6 +4208,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joe-matarese
     name: Joe Matarese
     aliases: []
@@ -4062,6 +4254,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Joe Zimmerman (91150, 2281437, 4303472); picked 91150'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joel-kim-booster
     name: Joel Kim Booster
     aliases: []
@@ -4071,6 +4264,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: joel-mchale
     name: Joel McHale
     aliases: []
@@ -4108,6 +4302,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: john-crist
     name: John Crist
     aliases: []
@@ -4125,6 +4320,7 @@ comedians:
     tmdb_review: 'tmdb: 7 people named John Early (1542758, 2065907, 3756462, 4170652, 4646491, 4416637, 5582538); picked 1542758'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: john-franklin
     name: John Franklin
     aliases: []
@@ -4148,6 +4344,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: john-mccombs
     name: John McCombs
     aliases: []
@@ -4164,6 +4361,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: john-novosad
     name: John Novosad
     aliases: []
@@ -4181,6 +4379,7 @@ comedians:
     tmdb_review: 'tmdb: 9 people named John Oliver (84292, 1320871, 134202, 1527783, 5645033, 2680362, 6207318, 4599341, 5067330); picked 84292'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: john-pinette
     name: John Pinette
     aliases: []
@@ -4190,6 +4389,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: johnny-casson
     name: Johnny Casson
     aliases: []
@@ -4206,6 +4406,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-25'
+    tmdb_history_checked: '2026-11-30'
   - slug: jon-richardson
     name: Jon Richardson
     aliases: []
@@ -4224,6 +4425,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is The Daily Show (UCwWhs_6x42TyRM4Wstoq8HA)'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: jonah-ray
     name: Jonah Ray
     aliases: []
@@ -4274,6 +4476,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: josh-blue
     name: Josh Blue
     aliases: []
@@ -4283,6 +4486,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: josh-glanc
     name: Josh Glanc
     aliases: []
@@ -4299,6 +4503,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: josh-johnson
     name: Josh Johnson
     aliases: []
@@ -4350,6 +4555,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: joyelle-nicole-johnson
     name: Joyelle Nicole Johnson
     aliases: []
@@ -4380,6 +4586,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: judith-lucy
     name: Judith Lucy
     aliases: []
@@ -4397,6 +4604,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Judy Gold (28024, 5073627); picked 28024'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: julie-kavner
     name: Julie Kavner
     aliases: []
@@ -4414,6 +4622,7 @@ comedians:
     tmdb_review: 'tmdb: 6 people named Julio Torres (1659144, 1517068, 2889445, 1126563, 6103170, 5780091); picked 1659144'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: justin-willman
     name: Justin Willman
     aliases: []
@@ -4493,6 +4702,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kathy-griffin
     name: Kathy Griffin
     aliases: []
@@ -4502,6 +4712,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: katie-boyle
     name: Katie Boyle
     aliases: []
@@ -4540,6 +4751,7 @@ comedians:
     tmdb_review: 'tmdb: 12 people named Keith Robinson (1280478, 1708073, 1429611, 1085614, 5367732, 3788361, 4009127, 4823866, 1406244, 5820881, 3136334, 2307931); picked 1429611'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kelsey-cook
     name: Kelsey Cook
     aliases: []
@@ -4581,6 +4793,7 @@ comedians:
     tmdb_review: 'tmdb: 10 people named Kevin Brennan (186043, 3126194, 3304179, 1238741, 5526121, 3229612, 5712927, 3841202, 5434481, 5751303); picked 186043'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-bridges
     name: Kevin Bridges
     aliases: []
@@ -4599,6 +4812,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Kevin Hart Golfs (UCCmD-f9YbHWXyLpEvaiKvEw)'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-harts
     name: Kevin Harts
     aliases: []
@@ -4616,6 +4830,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Kevin Heffernan (56251, 3125642); picked 56251'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-james
     name: Kevin James
     aliases: []
@@ -4629,6 +4844,7 @@ comedians:
     tmdb_review: 'tmdb: 11 people named Kevin James (32895, 2788551, 1354419, 4835383, 1242163, 1657084, 3299632, 2047953, 3720967, 5399467, 4181403); picked 32895'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-james-doyle
     name: Kevin James Doyle
     aliases: []
@@ -4645,6 +4861,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-nealon
     name: Kevin Nealon
     aliases: []
@@ -4654,6 +4871,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-pollak
     name: Kevin Pollak
     aliases: []
@@ -4663,6 +4881,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kevin-ryan
     name: Kevin Ryan
     aliases: []
@@ -4701,6 +4920,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Kristen Schaal - Topic (UC2NR9rIopwrkgOSJPkafJhQ)'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kristin-key
     name: Kristin Key
     aliases: []
@@ -4717,6 +4937,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kurt-braunohler
     name: Kurt Braunohler
     aliases: []
@@ -4726,6 +4947,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: kurtis-conner
     name: Kurtis Conner
     aliases: []
@@ -4742,6 +4964,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: lace-larrabee
     name: Lace Larrabee
     aliases: []
@@ -4751,6 +4974,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: lachlan-patterson
     name: Lachlan Patterson
     aliases: []
@@ -4767,6 +4991,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_history_checked: '2026-11-30'
   - slug: lara-beitz
     name: Lara Beitz
     aliases: []
@@ -4801,6 +5026,7 @@ comedians:
     tmdb_review: 'tmdb: 7 people named Larry Miller (1211, 2829837, 1330712, 4224188, 4197287, 3978773, 6147136); picked 1211'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: larry-the-cable-guy
     name: Larry the Cable Guy
     aliases: []
@@ -4817,6 +5043,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: lavell-crawford
     name: Lavell Crawford
     aliases: []
@@ -4826,6 +5053,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: leanne-morgan
     name: Leanne Morgan
     aliases: []
@@ -4843,6 +5071,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Lee Evans (7400, 2526834, 5166468, 2662896, 5516965); picked 7400'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: lee-kimbrell
     name: Lee Kimbrell
     aliases: []
@@ -4873,6 +5102,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: lenny-henry
     name: Lenny Henry
     aliases: []
@@ -4932,6 +5162,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Lil Rel Howery - Topic (UCYxENBnhD1q8FYMk3PlIpJg)'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: lisa-ann-walter
     name: Lisa Ann Walter
     aliases: []
@@ -4955,6 +5186,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: liza-treyger
     name: Liza Treyger
     aliases: []
@@ -4964,6 +5196,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: lloyd-langford
     name: Lloyd Langford
     aliases: []
@@ -5002,6 +5235,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Louie Anderson (44795, 2039242, 1526792); picked 44795'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: louis-c-k
     name: Louis C.K.
     aliases: []
@@ -5030,6 +5264,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Louis Katz (2141418, 4331741); picked 4331741'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: loyiso-gola
     name: Loyiso Gola
     aliases: []
@@ -5095,6 +5330,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: maeve-higgins
     name: Maeve Higgins
     aliases: []
@@ -5105,6 +5341,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Maeve Higgins (1237054, 6396016); picked 1237054'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: maggie-faris
     name: Maggie Faris
     aliases: []
@@ -5142,6 +5379,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: marcella-arguello
     name: Marcella Arguello
     aliases: []
@@ -5165,6 +5403,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: marcus-d-wiley
     name: Marcus D. Wiley
     aliases: []
@@ -5181,6 +5420,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: maria-bamford
     name: Maria Bamford
     aliases: []
@@ -5190,6 +5430,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: mario-adrion
     name: Mario Adrion
     aliases: []
@@ -5220,6 +5461,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: mark-thomas
     name: Mark Thomas
     aliases: []
@@ -5244,6 +5486,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Marlon Wayans (9562, 5124272); picked 9562'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: martin-lawrence
     name: Martin Lawrence
     aliases: []
@@ -5254,6 +5497,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Martin Lawrence (78029, 2204604); picked 78029'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: martin-short
     name: Martin Short
     aliases: []
@@ -5264,6 +5508,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Martin Short (519, 3855976, 2171743, 4952669); picked 519'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: mary-basmadjian
     name: Mary Basmadjian
     aliases: []
@@ -5287,6 +5532,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: matt-braunger
     name: Matt Braunger
     aliases: []
@@ -5297,6 +5543,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Matt Braunger (208685, 5475629); picked 208685'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: matt-fulchiron
     name: Matt Fulchiron
     aliases: []
@@ -5306,6 +5553,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: matt-green
     name: Matt Green
     aliases: []
@@ -5322,6 +5570,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-27'
+    tmdb_history_checked: '2026-11-30'
   - slug: matt-mccarthy
     name: Matt McCarthy
     aliases: []
@@ -5332,6 +5581,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Matt McCarthy (2004307, 2267827, 4063371, 1580159, 3030006); picked 2004307'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: matt-mccusker
     name: Matt McCusker
     aliases: []
@@ -5369,6 +5619,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: matthew-broussard
     name: Matthew Broussard
     aliases: []
@@ -5379,6 +5630,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Matthew Broussard (3082799, 238079); picked 3082799'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mau-nieto
     name: Mau Nieto
     aliases: []
@@ -5409,6 +5661,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: megan-gailey
     name: Megan Gailey
     aliases: []
@@ -5418,6 +5671,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mel-brooks
     name: Mel Brooks
     aliases: []
@@ -5444,6 +5698,7 @@ comedians:
     checked: false
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mervyn-rozz
     name: Mervyn Rozz
     aliases: []
@@ -5461,6 +5716,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is MMA Che (UC8qJ5LhpoW1jeqx5yLAiC_w)'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: michael-ian-black
     name: Michael Ian Black
     aliases: []
@@ -5485,6 +5741,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Michael Kosta (1681997, 2887151); picked 1681997'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: michael-mcintyre
     name: Michael McIntyre
     aliases: []
@@ -5495,6 +5752,7 @@ comedians:
     tmdb_review: 'tmdb: 7 people named Michael McIntyre (77297, 2404306, 1959734, 1815190, 3895012, 1815189, 4784610); picked 77297'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: michelle-buteau
     name: Michelle Buteau
     aliases: []
@@ -5504,6 +5762,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: michelle-wolf
     name: Michelle Wolf
     aliases: []
@@ -5514,6 +5773,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Michelle Wolf (1710444, 5207173); picked 1710444'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mick-foley
     name: Mick Foley
     aliases: []
@@ -5523,6 +5783,13 @@ comedians:
     tracked: false
   - slug: mick-miller
     name: Mick Miller
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
+  - slug: micky-flanagan
+    name: Micky Flanagan
     aliases: []
     tmdb_id: null
     youtube_channel_id: null
@@ -5544,6 +5811,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mike-bubbins
     name: Mike Bubbins
     aliases: []
@@ -5567,6 +5835,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mike-epps
     name: Mike Epps
     aliases: []
@@ -5590,6 +5859,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mike-hanford
     name: Mike Hanford
     aliases: []
@@ -5606,6 +5876,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mike-rice
     name: Mike Rice
     aliases: []
@@ -5630,6 +5901,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Mike Vecchione (2081963, 2829413); picked 2081963'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mike-yard
     name: Mike Yard
     aliases: []
@@ -5639,6 +5911,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: miles-jupp
     name: Miles Jupp
     aliases: []
@@ -5663,6 +5936,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Milton Jones (1243624, 5046499, 4104361, 6085302); picked 1243624'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: miranda-sings
     name: Miranda Sings
     aliases: []
@@ -5679,6 +5953,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mo-amer
     name: Mo Amer
     aliases: []
@@ -5688,6 +5963,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: mo-gilligan
     name: Mo Gilligan
     aliases: []
@@ -5725,6 +6001,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: monique
     name: Mo'Nique
     aliases: []
@@ -5738,6 +6015,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Monique Parent (UCgdUicXOtV5eqfuDSEVMRmA)'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: morgan-jay
     name: Morgan Jay
     aliases: []
@@ -5755,6 +6033,7 @@ comedians:
     tmdb_review: 'tmdb: 3 people named Morgan Murphy (210386, 4481237, 3589823); picked 210386'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: morgana-oreilly
     name: Morgana O'Reilly
     aliases: []
@@ -5771,6 +6050,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: moses-storm
     name: Moses Storm
     aliases: []
@@ -5787,6 +6067,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-28'
+    tmdb_history_checked: '2026-11-30'
   - slug: ms-pat
     name: Ms. Pat
     aliases: []
@@ -5806,6 +6087,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: naomi-ekperigin
     name: Naomi Ekperigin
     aliases: []
@@ -5816,6 +6098,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Couples Therapy Podcast (UCBMhZaDCebGNamziVMIHguw)'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: natalia-valdebenito
     name: Natalia Valdebenito
     aliases: []
@@ -5839,6 +6122,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: natasha-vaynblat
     name: Natasha Vaynblat
     aliases: []
@@ -5855,6 +6139,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nate-craig
     name: Nate Craig
     aliases: []
@@ -5864,6 +6149,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nate-jackson
     name: Nate Jackson
     aliases: []
@@ -5887,6 +6173,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: naveen-richard
     name: Naveen Richard
     aliases: []
@@ -5903,6 +6190,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: neil-patrick-harris
     name: Neil Patrick Harris
     aliases: []
@@ -5940,6 +6228,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nick-mullen
     name: Nick Mullen
     aliases: []
@@ -5963,6 +6252,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nick-thune
     name: Nick Thune
     aliases: []
@@ -5973,6 +6263,7 @@ comedians:
     tmdb_review: 'tmdb: 2 people named Nick Thune (216147, 3734527); picked 216147'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nick-whitmer
     name: Nick Whitmer
     aliases: []
@@ -6010,6 +6301,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nimesh-patel
     name: Nimesh Patel
     aliases: []
@@ -6020,6 +6312,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Nimesh Patel (2240822, 5373352, 5316321, 5796711); picked 2240822'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: nina-conti
     name: Nina Conti
     aliases: []
@@ -6064,6 +6357,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: norm-macdonald
     name: Norm MacDonald
     aliases: []
@@ -6073,6 +6367,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: oates
     name: Oates
     aliases: []
@@ -6131,6 +6426,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: papp-johnson
     name: Papp Johnson
     aliases: []
@@ -6148,6 +6444,7 @@ comedians:
     tmdb_review: 'tmdb: 4 people named Pat Regan (2166900, 4702055, 978297, 5538625); picked 2166900'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: patrice-oneal
     name: Patrice O'Neal
     aliases: []
@@ -6158,6 +6455,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     youtube_review: "youtube: no exact channel; closest is Patrice O'Neal - Topic (UC89U4mXuBUZ_6p58FgdaEkg)"
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: patrick-hastie
     name: Patrick Hastie
     aliases: []
@@ -6174,6 +6472,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: paul-chowdhry
     name: Paul Chowdhry
     aliases: []
@@ -6197,6 +6496,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: paul-foot
     name: Paul Foot
     aliases: []
@@ -6214,6 +6514,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Paul Mooney (81149, 5352650, 6190990, 1919774, 2523413); picked 81149'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: paul-reiser
     name: Paul Reiser
     aliases: []
@@ -6231,6 +6532,7 @@ comedians:
     tmdb_review: 'tmdb: 9 people named Paul Rodriguez (1246581, 55259, 1498779, 2846342, 2208327, 4551884, 3411618, 3373716, 6287529); picked 55259'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: paul-virzi
     name: Paul Virzi
     aliases: []
@@ -6247,6 +6549,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: pauly-shore
     name: Pauly Shore
     aliases: []
@@ -6261,6 +6564,13 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+  - slug: pete-correale
+    name: Pete Correale
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: pete-davidson
     name: Pete Davidson
     aliases: []
@@ -6270,6 +6580,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: pete-holmes
     name: Pete Holmes
     aliases: []
@@ -6280,6 +6591,7 @@ comedians:
     tmdb_review: 'tmdb: 5 people named Pete Holmes (1177838, 4061023, 1180816, 2732550, 4891575); picked 1177838'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-29'
+    tmdb_history_checked: '2026-11-30'
   - slug: peter-kay
     name: Peter Kay
     aliases: []
@@ -6298,11 +6610,13 @@ comedians:
     name: Phil Hanley
     aliases: []
     tmdb_id: 1805214
-    youtube_channel_id: null
+    youtube_channel_id: UC-r4Tg3nBRALtxJn12fFP_Q
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Phil Hanley (1805214, 1805215); picked 1805214'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: phil-pointer
     name: Phil Pointer
     aliases: []
@@ -6321,10 +6635,12 @@ comedians:
     name: Phoebe Robinson
     aliases: []
     tmdb_id: 1837786
-    youtube_channel_id: null
+    youtube_channel_id: UCauf0PSd_yGv5oh1aZrFU3g
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: phyllis-diller
     name: Phyllis Diller
     aliases: []
@@ -6334,6 +6650,9 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 3 people named Phyllis Diller (89784, 3214329, 4275776); picked 89784'
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is Phyllis Diller - Topic (UCjExUzCVsMj_eTwiGQkTYvw)'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: pierce-campion
     name: Pierce Campion
     aliases: []
@@ -6366,10 +6685,12 @@ comedians:
     name: Punkie Johnson
     aliases: []
     tmdb_id: 2386815
-    youtube_channel_id: null
+    youtube_channel_id: UCGhFPtbKspSjmEgou72n3hw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: quincy-jones
     name: Quincy Jones
     aliases: []
@@ -6402,20 +6723,23 @@ comedians:
     name: Rachel Feinstein
     aliases: []
     tmdb_id: 1196176
-    youtube_channel_id: null
+    youtube_channel_id: UC_sSx_kU0qyNImw9RdmZhHA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Rachel Feinstein (1196176, 2691087); picked 1196176'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: rachel-mac
     name: Rachel Mac
     aliases: []
     tmdb_id: null
-    youtube_channel_id: null
+    youtube_channel_id: UCdSDjIKhvRBmFRPe4rce6oA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Rachel MacKall (3495192)'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
   - slug: rachel-scanlon
     name: Rachel Scanlon
     aliases: []
@@ -6446,6 +6770,9 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 6 people named Rafael Barbosa (3976608, 2602097, 3094278, 4895157, 4854499, 5831295); picked 4854499'
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is Ralph Barbosa (UCig7yLclHXS2L2tRueSB5Xw)'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: rahul-subramanian
     name: Rahul Subramanian
     aliases: []
@@ -6476,14 +6803,18 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: no person found'
     tmdb_attempted: '2026-11-19'
+    youtube_review: 'youtube: no exact channel; closest is Ralph Barbosa (UCig7yLclHXS2L2tRueSB5Xw)'
+    youtube_attempted: '2026-11-30'
   - slug: ralphie-may
     name: Ralphie May
     aliases: []
     tmdb_id: 125933
-    youtube_channel_id: null
+    youtube_channel_id: UCxtgdhgFvlgkSTJx3pojwWA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: ramy-youssef
     name: Ramy Youssef
     aliases: []
@@ -6509,26 +6840,32 @@ comedians:
     name: Ray Romano
     aliases: []
     tmdb_id: 15757
-    youtube_channel_id: null
+    youtube_channel_id: UCDpvjTZ0PPQqXMzRqQ22Vag
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: redd-foxx
     name: Redd Foxx
     aliases: []
     tmdb_id: 56949
-    youtube_channel_id: null
+    youtube_channel_id: UC0hQcYrEz_dnlft43pnOJgQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: reggie-watts
     name: Reggie Watts
     aliases: []
     tmdb_id: 223879
-    youtube_channel_id: null
+    youtube_channel_id: UCNJcbcOqXHsaVGOJC0OE6AA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: renee-gauthier
     name: Renee Gauthier
     aliases: []
@@ -6547,10 +6884,12 @@ comedians:
     name: Rhys Darby
     aliases: []
     tmdb_id: 82666
-    youtube_channel_id: null
+    youtube_channel_id: UCTvx8IPKmR67H47IyYK1lWA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: rhys-james
     name: Rhys James
     aliases: []
@@ -6576,19 +6915,23 @@ comedians:
     name: Rich Vos
     aliases: []
     tmdb_id: 1225924
-    youtube_channel_id: null
+    youtube_channel_id: UCjQbMGeRBDp-e4UnKbAQ26A
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Rich Vos (1225924, 4734518); picked 1225924'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: richard-belzer
     name: Richard Belzer
     aliases: []
     tmdb_id: 32396
-    youtube_channel_id: null
+    youtube_channel_id: UCEjxiKmk88lcm-Os1cbkeCA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: richard-herring
     name: Richard Herring
     aliases: []
@@ -6600,19 +6943,23 @@ comedians:
     name: Richard Jeni
     aliases: []
     tmdb_id: 53402
-    youtube_channel_id: null
+    youtube_channel_id: UCK-TZKoeTtaRjQV6LmNcpDQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: richard-lewis
     name: Richard Lewis
     aliases: []
     tmdb_id: 6105
-    youtube_channel_id: null
+    youtube_channel_id: UCEOQ9pSmMEIqfhtCDa2JORw
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 17 people named Richard Lewis (6105, 2457462, 2837437, 1423698, 4604638, 5877367, 2919567, 4032877, 5865639, 4114976, 2162945, 4720923, 3543251, 3818213, 5394159, 5059976, 4097013); picked 6105'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: richard-pryor
     name: Richard Pryor
     aliases: []
@@ -6624,11 +6971,12 @@ comedians:
     name: Richie Redding
     aliases: []
     tmdb_id: null
-    youtube_channel_id: null
+    youtube_channel_id: UCyqkdFpzfrT7C4JoH75Z7ZA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no person found'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
   - slug: rick-mercer
     name: Rick Mercer
     aliases: []
@@ -6661,10 +7009,12 @@ comedians:
     name: Riki Lindhome
     aliases: []
     tmdb_id: 453
-    youtube_channel_id: null
+    youtube_channel_id: UCpg4SSEofXiCdlqyDfmLzXQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: river-butcher
     name: River Butcher
     aliases: []
@@ -6676,10 +7026,12 @@ comedians:
     name: Rob Delaney
     aliases: []
     tmdb_id: 1091324
-    youtube_channel_id: null
+    youtube_channel_id: UCs-Z3x32np_qHhcRVOkkbGw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: rob-gronkowski
     name: Rob Gronkowski
     aliases: []
@@ -6712,28 +7064,34 @@ comedians:
     name: Robert Klein
     aliases: []
     tmdb_id: 26715
-    youtube_channel_id: null
+    youtube_channel_id: UC2a7CS-jpoXDAwwQ6wqENSg
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 5 people named Robert Klein (26715, 1366645, 3650974, 4459480, 5801551); picked 26715'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: robert-schimmel
     name: Robert Schimmel
     aliases: []
     tmdb_id: 95197
-    youtube_channel_id: null
+    youtube_channel_id: UCKQKgChoH83LBljmkkGUNew
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: robin-harris
     name: Robin Harris
     aliases: []
     tmdb_id: 15535
-    youtube_channel_id: null
+    youtube_channel_id: UCWnecnVOH9jSrWEqT1yhPgQ
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 6 people named Robin Harris (15535, 1155162, 2913287, 5991470, 2332596, 6365778); picked 15535'
     tmdb_attempted: '2026-11-19'
+    youtube_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: robin-tran
     name: Robin Tran
     aliases: []
@@ -6750,6 +7108,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 10 people named Robin Williams (2157, 5435168, 2010415, 2714381, 3521670, 5347894, 4170949, 5071380, 2572092, 6224360); picked 2157'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rod-quantock
     name: Rod Quantock
     aliases: []
@@ -6772,6 +7131,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rodrigo-marques
     name: Rodrigo Marques
     aliases: []
@@ -6808,6 +7168,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ron-james
     name: Ron James
     aliases: []
@@ -6818,10 +7179,13 @@ comedians:
   - slug: ron-taylor
     name: Ron Taylor
     aliases: []
-    tmdb_id: null
+    tmdb_id: 81776
     youtube_channel_id: null
     followed: false
     tracked: true
+    tmdb_review: 'tmdb: 12 people named Ron Taylor (81776, 1330715, 1223613, 3093571, 4683687, 2515294, 116899, 6595372, 89872, 4291575, 3297521, 4973765); picked 81776'
+    tmdb_attempted: '2026-11-30'
+    tmdb_history_checked: '2026-11-30'
   - slug: ron-white
     name: Ron White
     aliases: []
@@ -6844,6 +7208,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rory-oneill
     name: Rory O'Neill
     aliases: []
@@ -6860,6 +7225,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 2 people named Rory Scovel (509193, 5791622); picked 509193'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rose-matafeo
     name: Rose Matafeo
     aliases: []
@@ -6875,6 +7241,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rosebud-baker
     name: Rosebud Baker
     aliases: []
@@ -6883,6 +7250,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: rowan-atkinson
     name: Rowan Atkinson
     aliases: []
@@ -6891,6 +7259,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: roy-blount-jr
     name: Roy Blount, Jr.
     aliases: []
@@ -6899,6 +7268,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: roy-chubby-brown
     name: Roy 'Chubby' Brown
     aliases: []
@@ -6914,6 +7284,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ruby-karp
     name: Ruby Karp
     aliases: []
@@ -6957,6 +7328,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ryan-goldsher
     name: Ryan Goldsher
     aliases: []
@@ -7021,6 +7393,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sam-kinison
     name: Sam Kinison
     aliases: []
@@ -7029,6 +7402,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sam-miller
     name: Sam Miller
     aliases: []
@@ -7044,6 +7418,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sam-nicoresti
     name: Sam Nicoresti
     aliases: []
@@ -7080,6 +7455,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: samantha-hale
     name: Samantha Hale
     aliases: []
@@ -7131,6 +7507,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 2 people named Sara Schaefer (1230226, 6197597); picked 1230226'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sarah-colonna
     name: Sarah Colonna
     aliases: []
@@ -7161,6 +7538,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 3 people named Sarah Silverman (7404, 5691597, 6282687); picked 7404'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sarah-tollemache
     name: Sarah Tollemache
     aliases: []
@@ -7169,6 +7547,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sasheer-zamata
     name: Sasheer Zamata
     aliases: []
@@ -7177,6 +7556,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sashi-perera
     name: Sashi Perera
     aliases: []
@@ -7213,6 +7593,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sean-mcloughlin
     name: Sean McLoughlin
     aliases: []
@@ -7229,6 +7610,7 @@ comedians:
     tracked: true
     tmdb_review: "tmdb: 14 people named Sean O'Connor (3321116, 6419652, 1227829, 6012916, 6270149, 3055102, 3609325, 6101959, 2265815, 3469970, 6140242, 4597831, 4434538, 4899610); picked 6140242"
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sean-patton
     name: Sean Patton
     aliases: []
@@ -7237,6 +7619,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: seann-walsh
     name: Seann Walsh
     aliases: []
@@ -7260,6 +7643,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 2 people named Sebastian Maniscalco (299743, 6441120); picked 299743'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sebastian-marcelo
     name: Sebastian Marcelo
     aliases: []
@@ -7289,6 +7673,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: shane-gillis
     name: Shane Gillis
     aliases: []
@@ -7298,6 +7683,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 4 people named Shane Gillis (3231008, 2467383, 4506681, 4278595); picked 3231008'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: shane-mauss
     name: Shane Mauss
     aliases: []
@@ -7306,6 +7692,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: shane-torres
     name: Shane Torres
     aliases: []
@@ -7363,6 +7750,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sindhu-vee
     name: Sindhu Vee
     aliases: []
@@ -7399,6 +7787,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: sommore
     name: Sommore
     aliases: []
@@ -7435,6 +7824,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: stephen-lynch
     name: Stephen Lynch
     aliases: []
@@ -7458,6 +7848,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 3 people named Steve Agee (559457, 4513727, 5548189); picked 559457'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: steve-byrne
     name: Steve Byrne
     aliases: []
@@ -7473,6 +7864,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: steve-delaney
     name: Steve Delaney
     aliases: []
@@ -7489,6 +7881,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 4 people named Steve Harvey (82587, 1408848, 2089460, 6059519); picked 82587'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: steve-martin
     name: Steve Martin
     aliases: []
@@ -7498,6 +7891,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 12 people named Steve Martin (67773, 5398639, 2167143, 1699605, 5419052, 1865817, 556798, 1941962, 5687226, 1901622, 2954668, 6665376); picked 67773'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: steve-o
     name: Steve-O
     aliases: []
@@ -7535,6 +7929,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 10 people named Steven Wright (3214, 2210711, 2689014, 2886905, 5892545, 4229516, 6235048, 2480777, 6472113, 6598561); picked 3214'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: stewart-francis
     name: Stewart Francis
     aliases: []
@@ -7606,6 +8001,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tabari-mccoy
     name: Tabari McCoy
     aliases: []
@@ -7642,6 +8038,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: ted-alexandro
     name: Ted Alexandro
     aliases: []
@@ -7650,6 +8047,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tevin-mandal-williams
     name: Tevin 'Mandal' Williams
     aliases: []
@@ -7708,6 +8106,7 @@ comedians:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tig-notaro
     name: Tig Notaro
     aliases: []
@@ -7716,6 +8115,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tim-dillon
     name: Tim Dillon
     aliases: []
@@ -7725,6 +8125,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 2 people named Tim Dillon (2419859, 1973600); picked 2419859'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tim-hawkins
     name: Tim Hawkins
     aliases: []
@@ -7761,6 +8162,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: todd-glass
     name: Todd Glass
     aliases: []
@@ -7769,6 +8171,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tom-achilles
     name: Tom Achilles
     aliases: []
@@ -7819,6 +8222,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tom-segura
     name: Tom Segura
     aliases: []
@@ -7827,6 +8231,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tom-thakkar
     name: Tom Thakkar
     aliases: []
@@ -7835,6 +8240,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tom-walker
     name: Tom Walker
     aliases: []
@@ -7850,6 +8256,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tony-daro
     name: Tony Daro
     aliases: []
@@ -7880,6 +8287,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 3 people named Tony Woods (3828166, 1529912, 3633946); picked 3633946'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: torching-2024
     name: Torching 2024
     aliases: []
@@ -7896,6 +8304,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 2 people named Tracey Ullman (30364, 4892348); picked 30364'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: tracy-morgan
     name: Tracy Morgan
     aliases: []
@@ -7905,6 +8314,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 3 people named Tracy Morgan (56903, 1998108, 5421485); picked 56903'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: trae-crowder
     name: Trae Crowder
     aliases: []
@@ -7921,6 +8331,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 9 people named Trevor Moore (84834, 2276758, 3194875, 2853869, 4529175, 3266973, 5449227, 6373218, 5846575); picked 84834'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: trevor-noah
     name: Trevor Noah
     aliases: []
@@ -7929,6 +8340,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: trevor-wallace
     name: Trevor Wallace
     aliases: []
@@ -8000,6 +8412,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: victor-borge
     name: Victor Borge
     aliases: []
@@ -8009,6 +8422,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 4 people named Victor Borge (214904, 1388738, 4651671, 4651664); picked 214904'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: vik-pandya
     name: Vik Pandya
     aliases: []
@@ -8031,6 +8445,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: vittorio-angelone
     name: Vittorio Angelone
     aliases: []
@@ -8053,6 +8468,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: whitmer-thomas
     name: Whitmer Thomas
     aliases: []
@@ -8068,6 +8484,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: wil-anderson
     name: Wil Anderson
     aliases: []
@@ -8098,6 +8515,7 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 4 people named Will Miles (3111561, 3721718, 1402892, 5426846); picked 1402892'
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: will-wood
     name: Will Wood
     aliases: []
@@ -8120,6 +8538,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: wyatt-cenac
     name: Wyatt Cenac
     aliases: []
@@ -8128,6 +8547,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: wyatt-feegrado
     name: Wyatt Feegrado
     aliases: []
@@ -8143,6 +8563,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: yannis-pappas
     name: Yannis Pappas
     aliases: []
@@ -8151,6 +8572,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: yedoye-travis
     name: Yedoye Travis
     aliases: []
@@ -8166,6 +8588,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: zach-galifianakis
     name: Zach Galifianakis
     aliases: []
@@ -8174,6 +8597,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
+    tmdb_history_checked: '2026-11-30'
   - slug: zach-peterson
     name: Zach Peterson
     aliases: []
