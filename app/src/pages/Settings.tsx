@@ -22,6 +22,14 @@ export function notASpecialUrl(id: string, title: string): string | null {
   return `https://github.com/${repo}/issues/new?${q}`;
 }
 
+export function addComedianUrl(names: string[] = []): string | null {
+  const repo = repoSlug();
+  if (!repo) return null;
+  const q = new URLSearchParams({ template: 'add-comedian.yml', title: names.length === 1 ? `Add comedian: ${names[0]}` : 'Add comedians' });
+  if (names.length) q.set('comedians', names.join('\n'));
+  return `https://github.com/${repo}/issues/new?${q}`;
+}
+
 export function missingSpecialUrl(prefill: Record<string, string> = {}): string | null {
   const repo = repoSlug();
   if (!repo) return null;
@@ -125,12 +133,17 @@ export function Settings() {
 
       <Section title="Data">
         <p class="muted small">
+          A comedian missing entirely? <b>Add comedians</b> opens a short GitHub form: paste one name per line. The
+          next nightly run looks them up and checks their whole career.
+        </p>
+        <p class="muted small">
           {db.specials.length.toLocaleString()} specials · database built {new Date(db.generated).toLocaleString()}
           {db.last_run && <> · last collected {new Date(db.last_run).toLocaleDateString()}</>}
         </p>
         <div class="inline">
           <button class="btn" onClick={doRefresh} disabled={refreshing.value}>{refreshing.value ? 'Refreshing…' : 'Refresh data'}</button>
           {report && <a class="btn" href={report} target="_blank" rel="noopener">Report missing special</a>}
+          {addComedianUrl() && <a class="btn" href={addComedianUrl()!} target="_blank" rel="noopener">Add comedians</a>}
         </div>
       </Section>
 

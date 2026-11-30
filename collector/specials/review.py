@@ -15,6 +15,7 @@ GITHUB_API = "https://api.github.com"
 QUEUE_LABEL = "review-queue"
 REPORT_LABEL = "missing-special"
 REMOVE_LABEL = "not-a-special"
+ADD_LABEL = "add-comedian"
 
 
 # --- the queue as markdown ---------------------------------------------------
@@ -256,6 +257,39 @@ def apply_removal_requests(http, token: str, repo_slug: str, state: State) -> in
         http.send_json("PATCH", i["url"], {"state": "closed", "state_reason": "completed"}, headers=h)
         done += 1
     return done
+
+
+def apply_add_requests(http, token: str, repo_slug: str, state: State) -> int:
+    """`add-comedian` issues (from the app's Add comedians button): add them, reply, close."""
+    from . import comedians
+    h = _gh_headers(token)
+    issues = http.get_json(f"{GITHUB_API}/repos/{repo_slug}/issues",
+                           params={"labels": ADD_LABEL, "state": "open", "per_page": 100}, headers=h)
+    total = 0
+    for i in issues:
+        if "pull_request" in i:
+            continue
+        f = parse_issue_form(i.get("body") or "")
+        raw = f.get("comedians") or f.get("comedian") or f.get("names") or ""
+        names = [n.strip(" -*•\t") for n in re.split(r"[\n;]", raw) if n.strip(" -*•\t")]
+        if not names:
+            http.send_json("POST", f"{i['url']}/comments", {"body": "No names found. Put one name per line in "
+                           "the Comedians box, then edit the issue; the next nightly run tries again."}, headers=h)
+            continue
+        one = len(names) == 1
+        lines = []
+        for n in names[:200]:
+            slug, status = comedians.add(state, n, youtube=f.get("youtube channel (optional)") if one else None,
+                                         tmdb=f.get("tmdb page (optional)") if one else None)
+            lines.append(f"- {n}: {status}")
+        total += len(names)
+        http.send_json("POST", f"{i['url']}/comments", {"body": "\n".join(lines) + (
+            "\n\nTheir TMDB and YouTube IDs are looked up and their whole TMDB career is checked in this run, "
+            "so their specials show up in the app once it deploys. YouTube channels are looked up 25 a night. "
+            "If a name matched the wrong person, it's listed under *Comedians to check* in the review queue.")},
+                       headers=h)
+        http.send_json("PATCH", i["url"], {"state": "closed", "state_reason": "completed"}, headers=h)
+    return total
 
 
 # --- terminal review -----------------------------------------------------------

@@ -8,6 +8,8 @@ collectors:
     lookback_days: 60         # nightly: re-check specials released this recently
     lookahead_days: 365       # and anything announced up to this far ahead
     person_credits: true      # also check the movie credits of tracked comedians with a TMDB ID
+    history_rescan_days: 180  # re-check each comedian's whole career this often (new ones right away)
+    history_per_night: 400    # cap on whole-career checks per run
     max_pages: 200
   wikipedia:
     enabled: true
