@@ -46,20 +46,59 @@ def keyword_ids(ctx: Context) -> list[int]:
 
 
 def find_person(ctx: Context, name: str) -> tuple[int | None, str | None]:
-    """(person id, review note). Only exact-name matches are taken automatically."""
+    """(person id, review note).
+
+    Several people often share a comedian's name (TMDB has 12 Ron Taylors). Popularity
+    picks the famous actor, so instead score each same-name person by how many of their
+    credits look like their own stand-up specials, and take the best.
+    """
     res = _get(ctx, "/search/person", query=name)
     exact = [p for p in res.get("results", []) if norm(p.get("name", "")) == norm(name)]
     if len(exact) == 1:
         return exact[0]["id"], None
     if len(exact) > 1:
-        acting = [p for p in exact if p.get("known_for_department") == "Acting"]
-        best = max(acting or exact, key=lambda p: p.get("popularity") or 0)
+        scored = []
+        for p in exact[:12]:
+            try:
+                credits = _get(ctx, f"/person/{p['id']}/movie_credits").get("cast", [])
+            except Exception:
+                credits = []
+            score = 0
+            for m in credits:
+                f = credit_flags(m, name)
+                if f:
+                    score += 2 if "named_title" in f else 1
+            scored.append((score, p.get("popularity") or 0, p["id"]))
+        scored.sort(reverse=True)
+        best_score, _, best = scored[0]
         ids = ", ".join(str(p["id"]) for p in exact)
-        return best["id"], f"tmdb: {len(exact)} people named {name} ({ids}); picked {best['id']}"
+        if best_score and (len(scored) == 1 or best_score > scored[1][0]):
+            return best, None                       # one of them clearly has the specials
+        why = "none has special-shaped credits" if not best_score else "several have special-shaped credits"
+        return best, f"tmdb: {len(exact)} people named {name} ({ids}); {why}; picked {best}"
     if res.get("results"):
         p = res["results"][0]
         return None, f"tmdb: no exact match; closest is {p.get('name')} ({p['id']})"
     return None, "tmdb: no person found"
+
+
+def search_titles(ctx: Context, name: str) -> list[int]:
+    """Movies whose title starts with the comedian's name ("Ron Taylor: Avalanche").
+
+    Specials on TMDB are titled this way far more consistently than they're tagged or
+    credited, so this finds them even when the person match is wrong or missing.
+    """
+    out: list[int] = []
+    n = norm(name)
+    for page in (1, 2):
+        res = _get(ctx, "/search/movie", query=name, include_adult="false", page=page)
+        for m in res.get("results", []):
+            t = norm(m.get("title") or "")
+            if t.startswith(n + " ") or t == n:
+                out.append(m["id"])
+        if page >= (res.get("total_pages") or 1):
+            break
+    return out
 
 
 def collect(ctx: Context) -> list[dict]:
@@ -105,6 +144,19 @@ def collect(ctx: Context) -> list[dict]:
                 if full and str(m["id"]) in known and not (d and start <= d <= end):
                     continue                       # already in the database; nothing new to learn
                 movie_ids.setdefault(m["id"], set()).update({"person_credit", f"credit_of:{slug}"} | flags)
+
+    if cfg.get("title_search", True):
+        known = {k.split(":", 1)[1] for k in ctx.known_ids if k.startswith("tmdb:")}
+        names = {c["slug"]: c.get("name") or c["slug"] for c in ctx.comedians if c.get("slug")}
+        for slug in sorted(ctx.tmdb_name_search):
+            try:
+                hits = search_titles(ctx, names.get(slug, slug))
+            except Exception as e:
+                ctx.warn(f"tmdb: title search for {slug}: {e}")
+                continue
+            for mid in hits:
+                if str(mid) not in known:
+                    movie_ids.setdefault(mid, set()).update({"person_credit", "name_search", f"credit_of:{slug}"})
 
     out = []
     for mid, how in sorted(movie_ids.items()):
@@ -174,8 +226,8 @@ def to_candidate(ctx: Context, m: dict, keyword_ids_: list[int], how: set[str]) 
         is_self = "self_credit" in how
         top_name = cast_names[0] if cast_names else None
         top = top_name is None or any(norm(top_name) == norm(n) for n in names)
-        if DOCUMENTARY_GENRE in genres and not (named and is_self):
-            return None
+        if DOCUMENTARY_GENRE in genres and not (named and (is_self or (top and len(cast) <= 3))):
+            return None                  # specials are sometimes filed as documentaries; real docs have big casts
         solo = top and (len(cast) <= 6 or named)
         if named and (is_self or top) and solo:
             evidence += ["special_shaped_title", "solo_credit"]

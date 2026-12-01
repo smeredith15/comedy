@@ -19,12 +19,12 @@ from .config import Repo, dump_yaml, load_yaml
 
 SPECIAL_FIELDS = [
     "id", "title", "performers", "status", "format", "runtime_min", "language",
-    "release_date", "public_release_date", "platforms", "ids", "alt_ids", "sources",
+    "release_date", "date_precision", "public_release_date", "platforms", "ids", "alt_ids", "sources",
     "hidden", "first_seen", "updated",
 ]
 CANDIDATE_FIELDS = [
     "id", "source", "source_key", "title", "raw_title", "performers", "performer_names",
-    "release_date", "runtime_min", "language", "platforms", "ids", "url", "channel",
+    "release_date", "date_precision", "runtime_min", "language", "platforms", "ids", "url", "channel",
     "evidence", "showcase", "trusted", "reasons", "match", "first_seen", "updated",
 ]
 REJECTED_FIELDS = ["id", "source", "performer_names", "title", "release_date", "runtime_min", "url",

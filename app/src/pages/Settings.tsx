@@ -149,13 +149,14 @@ export function Settings() {
 
       <Section title="About">
         <p class="small">
-          A personal, non-commercial project. Specials are collected nightly from TMDB, Wikipedia and YouTube.
+          A personal, non-commercial project. Specials are collected nightly from TMDB, Wikipedia and YouTube, and weekly from IMDb.
         </p>
         <p class="small attribution">
           <img src={`${import.meta.env.BASE_URL}icons/tmdb.svg`} alt="TMDB" height={14}
             onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
           <span>This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability by JustWatch, via TMDB.</span>
         </p>
+        <p class="small muted">Information courtesy of IMDb (<a href="https://www.imdb.com" target="_blank" rel="noopener">https://www.imdb.com</a>). Used with permission.</p>
         <p class="small muted">Facts from Wikipedia link back to the source page. YouTube data is used under the YouTube API Services Terms of Service.</p>
       </Section>
     </div>

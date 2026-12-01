@@ -207,3 +207,67 @@ def test_new_comedians_get_their_whole_career_checked(repo, config, state):
     assert state.comedian("bob-sample")["tmdb_history_checked"] == TODAY.isoformat()
     # The next night only looks at recent credits again.
     assert pipeline.history_due(state, config, TODAY) == set()
+
+
+def _tmdb_base():
+    return {"/3/search/keyword": {"results": [{"id": 9716, "name": "stand-up comedy"}]},
+            "/3/discover/movie": {"total_pages": 1, "results": []}}
+
+
+def test_wrong_same_name_person_still_finds_named_special(repo, config, state):
+    """The 'Ron Taylor: Avalanche' case: list points at an actor with the same name."""
+    state.comedians.append(comedians.new_comedian("Ron Sample", tracked=True))
+    state.comedian("ron-sample")["tmdb_id"] = 500                 # the wrong Ron Sample
+    special = tmdb_movie(401, "Ron Sample: Avalanche", ["Ron Sample"], 63, "2024-06-04", keyword=False)
+    special["genres"] = [{"id": 35, "name": "Comedy"}]
+    routes = _tmdb_base() | {
+        "/3/person/500/movie_credits": {"cast": [{"id": 999, "title": "Cop Drama", "character": "Officer",
+                                                  "order": 3, "genre_ids": [80]}]},
+        "/3/search/movie": lambda p: {"total_pages": 1, "results": [
+            {"id": 401, "title": "Ron Sample: Avalanche"}, {"id": 402, "title": "Avalanche Rescue"}]},
+        "/3/movie/401": special,
+    }
+    pipeline.run(state, config, FakeHttp(routes), today=TODAY, env=ENV, sources=["tmdb"])
+    assert "ron-sample--avalanche--2024" in state.specials
+
+
+def test_same_name_people_are_told_apart_by_their_credits(state, config):
+    from specials.sources.tmdb import find_person
+    routes = {
+        "/3/search/person": {"results": [{"id": 1, "name": "Ron Sample", "popularity": 30},
+                                         {"id": 2, "name": "Ron Sample", "popularity": 1}]},
+        "/3/person/1/movie_credits": {"cast": [{"title": "Big Action Film", "character": "Sgt. Kane", "order": 0,
+                                                "genre_ids": [28]}]},
+        "/3/person/2/movie_credits": {"cast": [{"title": "Ron Sample: Avalanche", "character": "Himself",
+                                                "order": 0, "genre_ids": [35]}]},
+    }
+    ctx = make_context(state, config, FakeHttp(routes), TODAY, env=ENV)
+    assert find_person(ctx, "Ron Sample") == (2, None)            # not the more popular actor
+
+
+def test_untracked_performer_special_filed_as_documentary(repo, config, state):
+    """The 'D.L. Hughley: Clear' case: not tracked, untagged, filed as a documentary, pre-2015."""
+    state.comedians.append(comedians.new_comedian("D. L. Sample", tracked=False))
+    state.specials["d-l-sample--contrarian--2018"] = {
+        "id": "d-l-sample--contrarian--2018", "title": "Contrarian", "performers": ["d-l-sample"],
+        "release_date": "2018-09-18", "ids": {"tmdb": None}, "platforms": [], "sources": []}
+    clear = tmdb_movie(501, "D.L. Sample: Clear", ["D.L. Sample"], 59, "2014-04-01", keyword=False)
+    clear["genres"] = [{"id": 99, "name": "Documentary"}]
+    routes = _tmdb_base() | {
+        "/3/search/movie": {"total_pages": 1, "results": [{"id": 501, "title": "D.L. Sample: Clear"}]},
+        "/3/movie/501": clear,
+    }
+    pipeline.run(state, config, FakeHttp(routes), today=TODAY, env=ENV, sources=["tmdb"])
+    assert "d-l-sample--clear--2014" in state.specials
+    assert state.comedian("d-l-sample")["tmdb_title_search_checked"] == TODAY.isoformat()
+
+
+def test_gaps_names_the_wrong_person(state):
+    state.comedians.append(comedians.new_comedian("Ron Sample", tracked=True))
+    state.comedian("ron-sample")["tmdb_id"] = 500
+    movie = {"id": 401, "title": "Ron Sample: Avalanche", "runtime": 63, "release_date": "2024-06-04",
+             "keywords": {"keywords": []}, "credits": {"cast": [{"id": 777, "name": "Ron Sample"}]}, "genres": []}
+    http = FakeHttp({"/3/search/movie": {"results": [{"id": 401, "title": "Ron Sample: Avalanche"}]},
+                     "/3/movie/401": movie})
+    out = gaps.explain(state, "Ron Sample: Avalanche", http, ENV)
+    assert "different Ron Sample (person 777)" in out and "tmdb_id: 777" in out

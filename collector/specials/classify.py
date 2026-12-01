@@ -69,6 +69,21 @@ def classify(c: dict, scope: dict) -> Decision:
     elif src == "tmdb":
         if "keyword" not in ev and not ({"plays_self", "special_shaped_title"} & ev and "solo_credit" in ev):
             review.append("TMDB entry isn't tagged stand-up comedy")
+    elif src == "imdb":
+        kind = next((e for e in ev if e.startswith("imdb_")), "")
+        top = "top_billed" in ev or "unbilled" in ev
+        if "comedy_genre" not in ev and "no_genre" not in ev:
+            return Decision("reject", ["IMDb: not filed under Comedy"])
+        if kind in ("imdb_tvSpecial", "imdb_video"):
+            # A TV special or video named "Comedian: Title" is their special; IMDb's billing order
+            # for these is unreliable, so it isn't required.
+            if not top and "named_title" not in ev:
+                return Decision("reject", ["IMDb: not billed first and title doesn't name them"])
+        else:   # movie / tvMovie: their own named comedy, billed as themselves
+            if not ("named_title" in ev and "special_title" in ev and "comedy_genre" in ev):
+                return Decision("reject", ["IMDb: a film, not shaped like their special"])
+            if not top:
+                review.append("IMDb: a film named after them, but they're billed as a character")
     elif src == "report":
         review.append("reported missing special")
     elif src == "news":

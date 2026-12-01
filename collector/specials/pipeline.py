@@ -18,7 +18,7 @@ from .sources import Context, SourceSkipped, redact
 from .store import State
 from .util import iso
 
-SOURCES = ["tmdb", "wikipedia", "youtube_feeds", "youtube_search", "news", "watchmode"]
+SOURCES = ["tmdb", "wikipedia", "imdb", "youtube_feeds", "youtube_search", "news", "watchmode"]
 EDITABLE = {"title", "performers", "format", "runtime_min", "release_date", "public_release_date",
             "status", "language", "platforms"}
 
@@ -78,6 +78,25 @@ def history_due(state: State, config: Config, today: dt.date) -> set:
         if not last or (today - last).days >= every:
             due.append((c.get("tmdb_history_checked") or "", c["slug"]))
     return {slug for _, slug in sorted(due)[:cap]}
+
+
+def name_search_due(state: State, config: Config, today: dt.date, careers: set) -> set:
+    """Comedians to search TMDB titles for: everyone getting a career check, plus performers
+    who aren't tracked (found by a collector), a slice each night, every N days each."""
+    from .util import parse_iso_date
+    cfg = config.collector("tmdb")
+    every = int(cfg.get("history_rescan_days", 180))
+    cap = int(cfg.get("title_search_per_night", 300))
+    performers = {p for s in state.specials.values() if not s.get("hidden") for p in s.get("performers") or []}
+    due = []
+    for c in state.comedians:
+        slug = c.get("slug")
+        if not slug or slug in careers or not (c.get("tracked") or slug in performers):
+            continue
+        last = parse_iso_date(c.get("tmdb_title_search_checked"))
+        if not last or (today - last).days >= every:
+            due.append((c.get("tmdb_title_search_checked") or "", slug))
+    return set(careers) | {slug for _, slug in sorted(due)[:cap]}
 
 
 def make_context(state: State, config: Config, http, today: dt.date, since_year: int | None = None,
@@ -263,7 +282,7 @@ def _performer_slugs(state: State, c: dict, index: NameIndex) -> list[str]:
 
 def _candidate_record(c: dict) -> dict:
     keep = ["id", "source", "source_key", "title", "raw_title", "performers", "performer_names",
-            "release_date", "runtime_min", "language", "platforms", "ids", "url", "channel",
+            "release_date", "date_precision", "runtime_min", "language", "platforms", "ids", "url", "channel",
             "evidence", "showcase", "trusted", "reasons", "match", "first_seen", "updated"]
     return {k: c.get(k) for k in keep if c.get(k) not in (None, [], {})} | {"id": c["id"]}
 
@@ -321,12 +340,18 @@ def run(state: State, config: Config, http, *, today: dt.date, since_year: int |
         except Exception as e:
             report.sources["resolve"]["distributors_error"] = redact(str(e), ctx.env)[:200]
         ctx = make_context(state, config, http, today, since_year, env)
+    from .util import parse_iso_date
+    ctx.performers = {p for s in state.specials.values() if not s.get("hidden") for p in s.get("performers") or []}
+    ctx.imdb_last_run = parse_iso_date((state.meta or {}).get("imdb_last_run"))
     ctx.tmdb_history = history_due(state, config, today)
+    ctx.tmdb_name_search = name_search_due(state, config, today, ctx.tmdb_history)
     collected = collect(ctx, SOURCES if sources is None else sources, report)
     if (report.sources.get("tmdb") or {}).get("status") == "ok":
         for c in state.comedians:
             if c.get("slug") in ctx.tmdb_history:
                 c["tmdb_history_checked"] = iso(today)
+            if c.get("slug") in ctx.tmdb_name_search:
+                c["tmdb_title_search_checked"] = iso(today)
         if ctx.tmdb_history:
             report.sources["tmdb"]["careers_checked"] = len(ctx.tmdb_history)
     if extra:
@@ -335,7 +360,11 @@ def run(state: State, config: Config, http, *, today: dt.date, since_year: int |
     process(state, config, collected, today, report)
     report.warnings = ctx.log
     visible = [s for s in state.specials.values() if not s.get("hidden")]
+    imdb_last = (state.meta or {}).get("imdb_last_run")
+    if (report.sources.get("imdb") or {}).get("status") == "ok":
+        imdb_last = iso(today)
     state.meta = {
+        "imdb_last_run": imdb_last,
         "last_run": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "mode": "backfill" if since_year else "nightly",
         "counts": {

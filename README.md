@@ -10,7 +10,7 @@ The same repo will also hold a **Spotify comedy playlist builder** that works fr
 
 ## What it does
 
-- **Finds new specials every night.** It pulls from TMDB, Wikipedia and YouTube (news feeds come later), merges duplicates and publishes one clean list.
+- **Finds new specials every night.** It pulls from TMDB, Wikipedia and YouTube nightly and IMDb weekly (news feeds come later), merges duplicates and publishes one clean list.
 - **Phone app (PWA).** You install it from the browser. You can browse new, upcoming and older specials and mark each one *Want to see*, *Seen* (with date, rating and notes) or *Not interested*. You can also follow comedians.
 - **Spin.** A random picker that respects filters like "unseen only", "under 45 minutes" or "on services I have".
 - **Your lists stay on your phone.** The specials database is public information. What you've watched is stored only on your device, and you can export it as a backup file.
@@ -28,6 +28,7 @@ nightly GitHub Action
 │  Wikipedia                   special?)      per special)    for app)│
 │  YouTube feeds                   │                                  │
 │  YouTube search                  └─ unsure → review queue           │
+│  IMDb datasets (weekly)                                             │
 │  News (v1.1)                                                        │
 └────────────────────────────────────────────────────────────────────┘
         │ commits data/*.jsonl                 │ builds + deploys
@@ -43,8 +44,9 @@ nightly GitHub Action
 
 | Source | What it catches | Access |
 |---|---|---|
-| **TMDB** | Specials on streaming services and TV (Netflix, Max, Prime Video, Hulu, Peacock, Paramount+…), with announced dates, runtimes, IMDb IDs and where to watch. Found two ways: everything tagged "stand-up comedy", plus each tracked comedian's own credits: a 20–100 minute comedy where they're top-billed and named in the title, or billed as themselves (many specials aren't tagged). Acting roles, cameos, roasts and other people's shows are skipped. Every tracked comedian's TMDB ID is looked up each night until found | Free API token (non-commercial use) |
+| **TMDB** | Specials on streaming services and TV (Netflix, Max, Prime Video, Hulu, Peacock, Paramount+…), with announced dates, runtimes, IMDb IDs and where to watch. Found two ways: everything tagged "stand-up comedy", plus each tracked comedian's own credits (a 20–100 minute comedy where they're top-billed and named in the title, or billed as themselves), plus a title search for every comedian in the database: specials are titled "Name: Title" far more reliably than they're tagged or credited, so this finds them even when the TMDB person match is wrong or the comedian isn't tracked. When several TMDB people share a name, the one with special-shaped credits is picked, not the most popular. Specials mislabeled as documentaries are kept when the title names the comedian and the cast is just them. Acting roles, cameos, roasts and other people's shows are skipped. Every tracked comedian's TMDB ID is looked up each night until found | Free API token (non-commercial use) |
 | **Wikipedia** "YYYY in stand-up comedy" | Dated releases, including YouTube. The pages exist for 2015 on and are prose bullets ("January 15: Name's special *Title* on Netflix."); the italic title anchors the parser. Albums, deaths, awards and roasts on the same pages are skipped | MediaWiki API, no key |
+| **IMDb datasets** (weekly) | The most complete catalog: TV specials, videos (800 Pound Gorilla, Dry Bar, self-released) and older HBO/Showtime/Comedy Central hours that TMDB lacks. A title counts when it's a Comedy TV special or video named "Comedian: Title", or a comedian is billed first as themselves (their IMDb ID comes from TMDB). Films need "Name: Title" or "Live" in the title and billing as Self, or they go to review. Four or more comics billed = showcase; titles that read as non-English are skipped. IMDb gives only a year, so these records show a year until another source supplies the date | Free [non-commercial datasets](https://developer.imdb.com/non-commercial-datasets/), no key. About 1 GB streamed once a week (about a minute), nothing stored |
 | **YouTube channel RSS** | New uploads from tracked comedians and distributors | No key, no quota |
 | **YouTube Data API** | Video length (`videos.list`), channel lookup by handle (`channels.list`), and a few searches a day for comedians nobody is tracking yet (`search.list` has a small daily cap) | Free API key |
 | **News / press RSS** (v1.1) | Announcements and less common platforms (Veeps, Patreon, comedians' own sites) | Free. Turning articles into records needs an extraction step |
@@ -168,7 +170,7 @@ Early-access releases are kept as one record with two dates. An example is a spe
 | `data/meta.json` | Time and counts of the last run |
 | `data/rejected.jsonl` | What the rules dropped and why (kept 400 days, YouTube noise left out). Used by `gaps` |
 
-Small additions to the record: each platform entry can carry its own `date` (used to work out `public_release_date`), `alt_ids` keeps the TMDB/YouTube IDs of records merged into this one, and `"hidden": true` marks a record you rejected (it stays so re-collection lands on it, but the app doesn't show it).
+Small additions to the record: each platform entry can carry its own `date` (used to work out `public_release_date`), `alt_ids` keeps the TMDB/YouTube IDs of records merged into this one, `"date_precision": "year"` marks a date known only to the year (IMDb; the app shows just the year, and a real date from another source replaces it), and `"hidden": true` marks a record you rejected (it stays so re-collection lands on it, but the app doesn't show it).
 
 **IDs never change.** A special keeps its ID even if its title is corrected later. When two records are merged, the old ID goes into `redirects.json`, and the app uses it to move your Seen and Want-to-see marks to the surviving record.
 
@@ -367,6 +369,7 @@ npm run build
 
 ## Terms and attribution
 
+- **IMDb:** the About screen shows *"Information courtesy of IMDb (https://www.imdb.com). Used with permission."* The datasets are used for this personal, non-commercial project only, as their terms require.
 - **TMDB:** the About screen shows the TMDB logo and the line *"This product uses the TMDB API but is not endorsed or certified by TMDB."* Where-to-watch data comes from JustWatch through TMDB and is credited the same way.
 - **Wikipedia:** only facts are stored (performer, title, date, platform), with a link back to the page. No article text is copied.
 - **YouTube:** follows the YouTube API Services Terms and Developer Policies. Only video IDs, titles, lengths and publish dates are stored, and YouTube records are re-checked regularly.
@@ -376,7 +379,7 @@ npm run build
 
 ## Roadmap
 
-- **v1:** TMDB, Wikipedia and YouTube collectors, the review queue, and the app (browse, lists, follow, Spin, backup).
+- **v1:** TMDB, Wikipedia, IMDb and YouTube collectors, the review queue, and the app (browse, lists, follow, Spin, backup).
 - **v1.1:** AI-assisted extraction from news feeds, Watchmode availability checks, and the missing-special issue flow.
 - **v1.2:** syncing your lists across devices (for example through a private GitHub Gist) and alerts for new specials from comedians you follow.
 - **Later:** specials in other languages and audio-only comedy albums.

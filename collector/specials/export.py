@@ -10,7 +10,7 @@ from pathlib import Path
 from .config import Config
 from .store import State
 
-SPECIAL_KEYS = ["id", "title", "performers", "status", "format", "runtime_min", "release_date",
+SPECIAL_KEYS = ["id", "title", "performers", "status", "format", "runtime_min", "release_date", "date_precision",
                 "public_release_date", "platforms", "ids", "first_seen"]
 
 
