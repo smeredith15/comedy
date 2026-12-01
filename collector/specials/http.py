@@ -51,6 +51,14 @@ class Http:
     def get_text(self, url: str, params: dict | None = None, headers: dict | None = None) -> str:
         return self.request("GET", url, params=params, headers=headers).text
 
+    def open_stream(self, url: str):
+        """A raw byte stream for a large download (not decoded, not held in memory)."""
+        r = self.s.get(url, stream=True, timeout=self.timeout)
+        if r.status_code >= 400:
+            raise HttpError(r.status_code, url, "")
+        r.raw.decode_content = False
+        return r.raw
+
     def send_json(self, method: str, url: str, body: dict, headers: dict | None = None) -> Any:
         r = self.request(method, url, json=body, headers=headers)
         return r.json() if r.content else None

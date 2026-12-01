@@ -9,7 +9,7 @@ export function Home() {
   const monthAgo = addDays(today, -30);
   const halfYear = addDays(today, -180);
   const released = db.specials.filter((s) => s.release_date && s.release_date <= today);
-  const fresh = released.filter((s) => s.release_date! >= monthAgo);
+  const fresh = released.filter((s) => s.release_date! >= monthAgo && s.date_precision !== 'year');
   const upcoming = db.specials
     .filter((s) => !s.release_date || s.release_date > today)
     .sort((a, b) => (a.release_date || '9999').localeCompare(b.release_date || '9999'));

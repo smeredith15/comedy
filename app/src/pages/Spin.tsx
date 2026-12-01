@@ -2,7 +2,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { data, follows, logSpin, marks, saveSettings, setStatus, settings, spins } from '../store';
 import { pick, spinPool, type Weighted } from '../logic';
 import { href } from '../router';
-import { formatDate, PlatformChips, runtimeLabel, WatchButton } from '../components/ui';
+import { PlatformChips, releaseLabel, runtimeLabel, WatchButton } from '../components/ui';
 import type { SpinFilters } from '../types';
 
 export function Spin() {
@@ -110,7 +110,7 @@ export function Spin() {
         <div class={'card result' + (rolling ? ' rolling' : '')}>
           <a href={href.special(result.special.id)} class="result-title">{result.special.title}</a>
           <p class="byline">{result.special.performers.map((p) => db.comedians[p]?.name || p).join(', ')}</p>
-          <p class="facts">{formatDate(result.special.release_date)}{runtimeLabel(result.special) && ` · ${runtimeLabel(result.special)}`}</p>
+          <p class="facts">{releaseLabel(result.special)}{runtimeLabel(result.special) && ` · ${runtimeLabel(result.special)}`}</p>
           <PlatformChips s={result.special} />
           {result.why.length > 0 && <p class="why">Why this one: {result.why.join(', ')}.</p>}
           <div class="result-actions">

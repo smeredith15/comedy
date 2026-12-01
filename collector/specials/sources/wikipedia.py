@@ -10,7 +10,7 @@ from __future__ import annotations
 import re
 from html.parser import HTMLParser
 
-from ..util import iso, month_from_text, norm, parse_loose_date
+from ..util import iso, looks_non_english, month_from_text, norm, parse_loose_date
 from . import Context, make_candidate
 
 API = "https://en.wikipedia.org/w/api.php"
@@ -370,7 +370,8 @@ def row_to_candidate(ctx: Context, row: dict, page: str, url: str) -> dict:
         performer_names=performers,
         release_date=row.get("date"),
         runtime_min=row.get("runtime"),
-        language=None,     # the yearly pages list releases worldwide; TMDB fills this in when it matches
+        # The yearly pages list releases worldwide; TMDB fills in the language when it matches.
+        language="xx" if looks_non_english(row["title"]) else None,
         platforms=platforms,
         ids={"wikipedia": page},
         url=url,

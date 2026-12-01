@@ -16,6 +16,12 @@ collectors:
   wikipedia:
     enabled: true
     page_pattern: "{year}_in_stand-up_comedy"
+  imdb:
+    enabled: true             # IMDb non-commercial datasets (personal use); ~1 GB streamed, nothing saved
+    every_days: 7             # weekly
+    since_year: 1960
+    min_runtime: 20
+    max_runtime: 110
   youtube_feeds:
     enabled: true             # channel RSS, no key or quota
   youtube_search:

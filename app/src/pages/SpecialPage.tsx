@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { addWatch, data, getMark, removeWatch, specialsById, updateMark } from '../store';
 import { resolveId, todayIso, watchUrl } from '../logic';
 import { route } from '../router';
-import { Empty, formatDate, Performers, runtimeLabel, StatusButtons } from '../components/ui';
+import { Empty, formatDate, Performers, releaseLabel, runtimeLabel, StatusButtons } from '../components/ui';
 import { notASpecialUrl } from './Settings';
 
 const KIND_LABEL: Record<string, string> = {
@@ -23,7 +23,7 @@ export function SpecialPage() {
       <h1>{s.title}</h1>
       <p class="byline"><Performers s={s} /></p>
       <p class="facts">
-        <span class={upcoming ? 'upcoming' : ''}>{upcoming ? 'Coming ' : ''}{formatDate(s.release_date)}</span>
+        <span class={upcoming ? 'upcoming' : ''}>{upcoming ? 'Coming ' : ''}{releaseLabel(s)}</span>
         {s.public_release_date && <span> · free from {formatDate(s.public_release_date)}</span>}
         {runtimeLabel(s) && <span> · {runtimeLabel(s)}</span>}
       </p>

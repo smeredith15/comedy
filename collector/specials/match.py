@@ -77,7 +77,9 @@ class Matcher:
             dates = [parse_iso_date(x) for x in (s.get("release_date"), s.get("public_release_date"))]
             dates += [parse_iso_date(p.get("date")) for p in s.get("platforms") or []]
             dates = [d for d in dates if d]
-            if cd and dates:
+            if cd and dates and (c.get("date_precision") == "year" or s.get("date_precision") == "year"):
+                close = min(abs(cd.year - d.year) for d in dates) <= 1      # IMDb only gives a year
+            elif cd and dates:
                 close = min(abs((cd - d).days) for d in dates) <= self.window
             else:
                 close = None   # unknown
@@ -105,6 +107,7 @@ def new_special(c: dict, taken: dict, today: dt.date) -> dict:
         "runtime_min": c.get("runtime_min"),
         "language": c.get("language"),
         "release_date": c.get("release_date"),
+        "date_precision": c.get("date_precision"),
         "public_release_date": None,
         "platforms": [],
         "ids": {k: None for k in ID_KEYS},
@@ -143,9 +146,17 @@ def merge_into(s: dict, c: dict) -> None:
     for url in [c.get("url"), *(c.get("sources") or [])]:
         if url and url not in s["sources"]:
             s["sources"].append(url)
-    dates = [d for d in (s.get("release_date"), c.get("release_date")) if d]
-    if dates:
-        s["release_date"] = min(dates)
+    s_year = s.get("date_precision") == "year"
+    c_year = c.get("date_precision") == "year"
+    if c.get("release_date"):
+        if not s.get("release_date") or (s_year and not c_year):
+            s["release_date"] = c["release_date"]          # a real date replaces a year-only one
+            if not c_year:
+                s.pop("date_precision", None)
+        elif s_year == c_year:
+            s["release_date"] = min(s["release_date"], c["release_date"])
+    if s.get("date_precision") is None:
+        s.pop("date_precision", None)
     if c.get("public_release_date"):
         s["public_release_date"] = c["public_release_date"]
 
@@ -180,8 +191,9 @@ def derive(s: dict, scope: dict, today: dt.date) -> None:
     pdates = [p["date"] for p in s.get("platforms") or [] if p.get("date")]
     if pdates:
         earliest = min(pdates)
-        if not s.get("release_date") or earliest < s["release_date"]:
+        if not s.get("release_date") or earliest < s["release_date"] or s.get("date_precision") == "year":
             s["release_date"] = earliest
+            s.pop("date_precision", None)
     free = [p["date"] for p in s.get("platforms") or [] if p.get("kind") in FREE_KINDS and p.get("date")]
     paid_first = [p for p in s.get("platforms") or [] if p.get("kind") not in FREE_KINDS]
     if free and paid_first and s.get("release_date") and min(free) > s["release_date"]:

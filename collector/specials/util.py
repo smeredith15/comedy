@@ -98,3 +98,23 @@ def parse_iso_duration_minutes(value: str | None) -> int | None:
 
 def contains_phrase(text: str, phrase: str) -> bool:
     return f" {norm(phrase)} " in f" {norm(text)} "
+
+
+# Very common short words, used to spot a title that clearly isn't English. Specials from
+# IMDb and Wikipedia come without a language, and many are Spanish, French or Nordic.
+_EN = {"the", "a", "an", "of", "and", "to", "in", "my", "i", "you", "is", "it", "on", "for", "with", "me",
+       "your", "this", "that", "at", "from", "be", "are", "was", "what", "we", "all",
+       "not", "just", "but", "out", "about", "how", "who", "im", "dont"}   # not "stand up", "live", "show"
+_OTHER = {"el", "la", "los", "las", "de", "del", "mi", "y", "que", "con", "para", "por", "una", "es",
+          "le", "les", "des", "du", "au", "aux", "et", "sans", "pour", "avec", "est", "un", "une",
+          "och", "med", "är", "för", "det", "ja", "ei", "der", "die", "das", "und", "ist", "mit", "nicht",
+          "ein", "eine", "il", "di", "che", "per", "della", "os", "da", "do", "não", "com", "em", "het",
+          "een", "van", "og", "ikke", "en"}
+
+
+def looks_non_english(title: str) -> bool:
+    words = re.findall(r"[^\W\d_]+", (title or "").lower())
+    other = sum(w in _OTHER for w in words)
+    english = sum(w in _EN for w in words)
+    accented = bool(re.search(r"[ñãõçœæøåäöü¿¡]", (title or "").lower()))
+    return english == 0 and (other >= 1 or (accented and len(words) > 1))

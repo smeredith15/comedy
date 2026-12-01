@@ -10,6 +10,12 @@ export function formatDate(iso?: string): string {
   return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
+/** A special's release date; IMDb-only records know just the year. */
+export function releaseLabel(s: Special): string {
+  if (s.date_precision === 'year' && s.release_date) return s.release_date.slice(0, 4);
+  return formatDate(s.release_date);
+}
+
 export function runtimeLabel(s: Special): string {
   const parts = [];
   if (s.runtime_min) parts.push(`${s.runtime_min} min`);
@@ -69,7 +75,7 @@ export function SpecialRow({ s }: { s: Special }) {
           {s.performers.map((p) => data.value!.comedians[p]?.name || p).join(', ')}
         </div>
         <div class="row-meta">
-          <span class={upcoming ? 'upcoming' : ''}>{upcoming ? 'Coming ' : ''}{formatDate(s.release_date)}</span>
+          <span class={upcoming ? 'upcoming' : ''}>{upcoming ? 'Coming ' : ''}{releaseLabel(s)}</span>
           {runtimeLabel(s) && <span> · {runtimeLabel(s)}</span>}
         </div>
       </div>

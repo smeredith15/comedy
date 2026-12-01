@@ -42,6 +42,8 @@ class Context:
     comedians: list = field(default_factory=list)        # comedians.yaml entries
     tmdb_history: set = field(default_factory=set)      # slugs whose whole TMDB career is checked this run
     tmdb_name_search: set = field(default_factory=set)  # slugs to search TMDB titles for ("Name: …")
+    performers: set = field(default_factory=set)        # slugs that appear on a visible special
+    imdb_last_run: dt.date | None = None
     log: list = field(default_factory=list)
 
     @property

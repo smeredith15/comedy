@@ -148,10 +148,24 @@ def resolve(state: State, ctx, *, limit: int, retry_after_days: int = 30,
                 if c.get("tmdb_id"):
                     stats["tmdb_changed"] = stats.get("tmdb_changed", 0) + 1
                     c.pop("tmdb_history_checked", None)     # new person: check their whole career
+                    c.pop("imdb_id", None)
+                    c.pop("imdb_lookup", None)
                 c["tmdb_id"] = pid
                 stats["tmdb"] += 1
             _note(c, "tmdb_review", note)
             c["tmdb_attempted"] = iso(today)
+    if ctx.env.get("TMDB_READ_TOKEN"):
+        # Their IMDb ID (via TMDB) lets the IMDb source find specials whose titles don't name them.
+        for c in [c for c in tracked if c.get("tmdb_id") and not c.get("imdb_id")
+                  and c.get("imdb_lookup") != c.get("tmdb_id")][:tmdb_limit]:
+            try:
+                ext = tmdb._get(ctx, f"/person/{c['tmdb_id']}/external_ids")
+            except Exception:
+                continue
+            c["imdb_lookup"] = c["tmdb_id"]
+            if ext.get("imdb_id"):
+                c["imdb_id"] = ext["imdb_id"]
+                stats["imdb"] = stats.get("imdb", 0) + 1
     if ctx.env.get("YOUTUBE_API_KEY"):
         for c in [c for c in tracked if not c.get("youtube_channel_id") and due(c, "youtube_attempted")][:limit]:
             stats["youtube_tried"] += 1

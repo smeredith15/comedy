@@ -36,13 +36,13 @@ def coverage(state: State) -> str:
     src = collections.Counter()
     for s in specials:
         ids = s.get("ids") or {}
-        for k in ("tmdb", "wikipedia", "youtube"):
+        for k in ("tmdb", "wikipedia", "youtube", "imdb"):
             if ids.get(k):
                 src[k] += 1
         if not ids.get("tmdb"):
             src["not on TMDB"] += 1
     lines += [f"{len(specials):,} specials. Found via TMDB {src['tmdb']:,} · Wikipedia {src['wikipedia']:,} · "
-              f"YouTube {src['youtube']:,}. Not matched to TMDB: {src['not on TMDB']:,}.", ""]
+              f"YouTube {src['youtube']:,} · IMDb {src['imdb']:,}. Not matched to TMDB: {src['not on TMDB']:,}.", ""]
 
     by_year = collections.Counter((s.get("release_date") or "")[:4] for s in specials)
     years = [y for y in sorted(by_year) if y.isdigit() and int(y) >= 2010]

@@ -15,6 +15,7 @@ export interface Special {
   format?: 'hour' | 'half_hour';
   runtime_min?: number;
   release_date?: string;
+  date_precision?: 'year';
   public_release_date?: string;
   platforms?: PlatformLink[];
   ids?: { tmdb?: string; imdb?: string; youtube?: string; wikipedia?: string };
