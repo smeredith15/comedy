@@ -7103,12 +7103,13 @@ comedians:
     name: Robin Williams
     aliases: []
     tmdb_id: 2157
-    youtube_channel_id: null
+    youtube_channel_id: UC5dPZhkB5mR_qtCERD9sFyA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 10 people named Robin Williams (2157, 5435168, 2010415, 2714381, 3521670, 5347894, 4170949, 5071380, 2572092, 6224360); picked 2157'
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rod-quantock
     name: Rod Quantock
     aliases: []
@@ -7127,11 +7128,12 @@ comedians:
     name: Rodney Dangerfield
     aliases: []
     tmdb_id: 3198
-    youtube_channel_id: null
+    youtube_channel_id: UCdHp34ke51AhDCuGETD4qbA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rodrigo-marques
     name: Rodrigo Marques
     aliases: []
@@ -7164,11 +7166,12 @@ comedians:
     name: Ron Funches
     aliases: []
     tmdb_id: 1260038
-    youtube_channel_id: null
+    youtube_channel_id: UChI0kTsU4hfz4f6kj6RBPhg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: ron-james
     name: Ron James
     aliases: []
@@ -7180,12 +7183,13 @@ comedians:
     name: Ron Taylor
     aliases: []
     tmdb_id: 81776
-    youtube_channel_id: null
+    youtube_channel_id: UCaOfZzUaA67qoqsS1mGPqGg
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 12 people named Ron Taylor (81776, 1330715, 1223613, 3093571, 4683687, 2515294, 116899, 6595372, 89872, 4291575, 3297521, 4973765); picked 81776'
     tmdb_attempted: '2026-11-30'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: ron-white
     name: Ron White
     aliases: []
@@ -7204,11 +7208,12 @@ comedians:
     name: Ronny Chieng
     aliases: []
     tmdb_id: 1319469
-    youtube_channel_id: null
+    youtube_channel_id: UCN1jHsec7Zi0t63yq9v0GWg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rory-oneill
     name: Rory O'Neill
     aliases: []
@@ -7220,12 +7225,13 @@ comedians:
     name: Rory Scovel
     aliases: []
     tmdb_id: 509193
-    youtube_channel_id: null
+    youtube_channel_id: UCZz_bWERadNXNQpr57TSibA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Rory Scovel (509193, 5791622); picked 509193'
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rose-matafeo
     name: Rose Matafeo
     aliases: []
@@ -7237,38 +7243,42 @@ comedians:
     name: Roseanne Barr
     aliases: []
     tmdb_id: 46393
-    youtube_channel_id: null
+    youtube_channel_id: UCPD_HF4TDU7wMyJVlPl-m1w
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rosebud-baker
     name: Rosebud Baker
     aliases: []
     tmdb_id: 1355795
-    youtube_channel_id: null
+    youtube_channel_id: UCAaaEJdkY0ZtW7EHZLP3gnQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: rowan-atkinson
     name: Rowan Atkinson
     aliases: []
     tmdb_id: 10730
-    youtube_channel_id: null
+    youtube_channel_id: UCVNU8L4sYjHzPSbeQWW0B9Q
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: roy-blount-jr
     name: Roy Blount, Jr.
     aliases: []
     tmdb_id: 112167
-    youtube_channel_id: null
+    youtube_channel_id: UCRtgZR_E1gzeXbHev5TpmWQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: roy-chubby-brown
     name: Roy 'Chubby' Brown
     aliases: []
@@ -7280,11 +7290,12 @@ comedians:
     name: Roy Wood Jr.
     aliases: []
     tmdb_id: 1680420
-    youtube_channel_id: null
+    youtube_channel_id: UCqy-de4iuUTh9Vkm7cphpCA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: ruby-karp
     name: Ruby Karp
     aliases: []
@@ -7324,11 +7335,12 @@ comedians:
     name: Russell Peters
     aliases: []
     tmdb_id: 82417
-    youtube_channel_id: null
+    youtube_channel_id: UCek57Is95suO63uuW3iOGQw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: ryan-goldsher
     name: Ryan Goldsher
     aliases: []
@@ -7394,15 +7406,18 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_review: 'youtube: no exact channel; closest is Sam Jay Network (UCSLUq4Z_lsCR8LAnqCVjK0A)'
+    youtube_attempted: '2026-11-30'
   - slug: sam-kinison
     name: Sam Kinison
     aliases: []
     tmdb_id: 130281
-    youtube_channel_id: null
+    youtube_channel_id: UCTw2ur8E2aktI8JgpV5KYZQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sam-miller
     name: Sam Miller
     aliases: []
@@ -7414,11 +7429,12 @@ comedians:
     name: Sam Morril
     aliases: []
     tmdb_id: 2128773
-    youtube_channel_id: null
+    youtube_channel_id: UCTrOYaMDI7QiPnRzwWdYK6Q
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sam-nicoresti
     name: Sam Nicoresti
     aliases: []
@@ -7451,11 +7467,12 @@ comedians:
     name: Sam Tallent
     aliases: []
     tmdb_id: 6147874
-    youtube_channel_id: null
+    youtube_channel_id: UC3OaV7fF48lhb2sEO8W7RXg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: samantha-hale
     name: Samantha Hale
     aliases: []
@@ -7502,12 +7519,13 @@ comedians:
     name: Sara Schaefer
     aliases: []
     tmdb_id: 1230226
-    youtube_channel_id: null
+    youtube_channel_id: UCU0XCWEdMXQz87xYlEe-aAg
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Sara Schaefer (1230226, 6197597); picked 1230226'
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sarah-colonna
     name: Sarah Colonna
     aliases: []
@@ -7533,21 +7551,23 @@ comedians:
     name: Sarah Silverman
     aliases: []
     tmdb_id: 7404
-    youtube_channel_id: null
+    youtube_channel_id: UCjtN1-r8LBe4L4v5dgfs9bQ
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 3 people named Sarah Silverman (7404, 5691597, 6282687); picked 7404'
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sarah-tollemache
     name: Sarah Tollemache
     aliases: []
     tmdb_id: 1649380
-    youtube_channel_id: null
+    youtube_channel_id: UCokP3Qz2ycEV_i7nxPZdlYA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sasheer-zamata
     name: Sasheer Zamata
     aliases: []
@@ -7557,6 +7577,8 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_review: 'youtube: no exact channel; closest is Best Friends (UC5g5h1SlrrST9y6q-aEBJHg)'
+    youtube_attempted: '2026-11-30'
   - slug: sashi-perera
     name: Sashi Perera
     aliases: []
@@ -7589,11 +7611,12 @@ comedians:
     name: Sean Lock
     aliases: []
     tmdb_id: 94013
-    youtube_channel_id: null
+    youtube_channel_id: UCz18ic1y8v6tyH-k8FuK8og
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sean-mcloughlin
     name: Sean McLoughlin
     aliases: []
@@ -7605,21 +7628,23 @@ comedians:
     name: Sean O'Connor
     aliases: []
     tmdb_id: 6140242
-    youtube_channel_id: null
+    youtube_channel_id: UCCHM2WmcjnZgSlgvArlEQAQ
     followed: false
     tracked: true
     tmdb_review: "tmdb: 14 people named Sean O'Connor (3321116, 6419652, 1227829, 6012916, 6270149, 3055102, 3609325, 6101959, 2265815, 3469970, 6140242, 4597831, 4434538, 4899610); picked 6140242"
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sean-patton
     name: Sean Patton
     aliases: []
     tmdb_id: 1334289
-    youtube_channel_id: null
+    youtube_channel_id: UCfncINEfONCQ5_rYNoU0uUQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: seann-walsh
     name: Seann Walsh
     aliases: []
@@ -7638,12 +7663,13 @@ comedians:
     name: Sebastian Maniscalco
     aliases: []
     tmdb_id: 299743
-    youtube_channel_id: null
+    youtube_channel_id: UCxPmXKxJcDAhuYVHeFFyGTA
     followed: false
     tracked: true
     tmdb_review: 'tmdb: 2 people named Sebastian Maniscalco (299743, 6441120); picked 299743'
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_attempted: '2026-11-30'
   - slug: sebastian-marcelo
     name: Sebastian Marcelo
     aliases: []
@@ -7674,6 +7700,8 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
+    youtube_review: 'youtube: no exact channel; closest is Shalewa Sharpe - Topic (UCeHE2g9vVf1Hg3AuSgn-jhQ)'
+    youtube_attempted: '2026-11-30'
   - slug: shane-gillis
     name: Shane Gillis
     aliases: []
