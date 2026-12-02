@@ -2990,6 +2990,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 776
     imdb_id: nm0000552
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eddie-pepitone
     name: Eddie Pepitone
     aliases: []
@@ -3002,6 +3003,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1214063
     imdb_id: nm0672539
+    tmdb_title_search_checked: '2026-12-02'
   - slug: edy-modica
     name: Edy Modica
     aliases: []
@@ -3009,6 +3011,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ehsan-ahmad
     name: Ehsan Ahmad
     aliases: []
@@ -3016,6 +3019,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eleanor-kerrigan
     name: Eleanor Kerrigan
     aliases: []
@@ -3023,6 +3027,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ellen-degeneres
     name: Ellen Degeneres
     aliases: []
@@ -3035,6 +3040,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 14
     imdb_id: nm0001122
+    tmdb_title_search_checked: '2026-12-02'
   - slug: elliott-morgan
     name: Elliott Morgan
     aliases: []
@@ -3042,6 +3048,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: elon-gold
     name: Elon Gold
     aliases: []
@@ -3054,6 +3061,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 144227
     imdb_id: nm0324968
+    tmdb_title_search_checked: '2026-12-02'
   - slug: emily-catalano
     name: Emily Catalano
     aliases: []
@@ -3065,6 +3073,7 @@ comedians:
     youtube_attempted: '2026-11-22'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 4946507
+    tmdb_title_search_checked: '2026-12-02'
   - slug: emily-heller
     name: Emily Heller
     aliases: []
@@ -3077,6 +3086,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1475135
     imdb_id: nm5187619
+    tmdb_title_search_checked: '2026-12-02'
   - slug: emily-wilson
     name: Emily Wilson
     aliases: []
@@ -3084,6 +3094,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: emmy-blotnick
     name: Emmy Blotnick
     aliases: []
@@ -3096,6 +3107,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2892997
     imdb_id: nm4381735
+    tmdb_title_search_checked: '2026-12-02'
   - slug: emo-philips
     name: Emo Philips
     aliases: []
@@ -3108,6 +3120,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 216837
     imdb_id: nm0680073
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eric-andre
     name: Eric Andre
     aliases: []
@@ -3121,6 +3134,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 934159
     imdb_id: nm2765191
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eric-rushton
     name: Eric Rushton
     aliases: []
@@ -3128,6 +3142,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: erick-esteban
     name: Erick Esteban
     aliases: []
@@ -3135,6 +3150,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: erik-griffin
     name: Erik Griffin
     aliases: []
@@ -3142,6 +3158,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: esther-povitsky
     name: Esther Povitsky
     aliases: []
@@ -3149,6 +3166,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eugene-mirman
     name: Eugene Mirman
     aliases: []
@@ -3161,6 +3179,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1217563
     imdb_id: nm1483349
+    tmdb_title_search_checked: '2026-12-02'
   - slug: eunji-kim
     name: Eunji Kim
     aliases: []
@@ -3168,6 +3187,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: evan-hull
     name: Evan Hull
     aliases: []
@@ -3175,6 +3195,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fahim-anwar
     name: Fahim Anwar
     aliases: []
@@ -3187,6 +3208,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1037154
     imdb_id: nm3071273
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fakkah-fuzz
     name: Fakkah Fuzz
     aliases: []
@@ -3194,6 +3216,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: felipe-esparza
     name: Felipe Esparza
     aliases: []
@@ -3201,6 +3224,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fern-brady
     name: Fern Brady
     aliases: []
@@ -3214,6 +3238,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2403477
     imdb_id: nm6399949
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fin-taylor
     name: Fin Taylor
     aliases: []
@@ -3221,6 +3246,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: finesse-mitchell
     name: Finesse Mitchell
     aliases: []
@@ -3233,6 +3259,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 66528
     imdb_id: nm1459509
+    tmdb_title_search_checked: '2026-12-02'
   - slug: finlay-christie
     name: Finlay Christie
     aliases: []
@@ -3240,6 +3267,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: flip-wilson
     name: Flip Wilson
     aliases: []
@@ -3253,6 +3281,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 103903
     imdb_id: nm0933400
+    tmdb_title_search_checked: '2026-12-02'
   - slug: flula-borg
     name: Flula Borg
     aliases: []
@@ -3266,6 +3295,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1471841
     imdb_id: nm2887579
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fortune-feimster
     name: Fortune Feimster
     aliases: []
@@ -3278,6 +3308,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1183672
     imdb_id: nm3833084
+    tmdb_title_search_checked: '2026-12-02'
   - slug: frank-caliendo
     name: Frank Caliendo
     aliases: []
@@ -3290,6 +3321,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 209203
     imdb_id: nm0129976
+    tmdb_title_search_checked: '2026-12-02'
   - slug: frank-skinner
     name: Frank Skinner
     aliases: []
@@ -3297,6 +3329,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: frankie-boyle
     name: Frankie Boyle
     aliases: []
@@ -3304,6 +3337,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: frankie-quinones
     name: Frankie Quiñones
     aliases: []
@@ -3311,6 +3345,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: fred-armisen
     name: Fred Armisen
     aliases: []
@@ -3318,6 +3353,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: freddie-prinze
     name: Freddie Prinze
     aliases: []
@@ -3330,6 +3366,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 198940
     imdb_id: nm0697905
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gabe-kea
     name: Gabe Kea
     aliases: []
@@ -3337,6 +3374,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gabe-liedman
     name: Gabe Liedman
     aliases: []
@@ -3349,6 +3387,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1304330
     imdb_id: nm4460471
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gabriel-iglesias
     name: Gabriel Iglesias
     aliases: []
@@ -3356,6 +3395,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gabriel-rutledge
     name: Gabriel Rutledge
     aliases: []
@@ -3363,6 +3403,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gad-elmaleh
     name: Gad Elmaleh
     aliases: []
@@ -3370,6 +3411,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gag-reflex
     name: Gag Reflex
     aliases: []
@@ -3377,6 +3419,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gareth-reynolds
     name: Gareth Reynolds
     aliases: []
@@ -3384,6 +3427,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: garfunkel
     name: Garfunkel
     aliases: []
@@ -3391,6 +3435,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: garfunkel-and-oates
     name: Garfunkel and Oates
     aliases: []
@@ -3404,6 +3449,7 @@ comedians:
     tmdb_review: 'tmdb: no person found'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-22'
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gary-gulman
     name: Gary Gulman
     aliases: []
@@ -3416,6 +3462,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1123616
     imdb_id: nm1654864
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gary-owen
     name: Gary Owen
     aliases: []
@@ -3423,6 +3470,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gary-vider
     name: Gary Vider
     aliases: []
@@ -3430,6 +3478,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gavin-matts
     name: Gavin Matts
     aliases: []
@@ -3437,6 +3486,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: geoff-tate
     name: Geoff Tate
     aliases: []
@@ -3453,6 +3503,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 1618531
+    tmdb_title_search_checked: '2026-12-02'
   - slug: geoff-tice
     name: Geoff Tice
     aliases: []
@@ -3460,6 +3511,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: geoffrey-asmus
     name: Geoffrey Asmus
     aliases: []
@@ -3467,6 +3519,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: george-burns
     name: George Burns
     aliases: []
@@ -3479,6 +3532,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 80625
     imdb_id: nm0122675
+    tmdb_title_search_checked: '2026-12-02'
   - slug: george-carlin
     name: George Carlin
     aliases: []
@@ -3491,6 +3545,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 15903
     imdb_id: nm0137506
+    tmdb_title_search_checked: '2026-12-02'
   - slug: george-civeris
     name: George Civeris
     aliases: []
@@ -3498,6 +3553,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: george-lopez
     name: George López
     aliases: []
@@ -3505,6 +3561,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: george-wallace
     name: George Wallace
     aliases: []
@@ -3522,6 +3579,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 552139
     imdb_id: nm0908648
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gerry-dee
     name: Gerry Dee
     aliases: []
@@ -3529,6 +3587,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gianmarco-soresi
     name: Gianmarco Soresi
     aliases: []
@@ -3536,6 +3595,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gilbert-gottfried
     name: Gilbert Gottfried
     aliases: []
@@ -3548,6 +3608,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 15832
     imdb_id: nm0331906
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gilda-radner
     name: Gilda Radner
     aliases: []
@@ -3560,6 +3621,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 46949
     imdb_id: nm0705717
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gina-yashere
     name: Gina Yashere
     aliases: []
@@ -3572,6 +3634,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 585607
     imdb_id: nm0946576
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ginger-billy
     name: Ginger Billy
     aliases: []
@@ -3579,6 +3642,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ginger-minj
     name: Ginger Minj
     aliases: []
@@ -3586,6 +3650,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: godfrey
     name: Godfrey
     aliases: []
@@ -3601,6 +3666,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 73831
     imdb_id: nm0199180
+    tmdb_title_search_checked: '2026-12-02'
   - slug: grace-jarvis
     name: Grace Jarvis
     aliases: []
@@ -3608,6 +3674,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: graham-kay
     name: Graham Kay
     aliases: []
@@ -3615,6 +3682,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-behrendt
     name: Greg Behrendt
     aliases: []
@@ -3627,6 +3695,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 109365
     imdb_id: nm1021163
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-davies
     name: Greg Davies
     aliases: []
@@ -3640,6 +3709,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1240641
     imdb_id: nm1829595
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-fitzsimmons
     name: Greg Fitzsimmons
     aliases: []
@@ -3652,6 +3722,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1218686
     imdb_id: nm0280624
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-giraldo
     name: Greg Giraldo
     aliases: []
@@ -3664,6 +3735,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 105787
     imdb_id: nm0320607
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-proops
     name: Greg Proops
     aliases: []
@@ -3676,6 +3748,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 61965
     imdb_id: nm0698681
+    tmdb_title_search_checked: '2026-12-02'
   - slug: greg-warren
     name: Greg Warren
     aliases: []
@@ -3689,6 +3762,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1904470
     imdb_id: nm2355959
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gus-tate
     name: Gus Tate
     aliases: []
@@ -3696,6 +3770,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: guy-montgomery
     name: Guy Montgomery
     aliases: []
@@ -3703,6 +3778,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: gwen-sunkel
     name: Gwen Sunkel
     aliases: []
@@ -3710,6 +3786,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: h-foley
     name: H. Foley
     aliases: []
@@ -3717,6 +3794,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hampton-yount
     name: Hampton Yount
     aliases: []
@@ -3731,6 +3809,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1796125
     imdb_id: nm5409738
+    tmdb_title_search_checked: '2026-12-02'
   - slug: handren-seavey
     name: Handren Seavey
     aliases: []
@@ -3738,6 +3817,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hank-green
     name: Hank Green
     aliases: []
@@ -3745,6 +3825,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hannah-berner
     name: Hannah Berner
     aliases: []
@@ -3752,6 +3833,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hannah-einbinder
     name: Hannah Einbinder
     aliases: []
@@ -3759,6 +3841,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hannah-gadsby
     name: Hannah Gadsby
     aliases: []
@@ -3766,6 +3849,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hannibal-buress
     name: Hannibal Buress
     aliases: []
@@ -3778,6 +3862,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 500427
     imdb_id: nm2868110
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hari-kondabolu
     name: Hari Kondabolu
     aliases: []
@@ -3790,6 +3875,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1882905
     imdb_id: nm2825677
+    tmdb_title_search_checked: '2026-12-02'
   - slug: harith-iskander
     name: Harith Iskander
     aliases: []
@@ -3797,6 +3883,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: harland-williams
     name: Harland Williams
     aliases: []
@@ -3809,6 +3896,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 16846
     imdb_id: nm0005558
+    tmdb_title_search_checked: '2026-12-02'
   - slug: harry-anderson
     name: Harry Anderson
     aliases: []
@@ -3816,6 +3904,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hasan-minhaj
     name: Hasan Minhaj
     aliases: []
@@ -3828,6 +3917,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 552252
     imdb_id: nm3653778
+    tmdb_title_search_checked: '2026-12-02'
   - slug: hazel-brugger
     name: Hazel Brugger
     aliases: []
@@ -3835,6 +3925,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: heather-mcmahan
     name: Heather McMahan
     aliases: []
@@ -3842,6 +3933,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: helen-hong
     name: Helen Hong
     aliases: []
@@ -3855,6 +3947,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1552816
     imdb_id: nm1998151
+    tmdb_title_search_checked: '2026-12-02'
   - slug: henry-phillips
     name: Henry Phillips
     aliases: []
@@ -3868,6 +3961,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 139541
     imdb_id: nm1124723
+    tmdb_title_search_checked: '2026-12-02'
   - slug: henry-rollins
     name: Henry Rollins
     aliases: []
@@ -3875,6 +3969,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: horatio-gould
     name: Horatio Gould
     aliases: []
@@ -3882,6 +3977,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: howard-kremer
     name: Howard Kremer
     aliases: []
@@ -3904,6 +4000,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ian-bagg
     name: Ian Bagg
     aliases: []
@@ -3911,6 +4008,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ian-edwards
     name: Ian Edwards
     aliases: []
@@ -3932,6 +4030,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ian-harvie
     name: Ian Harvie
     aliases: []
@@ -3939,6 +4038,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ian-karmel
     name: Ian Karmel
     aliases: []
@@ -3951,6 +4051,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1498100
     imdb_id: nm4137981
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ian-lara
     name: Ian Lara
     aliases: []
@@ -3963,6 +4064,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 3624599
     imdb_id: nm10831720
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ilana-glazer
     name: Ilana Glazer
     aliases: []
@@ -3970,6 +4072,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: iliza-shlesinger
     name: Iliza Shlesinger
     aliases: []
@@ -3982,6 +4085,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 96316
     imdb_id: nm2955597
+    tmdb_title_search_checked: '2026-12-02'
   - slug: irene-tu
     name: Irene Tu
     aliases: []
@@ -3989,6 +4093,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: isaac-butterfield
     name: Isaac Butterfield
     aliases: []
@@ -3996,6 +4101,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: isabel-hagen
     name: Isabel Hagen
     aliases: []
@@ -4003,6 +4109,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ismael-loutfi
     name: Ismael Loutfi
     aliases: []
@@ -4010,6 +4117,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ismo
     name: ISMO
     aliases: []
@@ -4017,6 +4125,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: j-b-ball
     name: J.B. Ball
     aliases: []
@@ -4024,6 +4133,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: j-p-mcdade
     name: J.P. McDade
     aliases: []
@@ -4031,6 +4141,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jack-assadourian-jr
     name: Jack Assadourian Jr.
     aliases: []
@@ -4038,6 +4149,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jack-barry
     name: Jack Barry
     aliases: []
@@ -4045,6 +4157,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jack-dee
     name: Jack Dee
     aliases: []
@@ -4052,6 +4165,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jack-tucker
     name: Jack Tucker
     aliases: []
@@ -4059,6 +4173,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jack-whitehall
     name: Jack Whitehall
     aliases: []
@@ -4072,6 +4187,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 212285
     imdb_id: nm3099754
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jackie-kashian
     name: Jackie Kashian
     aliases: []
@@ -4084,6 +4200,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 199706
     imdb_id: nm2045141
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jackie-mason
     name: Jackie Mason
     aliases: []
@@ -4091,6 +4208,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jacqueline-novak
     name: Jacqueline Novak
     aliases: []
@@ -4103,6 +4221,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 3319727
     imdb_id: nm2728665
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jake-johannsen
     name: Jake Johannsen
     aliases: []
@@ -4115,6 +4234,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 176029
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jake-schick
     name: Jake Schick
     aliases: []
@@ -4122,6 +4242,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jamal-guichon
     name: Jamal Guichon
     aliases: []
@@ -4129,6 +4250,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: james-acaster
     name: James Acaster
     aliases: []
@@ -4141,6 +4263,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1684762
     imdb_id: nm4735423
+    tmdb_title_search_checked: '2026-12-02'
   - slug: james-austin-johnson
     name: James Austin Johnson
     aliases: []
@@ -4148,6 +4271,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: james-davis
     name: James Davis
     aliases: []
@@ -4164,6 +4288,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 2198141
     imdb_id: nm1757939
+    tmdb_title_search_checked: '2026-12-02'
   - slug: james-donald-forbes-mccaan
     name: James Donald Forbes McCaan
     aliases: []
@@ -4171,6 +4296,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jamie-demetriou
     name: Jamie Demetriou
     aliases: []
@@ -4178,6 +4304,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jamie-foxx
     name: Jamie Foxx
     aliases: []
@@ -4185,6 +4312,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jamie-lee
     name: Jamie Lee
     aliases: []
@@ -4202,6 +4330,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 2205532
     imdb_id: nm3960459
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jan-uuspold
     name: Jan Uuspõld
     aliases: []
@@ -4209,6 +4338,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: janeane-garofalo
     name: Janeane Garofalo
     aliases: []
@@ -4222,6 +4352,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 21197
     imdb_id: nm0000413
+    tmdb_title_search_checked: '2026-12-02'
   - slug: janeane-garofalo-album-version-of-her-october-26
     name: Janeane Garofalo album version of her October 26
     aliases: []
@@ -4229,6 +4360,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: janelle-james
     name: Janelle James
     aliases: []
@@ -4236,6 +4368,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: janet-mcnamara
     name: Janet McNamara
     aliases: []
@@ -4243,6 +4376,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: janine-harouni
     name: Janine Harouni
     aliases: []
@@ -4250,6 +4384,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jared-freid
     name: Jared Freid
     aliases: []
@@ -4257,6 +4392,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jason-banks
     name: Jason Banks
     aliases: []
@@ -4264,6 +4400,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jason-cheny
     name: Jason Cheny
     aliases: []
@@ -4276,6 +4413,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 5099516
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jason-manford
     name: Jason Manford
     aliases: []
@@ -4283,6 +4421,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jason-salmon
     name: Jason Salmon
     aliases: []
@@ -4295,6 +4434,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 4252423
     imdb_id: nm1863945
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jasper-redd
     name: Jasper Redd
     aliases: []
@@ -4307,6 +4447,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 983578
     imdb_id: nm2067949
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jatty-robinson
     name: Jatty Robinson
     aliases: []
@@ -4314,6 +4455,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-chandrasekhar
     name: Jay Chandrasekhar
     aliases: []
@@ -4321,6 +4463,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-jurden
     name: Jay Jurden
     aliases: []
@@ -4328,6 +4471,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-larson
     name: Jay Larson
     aliases: []
@@ -4342,6 +4486,7 @@ comedians:
     youtube_attempted: '2026-11-24'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1334288
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-leno
     name: Jay Leno
     aliases: []
@@ -4354,6 +4499,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 14991
     imdb_id: nm0005143
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-mohr
     name: Jay Mohr
     aliases: []
@@ -4366,6 +4512,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 12217
     imdb_id: nm0001542
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jay-pharoah
     name: Jay Pharoah
     aliases: []
@@ -4373,6 +4520,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jc-currais
     name: JC Currais
     aliases: []
@@ -4380,6 +4528,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-arcuri
     name: Jeff Arcuri
     aliases: []
@@ -4387,6 +4536,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-cerulli
     name: Jeff Cerulli
     aliases: []
@@ -4394,6 +4544,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-dunham
     name: Jeff Dunham
     aliases: []
@@ -4401,6 +4552,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-dye
     name: Jeff Dye
     aliases: []
@@ -4408,6 +4560,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-foxworthy
     name: Jeff Foxworthy
     aliases: []
@@ -4415,6 +4568,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-garlin
     name: Jeff Garlin
     aliases: []
@@ -4427,6 +4581,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 60074
     imdb_id: nm0307531
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-innocent
     name: Jeff Innocent
     aliases: []
@@ -4434,6 +4589,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-ross
     name: Jeff Ross
     aliases: []
@@ -4441,6 +4597,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeff-scheen
     name: Jeff Scheen
     aliases: []
@@ -4448,6 +4605,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jen-kirkman
     name: Jen Kirkman
     aliases: []
@@ -4455,6 +4613,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jen-kober
     name: Jen Kober
     aliases: []
@@ -4462,6 +4621,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jena-friedman
     name: Jena Friedman
     aliases: []
@@ -4474,6 +4634,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1696096
     imdb_id: nm2773070
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jenny-slate
     name: Jenny Slate
     aliases: []
@@ -4486,6 +4647,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 213001
     imdb_id: nm2809577
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jenny-tian
     name: Jenny Tian
     aliases: []
@@ -4493,6 +4655,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jenny-zigrino
     name: Jenny Zigrino
     aliases: []
@@ -4505,6 +4668,7 @@ comedians:
     youtube_attempted: '2026-11-24'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1720527
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeremiah-watkins
     name: Jeremiah Watkins
     aliases: []
@@ -4512,6 +4676,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jeremy-baer
     name: Jeremy Baer
     aliases: []
@@ -4519,6 +4684,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jermaine-fowler
     name: Jermaine Fowler
     aliases: []
@@ -4531,6 +4697,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1488960
     imdb_id: nm1854664
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jerrod-carmichael
     name: Jerrod Carmichael
     aliases: []
@@ -4544,6 +4711,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1400880
     imdb_id: nm4273797
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jerry-law
     name: Jerry Law
     aliases: []
@@ -4551,6 +4719,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jerry-seinfeld
     name: Jerry Seinfeld
     aliases: []
@@ -4563,6 +4732,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 16377
     imdb_id: nm0000632
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jesse-joyce
     name: Jesse Joyce
     aliases: []
@@ -4575,6 +4745,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 933410
     imdb_id: nm2452107
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jessi-klein
     name: Jessi Klein
     aliases: []
@@ -4587,6 +4758,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1226305
     imdb_id: nm1585728
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jessica-kirson
     name: Jessica Kirson
     aliases: []
@@ -4599,6 +4771,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1226535
     imdb_id: nm1720056
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jesus-sepulveda
     name: Jesus Sepulveda
     aliases: []
@@ -4606,6 +4779,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jethro
     name: Jethro
     aliases: []
@@ -4613,6 +4787,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jiaoying-summers
     name: Jiaoying Summers
     aliases: []
@@ -4620,6 +4795,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-breuer
     name: Jim Breuer
     aliases: []
@@ -4633,6 +4809,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 57690
     imdb_id: nm0108028
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-carrey
     name: Jim Carrey
     aliases: []
@@ -4646,6 +4823,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 206
     imdb_id: nm0000120
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-florentine
     name: Jim Florentine
     aliases: []
@@ -4653,6 +4831,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-gaffigan
     name: Jim Gaffigan
     aliases: []
@@ -4665,6 +4844,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 84407
     imdb_id: nm0300712
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-jefferies
     name: Jim Jefferies
     aliases: []
@@ -4677,6 +4857,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 142516
     imdb_id: nm1812944
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jim-norton
     name: Jim Norton
     aliases: []
@@ -4698,6 +4879,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jimmy-carr
     name: Jimmy Carr
     aliases: []
@@ -4711,6 +4893,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 59077
     imdb_id: nm0139743
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jimmy-dore
     name: Jimmy Dore
     aliases: []
@@ -4718,6 +4901,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jimmy-o-yang
     name: Jimmy O. Yang
     aliases: []
@@ -4730,6 +4914,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1468779
     imdb_id: nm4497202
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jimmy-pardo
     name: Jimmy Pardo
     aliases: []
@@ -4742,6 +4927,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1212434
     imdb_id: nm1107058
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jin-hao-li
     name: Jin Hao Li
     aliases: []
@@ -4749,6 +4935,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jinkx-monsoon
     name: Jinkx Monsoon
     aliases: []
@@ -4756,6 +4943,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jo-brand
     name: Jo Brand
     aliases: []
@@ -4769,6 +4957,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 117352
     imdb_id: nm0104476
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jo-caulfield
     name: Jo Caulfield
     aliases: []
@@ -4776,6 +4965,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jo-firestone
     name: Jo Firestone
     aliases: []
@@ -4788,6 +4978,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1726012
     imdb_id: nm6847304
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jo-koy
     name: Jo Koy
     aliases: []
@@ -4800,6 +4991,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 114394
     imdb_id: nm1839922
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joan-rivers
     name: Joan Rivers
     aliases: []
@@ -4813,6 +5005,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 14670
     imdb_id: nm0001672
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-derosa
     name: Joe Derosa
     aliases: []
@@ -4825,6 +5018,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1452575
     imdb_id: nm1812566
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-dombrowski
     name: Joe Dombrowski
     aliases: []
@@ -4832,6 +5026,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-gatto
     name: Joe Gatto
     aliases: []
@@ -4839,6 +5034,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-hill
     name: Joe Hill
     aliases: []
@@ -4846,6 +5042,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-kwaczala
     name: Joe Kwaczala
     aliases: []
@@ -4853,6 +5050,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-list
     name: Joe List
     aliases: []
@@ -4865,6 +5063,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2432951
     imdb_id: nm4422036
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-mande
     name: Joe Mande
     aliases: []
@@ -4877,6 +5076,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1052684
     imdb_id: nm2170754
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-matarese
     name: Joe Matarese
     aliases: []
@@ -4884,6 +5084,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-pasquale
     name: Joe Pasquale
     aliases: []
@@ -4891,6 +5092,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-pera
     name: Joe Pera
     aliases: []
@@ -4898,6 +5100,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-piscopo
     name: Joe Piscopo
     aliases: []
@@ -4905,6 +5108,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-rogan
     name: Joe Rogan
     aliases: []
@@ -4912,6 +5116,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joe-zimmerman
     name: Joe Zimmerman
     aliases: []
@@ -4937,6 +5142,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2371545
     imdb_id: nm5527841
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joel-mchale
     name: Joel McHale
     aliases: []
@@ -4944,6 +5150,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joey-avery
     name: Joey Avery
     aliases: []
@@ -4951,6 +5158,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joey-diaz
     name: Joey Diaz
     aliases: []
@@ -4958,6 +5166,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-bishop
     name: John Bishop
     aliases: []
@@ -4965,6 +5174,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-caparulo
     name: John Caparulo
     aliases: []
@@ -4977,6 +5187,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 108658
     imdb_id: nm2002507
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-crist
     name: John Crist
     aliases: []
@@ -4984,6 +5195,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-early
     name: John Early
     aliases: []
@@ -4997,6 +5209,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1542758
     imdb_id: nm4696553
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-franklin
     name: John Franklin
     aliases: []
@@ -5004,6 +5217,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-grimes
     name: John Grimes
     aliases: []
@@ -5011,6 +5225,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-heffron
     name: John Heffron
     aliases: []
@@ -5023,6 +5238,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 131727
     imdb_id: nm0373611
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-mccombs
     name: John McCombs
     aliases: []
@@ -5030,6 +5246,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-mulaney
     name: John Mulaney
     aliases: []
@@ -5042,6 +5259,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 933558
     imdb_id: nm1825214
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-novosad
     name: John Novosad
     aliases: []
@@ -5049,6 +5267,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-oliver
     name: John Oliver
     aliases: []
@@ -5062,6 +5281,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 84292
     imdb_id: nm1056659
+    tmdb_title_search_checked: '2026-12-02'
   - slug: john-pinette
     name: John Pinette
     aliases: []
@@ -5074,6 +5294,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 82415
     imdb_id: nm0684124
+    tmdb_title_search_checked: '2026-12-02'
   - slug: johnny-casson
     name: Johnny Casson
     aliases: []
@@ -5081,6 +5302,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jon-dore
     name: Jon Dore
     aliases: []
@@ -5093,6 +5315,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 205459
     imdb_id: nm0233481
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jon-richardson
     name: Jon Richardson
     aliases: []
@@ -5100,6 +5323,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jon-stewart
     name: Jon Stewart
     aliases: []
@@ -5114,6 +5338,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 12219
     imdb_id: nm0829537
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jonah-ray
     name: Jonah Ray
     aliases: []
@@ -5127,6 +5352,7 @@ comedians:
     tmdb_review: 'tmdb: no exact match; closest is Jonah Ray Rodrigues (1350757)'
     tmdb_attempted: '2026-11-19'
     youtube_attempted: '2026-11-26'
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jonathan-katz
     name: Jonathan Katz
     aliases: []
@@ -5134,6 +5360,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jordan-gray
     name: Jordan Gray
     aliases: []
@@ -5141,6 +5368,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jordan-jensen
     name: Jordan Jensen
     aliases: []
@@ -5148,6 +5376,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jordan-shanks
     name: Jordan Shanks
     aliases: []
@@ -5155,6 +5384,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jordan-temple
     name: Jordan Temple
     aliases: []
@@ -5167,6 +5397,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2504620
     imdb_id: nm8281377
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-blue
     name: Josh Blue
     aliases: []
@@ -5179,6 +5410,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 488207
     imdb_id: nm2333144
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-glanc
     name: Josh Glanc
     aliases: []
@@ -5186,6 +5418,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-gondelman
     name: Josh Gondelman
     aliases: []
@@ -5198,6 +5431,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1935421
     imdb_id: nm4634236
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-johnson
     name: Josh Johnson
     aliases: []
@@ -5205,6 +5439,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-jones
     name: Josh Jones
     aliases: []
@@ -5212,6 +5447,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-means
     name: Josh Means
     aliases: []
@@ -5219,6 +5455,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-weller
     name: Josh Weller
     aliases: []
@@ -5226,6 +5463,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-widdicombe
     name: Josh Widdicombe
     aliases: []
@@ -5233,6 +5471,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: josh-wolf
     name: Josh Wolf
     aliases: []
@@ -5240,6 +5479,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jourdain-fisher
     name: Jourdain Fisher
     aliases: []
@@ -5251,6 +5491,7 @@ comedians:
     youtube_attempted: '2026-11-26'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2600450
+    tmdb_title_search_checked: '2026-12-02'
   - slug: joyelle-nicole-johnson
     name: Joyelle Nicole Johnson
     aliases: []
@@ -5258,6 +5499,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: jr-de-guzman
     name: JR De Guzman
     aliases: []
@@ -5265,6 +5507,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: judah-friedlander
     name: Judah Friedlander
     aliases: []
@@ -5272,6 +5515,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: judd-apatow
     name: Judd Apatow
     aliases: []
@@ -5284,6 +5528,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 41039
     imdb_id: nm0031976
+    tmdb_title_search_checked: '2026-12-02'
   - slug: judith-lucy
     name: Judith Lucy
     aliases: []
@@ -5291,6 +5536,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: judy-gold
     name: Judy Gold
     aliases: []
@@ -5304,6 +5550,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 28024
     imdb_id: nm0325018
+    tmdb_title_search_checked: '2026-12-02'
   - slug: julie-kavner
     name: Julie Kavner
     aliases: []
@@ -5311,6 +5558,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: julio-torres
     name: Julio Torres
     aliases: []
@@ -5324,6 +5572,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1659144
     imdb_id: nm7088580
+    tmdb_title_search_checked: '2026-12-02'
   - slug: justin-willman
     name: Justin Willman
     aliases: []
@@ -5331,6 +5580,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: juston-mckinney
     name: Juston McKinney
     aliases: []
@@ -5338,6 +5588,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: k-trevor-wilson
     name: K. Trevor Wilson
     aliases: []
@@ -5345,6 +5596,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: k-von
     name: K-Von
     aliases: []
@@ -5352,6 +5604,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kaleb-cooper
     name: Kaleb Cooper
     aliases: []
@@ -5359,6 +5612,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kanan-gill
     name: Kanan Gill
     aliases: []
@@ -5366,6 +5620,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: karthik-kumar
     name: Karthik Kumar
     aliases: []
@@ -5373,6 +5628,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kate-berlant
     name: Kate Berlant
     aliases: []
@@ -5380,6 +5636,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kate-willett
     name: Kate Willett
     aliases: []
@@ -5387,6 +5644,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: katherine-ryan
     name: Katherine Ryan
     aliases: []
@@ -5394,6 +5652,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kathleen-madigan
     name: Kathleen Madigan
     aliases: []
@@ -5406,6 +5665,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 96317
     imdb_id: nm0534904
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kathy-griffin
     name: Kathy Griffin
     aliases: []
@@ -5418,6 +5678,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 3138
     imdb_id: nm0004980
+    tmdb_title_search_checked: '2026-12-02'
   - slug: katie-boyle
     name: Katie Boyle
     aliases: []
@@ -5425,6 +5686,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: katie-hughes
     name: Katie Hughes
     aliases: []
@@ -5432,6 +5694,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: katt-williams
     name: Katt Williams
     aliases: []
@@ -5439,6 +5702,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kavin-jayaram
     name: Kavin Jayaram
     aliases: []
@@ -5446,6 +5710,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: keith-robinson
     name: Keith Robinson
     aliases: []
@@ -5459,6 +5724,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1429611
     imdb_id: nm0732804
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kelsey-cook
     name: Kelsey Cook
     aliases: []
@@ -5466,6 +5732,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ken-flores
     name: Ken Flores
     aliases: []
@@ -5473,6 +5740,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: ken-jeong
     name: Ken Jeong
     aliases: []
@@ -5480,6 +5748,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kenny-sebastian
     name: Kenny Sebastian
     aliases: []
@@ -5487,6 +5756,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-brennan
     name: Kevin Brennan
     aliases: []
@@ -5511,6 +5781,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-hart
     name: Kevin Hart
     aliases: []
@@ -5525,6 +5796,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 55638
     imdb_id: nm0366389
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-harts
     name: Kevin Harts
     aliases: []
@@ -5532,6 +5804,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-heffernan
     name: Kevin Heffernan
     aliases: []
@@ -5545,6 +5818,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 56251
     imdb_id: nm0373571
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-james
     name: Kevin James
     aliases: []
@@ -5561,6 +5835,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 32895
     imdb_id: nm0416673
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-james-doyle
     name: Kevin James Doyle
     aliases: []
@@ -5568,6 +5843,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-meaney
     name: Kevin Meaney
     aliases: []
@@ -5580,6 +5856,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1234618
     imdb_id: nm0575162
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-nealon
     name: Kevin Nealon
     aliases: []
@@ -5592,6 +5869,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 58478
     imdb_id: nm0005265
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-pollak
     name: Kevin Pollak
     aliases: []
@@ -5604,6 +5882,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 7166
     imdb_id: nm0001629
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-ryan
     name: Kevin Ryan
     aliases: []
@@ -5611,6 +5890,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kevin-smith
     name: Kevin Smith
     aliases: []
@@ -5618,6 +5898,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kim-mcvicar
     name: Kim McVicar
     aliases: []
@@ -5625,6 +5906,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kountry-wayne
     name: Kountry Wayne
     aliases: []
@@ -5632,6 +5914,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kristen-schaal
     name: Kristen Schaal
     aliases: []
@@ -5645,6 +5928,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 109869
     imdb_id: nm1102891
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kristin-key
     name: Kristin Key
     aliases: []
@@ -5652,6 +5936,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kumail-nanjiani
     name: Kumail Nanjiani
     aliases: []
@@ -5664,6 +5949,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 466505
     imdb_id: nm3529685
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kurt-braunohler
     name: Kurt Braunohler
     aliases: []
@@ -5676,6 +5962,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1059412
     imdb_id: nm2223253
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kurtis-conner
     name: Kurtis Conner
     aliases: []
@@ -5683,6 +5970,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: kyle-kinane
     name: Kyle Kinane
     aliases: []
@@ -5695,6 +5983,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 448526
     imdb_id: nm2780278
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lace-larrabee
     name: Lace Larrabee
     aliases: []
@@ -5707,6 +5996,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 4788010
     imdb_id: nm8014426
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lachlan-patterson
     name: Lachlan Patterson
     aliases: []
@@ -5714,6 +6004,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: langston-kerman
     name: Langston Kerman
     aliases: []
@@ -5726,6 +6017,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1677384
     imdb_id: nm5316223
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lara-beitz
     name: Lara Beitz
     aliases: []
@@ -5733,6 +6025,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lara-ricote
     name: Lara Ricote
     aliases: []
@@ -5740,6 +6033,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: larry-dean
     name: Larry Dean
     aliases: []
@@ -5747,6 +6041,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: larry-miller
     name: Larry Miller
     aliases: []
@@ -5763,6 +6058,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1211
     imdb_id: nm0588777
+    tmdb_title_search_checked: '2026-12-02'
   - slug: larry-the-cable-guy
     name: Larry the Cable Guy
     aliases: []
@@ -5770,6 +6066,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: laurie-kilmartin
     name: Laurie Kilmartin
     aliases: []
@@ -5782,6 +6079,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1251841
     imdb_id: nm1572544
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lavell-crawford
     name: Lavell Crawford
     aliases: []
@@ -5794,6 +6092,7 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 564348
     imdb_id: nm1089417
+    tmdb_title_search_checked: '2026-12-02'
   - slug: leanne-morgan
     name: Leanne Morgan
     aliases: []
@@ -5801,6 +6100,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-02'
   - slug: lee-evans
     name: Lee Evans
     aliases: []
@@ -9378,7 +9678,7 @@ comedians:
     name: Tracy Morgan
     aliases: []
     tmdb_id: 56903
-    youtube_channel_id: null
+    youtube_channel_id: UCTTm0Sms9XWQqCA9D_XR8VQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
@@ -9386,6 +9686,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 56903
     imdb_id: nm0605079
+    youtube_attempted: '2026-12-02'
   - slug: trae-crowder
     name: Trae Crowder
     aliases: []
@@ -9397,7 +9698,7 @@ comedians:
     name: Trevor Moore
     aliases: []
     tmdb_id: 84834
-    youtube_channel_id: null
+    youtube_channel_id: UCUAydA2iBEvIeuMGuY-VGMg
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
@@ -9405,17 +9706,19 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 84834
     imdb_id: nm2222515
+    youtube_attempted: '2026-12-02'
   - slug: trevor-noah
     name: Trevor Noah
     aliases: []
     tmdb_id: 131133
-    youtube_channel_id: null
+    youtube_channel_id: UC8bTQzxgvKkXDAaWkeuUlkg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 131133
     imdb_id: nm3696388
+    youtube_attempted: '2026-12-02'
   - slug: trevor-wallace
     name: Trevor Wallace
     aliases: []
@@ -9483,18 +9786,19 @@ comedians:
     name: Vic Henley
     aliases: []
     tmdb_id: 216134
-    youtube_channel_id: null
+    youtube_channel_id: UCEdwTgdIoepnHzMZYu9TWVQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 216134
     imdb_id: nm2000976
+    youtube_attempted: '2026-12-02'
   - slug: victor-borge
     name: Victor Borge
     aliases: []
     tmdb_id: 214904
-    youtube_channel_id: null
+    youtube_channel_id: UCyGbt5xpzSfJk9kCg-Hj-lg
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
@@ -9502,6 +9806,7 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 214904
     imdb_id: nm0096493
+    youtube_attempted: '2026-12-02'
   - slug: vik-pandya
     name: Vik Pandya
     aliases: []
@@ -9520,13 +9825,14 @@ comedians:
     name: Vir Das
     aliases: []
     tmdb_id: 119828
-    youtube_channel_id: null
+    youtube_channel_id: UCX2xI6iQR70IWlpi23V0gPw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 119828
     imdb_id: nm1983888
+    youtube_attempted: '2026-12-02'
   - slug: vittorio-angelone
     name: Vittorio Angelone
     aliases: []
@@ -9545,13 +9851,14 @@ comedians:
     name: Wanda Sykes
     aliases: []
     tmdb_id: 27102
-    youtube_channel_id: null
+    youtube_channel_id: UCee9ilMuK3tImoJSdUN9ORA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 27102
     imdb_id: nm0843100
+    youtube_attempted: '2026-12-02'
   - slug: whitmer-thomas
     name: Whitmer Thomas
     aliases: []
@@ -9563,13 +9870,14 @@ comedians:
     name: Whitney Cummings
     aliases: []
     tmdb_id: 66555
-    youtube_channel_id: null
+    youtube_channel_id: UCZa3lYPi8caXYxl5DeIzJgg
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 66555
     imdb_id: nm1579753
+    youtube_attempted: '2026-12-02'
   - slug: wil-anderson
     name: Wil Anderson
     aliases: []
@@ -9604,6 +9912,8 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 1402892
     imdb_id: nm0587262
+    youtube_review: 'youtube: no exact channel; closest is Will Miles - Topic (UCZgxmvQ9__qogarHViAH3wg)'
+    youtube_attempted: '2026-12-02'
   - slug: will-wood
     name: Will Wood
     aliases: []
@@ -9622,24 +9932,26 @@ comedians:
     name: Woody Allen
     aliases: []
     tmdb_id: 1243
-    youtube_channel_id: null
+    youtube_channel_id: UCCy2CHRh6Ytfm2va6mOjO_Q
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1243
     imdb_id: nm0000095
+    youtube_attempted: '2026-12-02'
   - slug: wyatt-cenac
     name: Wyatt Cenac
     aliases: []
     tmdb_id: 92782
-    youtube_channel_id: null
+    youtube_channel_id: UC5O19JR0KtyLRJjLt1mrazQ
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 92782
     imdb_id: nm1818151
+    youtube_attempted: '2026-12-02'
   - slug: wyatt-feegrado
     name: Wyatt Feegrado
     aliases: []
@@ -9658,17 +9970,20 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2603651
     imdb_id: nm3347186
+    youtube_review: 'youtube: no exact channel; closest is Yamaneika (UChnT0XLJ8dFaMgKlbFNd2XA)'
+    youtube_attempted: '2026-12-02'
   - slug: yannis-pappas
     name: Yannis Pappas
     aliases: []
     tmdb_id: 2432956
-    youtube_channel_id: null
+    youtube_channel_id: UCywn6iboO1P8U7fotfllocw
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2432956
     imdb_id: nm3275098
+    youtube_attempted: '2026-12-02'
   - slug: yedoye-travis
     name: Yedoye Travis
     aliases: []
@@ -9680,24 +9995,26 @@ comedians:
     name: Yvonne Orji
     aliases: []
     tmdb_id: 1662651
-    youtube_channel_id: null
+    youtube_channel_id: UCWUbnDhpn9w2SrQD4abhQzA
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1662651
     imdb_id: nm4772366
+    youtube_attempted: '2026-12-02'
   - slug: zach-galifianakis
     name: Zach Galifianakis
     aliases: []
     tmdb_id: 58225
-    youtube_channel_id: null
+    youtube_channel_id: UC3MFoA8auWpMCjz4sHCbR5w
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 58225
     imdb_id: nm0302108
+    youtube_attempted: '2026-12-02'
   - slug: zach-peterson
     name: Zach Peterson
     aliases: []
