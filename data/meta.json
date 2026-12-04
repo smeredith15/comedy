@@ -1,16 +1,16 @@
 {
   "counts": {
-    "candidates_pending": 307,
+    "candidates_pending": 316,
     "comedians_tracked": 390,
-    "created_this_run": 90,
-    "merged_this_run": 335,
-    "rejected_by_rules_this_run": 4159,
-    "released": 3098,
-    "specials": 3118,
-    "upcoming": 20
+    "created_this_run": 56,
+    "merged_this_run": 244,
+    "rejected_by_rules_this_run": 4126,
+    "released": 3149,
+    "specials": 3174,
+    "upcoming": 25
   },
   "imdb_last_run": "2026-12-01",
-  "last_run": "2026-12-03T11:49:51+00:00",
+  "last_run": "2026-12-04T18:11:31+00:00",
   "mode": "nightly",
   "sources": {
     "imdb": {
@@ -28,8 +28,8 @@
       "youtube_tried": 0
     },
     "tmdb": {
-      "items": 388,
-      "seconds": 109.2,
+      "items": 211,
+      "seconds": 39.4,
       "status": "ok",
       "warnings": [
         "tmdb: movie 1171765: HTTP 404 for https://api.themoviedb.org/3/movie/1171765: {\"success\":false,\"status_code\":34,\"status_message\":\"The resource you requested could not be found.\"}"
@@ -39,13 +39,13 @@
       "status": "disabled"
     },
     "wikipedia": {
-      "items": 105,
-      "seconds": 0.3,
+      "items": 106,
+      "seconds": 0.2,
       "status": "ok"
     },
     "youtube_feeds": {
       "items": 4087,
-      "seconds": 63.7,
+      "seconds": 55.0,
       "status": "ok",
       "warnings": [
         "youtube_feeds: UCiYnc7ysI6SokAtHVdGsDgg: HTTP 404 for https://www.youtube.com/feeds/videos.xml: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{ma"
@@ -53,7 +53,7 @@
     },
     "youtube_search": {
       "items": 50,
-      "seconds": 1.0,
+      "seconds": 1.1,
       "status": "ok"
     }
   }
