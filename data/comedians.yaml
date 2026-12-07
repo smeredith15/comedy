@@ -7112,6 +7112,13 @@ comedians:
     tmdb_rescored: true
     imdb_lookup: 2081963
     tmdb_title_search_checked: '2026-12-03'
+  - slug: mike-ward
+    name: Mike Ward
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: mike-yard
     name: Mike Yard
     aliases: []
