@@ -6889,6 +6889,13 @@ comedians:
     imdb_lookup: 1395347
     imdb_id: nm3846408
     tmdb_title_search_checked: '2026-12-03'
+  - slug: michael-glatzmaier
+    name: Michael Glatzmaier
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: michael-ian-black
     name: Michael Ian Black
     aliases: []
