@@ -3028,6 +3028,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-02'
+  - slug: eli-matthewson
+    name: Eli Matthewson
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: ellen-degeneres
     name: Ellen Degeneres
     aliases: []
@@ -5324,6 +5331,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-02'
+  - slug: jon-rudnitsky
+    name: Jon Rudnitsky
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: jon-stewart
     name: Jon Stewart
     aliases: []
@@ -6896,6 +6910,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-11'
   - slug: michael-ian-black
     name: Michael Ian Black
     aliases: []
