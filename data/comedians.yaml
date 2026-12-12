@@ -3035,6 +3035,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-12'
   - slug: ellen-degeneres
     name: Ellen Degeneres
     aliases: []
@@ -5338,6 +5339,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-12'
   - slug: jon-stewart
     name: Jon Stewart
     aliases: []
