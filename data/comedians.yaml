@@ -1706,6 +1706,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-01'
+  - slug: chandler-fehr
+    name: Chandler Fehr
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: chappelle
     name: Chappelle
     aliases: []
@@ -5051,6 +5058,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-02'
+  - slug: joe-kilgallon
+    name: Joe Kilgallon
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: joe-kwaczala
     name: Joe Kwaczala
     aliases: []
@@ -9045,6 +9059,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-03'
+  - slug: samantha-ruddy
+    name: Samantha Ruddy
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: sami-hedberg
     name: Sami Hedberg
     aliases: []
