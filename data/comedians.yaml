@@ -1713,6 +1713,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-16'
   - slug: chappelle
     name: Chappelle
     aliases: []
@@ -5065,6 +5066,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-16'
   - slug: joe-kwaczala
     name: Joe Kwaczala
     aliases: []
@@ -9066,6 +9068,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-16'
   - slug: sami-hedberg
     name: Sami Hedberg
     aliases: []
@@ -10286,6 +10289,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-04'
+  - slug: vinny-fasline
+    name: Vinny Fasline
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: vir-das
     name: Vir Das
     aliases: []
