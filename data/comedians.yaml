@@ -1393,6 +1393,13 @@ comedians:
     imdb_lookup: 21422
     imdb_id: nm2073429
     tmdb_title_search_checked: '2026-12-01'
+  - slug: brett-thomas
+    name: Brett Thomas
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: brian-babylon
     name: Brian Babylon
     aliases: []
@@ -10296,6 +10303,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-16'
   - slug: vir-das
     name: Vir Das
     aliases: []
