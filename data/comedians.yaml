@@ -6498,6 +6498,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-03'
+  - slug: marc-anthony-sinagoga
+    name: Marc-Anthony Sinagoga
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: marc-jennings
     name: Marc Jennings
     aliases: []
@@ -7089,6 +7096,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-18'
   - slug: mike-epps
     name: Mike Epps
     aliases: []
