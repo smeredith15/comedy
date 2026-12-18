@@ -2,7 +2,8 @@ import { useState } from 'preact/hooks';
 import { addWatch, data, getMark, removeWatch, specialsById, updateMark } from '../store';
 import { resolveId, todayIso, watchUrl } from '../logic';
 import { route } from '../router';
-import { Empty, formatDate, Performers, releaseLabel, runtimeLabel, StatusButtons } from '../components/ui';
+import { Empty, formatDate, Performers, PlayButtons, releaseLabel, runtimeLabel, SeenComedianToggle, Stars,
+  StatusButtons } from '../components/ui';
 import { notASpecialUrl } from './Settings';
 
 const KIND_LABEL: Record<string, string> = {
@@ -43,18 +44,14 @@ export function SpecialPage() {
         })}
       </div>
 
+      <PlayButtons s={s} />
       <StatusButtons s={s} />
+      <SeenComedianToggle slugs={s.performers} />
 
       <div class="card">
         <div class="field">
           <span class="label">Rating</span>
-          <div class="stars" role="radiogroup" aria-label="Rating">
-            {[1, 2, 3, 4, 5].map((n) => (
-              <button key={n} role="radio" aria-checked={m.rating === n} aria-label={`${n} star${n > 1 ? 's' : ''}`}
-                class={'star' + ((m.rating || 0) >= n ? ' on' : '')}
-                onClick={() => updateMark(s.id, { rating: m.rating === n ? undefined : n })}>★</button>
-            ))}
-          </div>
+          <Stars value={m.rating} onChange={(r) => updateMark(s.id, { rating: r })} />
         </div>
         <div class="field">
           <span class="label">Watched</span>

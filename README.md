@@ -206,11 +206,13 @@ The issue also lists comedians to check once: names Pandora shared with another 
 ## The app (PWA)
 
 **Screens**
-- **Home:** new this month, upcoming, and new from comedians you follow.
+- **Home:** what's **Now playing** (with Watch, Finished, Stop, and "finish and play next"), **Up next** from your queue, new this month, upcoming, and new from comedians you follow.
 - **Browse / search:** filter by platform, comedian, year, format, runtime, free only, and unseen only.
-- **Special:** watch links, Want to see / Seen / Not interested, rating, notes, and watch dates (rewatches are fine).
+- **Special:** watch links, **Play now** and **Add to queue**, Want to see / Seen / Not interested, a **half-star rating** (tap the left half of a star for x.5), notes, and watch dates (rewatches are fine).
 - **Comedian:** every special by that comedian, a Follow button (personal), and **Track this comedian** for anyone not on the shared list yet.
-- **My lists:** Want to see, Seen, Not interested.
+- **My lists:** **Queue** (your ordered "up next" list: play, reorder, remove), Want to see, Seen, Not interested, Following.
+
+**Now playing and the queue.** One special plays at a time. **Finished** logs today's watch and marks it Seen; **Stop, keep in queue** puts it back at the front. The queue is separate from Want to see: it's what you've decided to watch next, so Spin never offers anything that's queued or playing.
 - **Spin:** the random picker (described below).
 - **Settings:** your streaming services, region, **Add comedians**, backup and restore, and a manual data refresh.
 
@@ -221,9 +223,9 @@ The issue also lists comedians to check once: names Pandora shared with another 
 | Pool | Want to see · Any unseen · Everything |
 | Max runtime | e.g. "I have 45 minutes" |
 | Availability | Only my services · Free only · Anything |
-| Also | Era, format, skip comedians you've watched in the last N days |
+| Also | Era, format, skip comedians you've watched in the last N days. Your queue and Now playing are always left out |
 
-The default weights can be edited in Settings. *Want to see* counts ×3, a followed comedian ×2, a release in the last 90 days ×1.5, and a special you skipped in an earlier spin ×0.5. After a spin, the buttons are **Watch** (opens the platform link), **Spin again**, **Not tonight** (lowers that special's weight) and **Mark seen**.
+The default weights can be edited in Settings. *Want to see* counts ×3, a followed comedian ×2, a release in the last 90 days ×1.5, and a special you skipped in an earlier spin ×0.5. A **comedian you've seen before** (any special of theirs marked Seen or with a watch date) counts ×1.5 by default: raise it to favor comedians you know, set it below 1 to favor new ones, or 1 to turn it off. To leave one comedian out of that weight, untick **Spin: weight … as a comedian I've seen** on their page or any of their specials. After a spin, the buttons are **Watch now** (opens the platform link and makes it Now playing), **+ Queue**, **Want to see**, **Spin again**, **Not tonight** (lowers that special's weight) and **Mark seen**.
 
 **Storage and offline**
 - Your lists are stored in IndexedDB on the phone. The app asks for persistent storage so Android doesn't clear it to free up space.

@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'preact/hooks';
-import { data, follows, logSpin, marks, saveSettings, setStatus, settings, spins } from '../store';
-import { pick, spinPool, type Weighted } from '../logic';
+import { addToQueue, data, follows, logSpin, marks, nowPlaying, playNow, queue, saveSettings, setStatus, settings,
+  spins } from '../store';
+import { bestWatch, pick, spinPool, type Weighted } from '../logic';
 import { href } from '../router';
-import { PlatformChips, releaseLabel, runtimeLabel, WatchButton } from '../components/ui';
+import { PlatformChips, releaseLabel, runtimeLabel } from '../components/ui';
 import type { SpinFilters } from '../types';
 
 export function Spin() {
@@ -13,8 +14,9 @@ export function Spin() {
   const [message, setMessage] = useState<string | null>(null);
 
   const pool = useMemo(
-    () => spinPool({ db, marks: marks.value, follows: follows.value, spins: spins.value, settings: settings.value, now: Date.now() }),
-    [db, marks.value, follows.value, spins.value, settings.value],
+    () => spinPool({ db, marks: marks.value, follows: follows.value, spins: spins.value, settings: settings.value,
+      now: Date.now(), queue: queue.value, nowPlaying: nowPlaying.value?.id }),
+    [db, marks.value, follows.value, spins.value, settings.value, queue.value, nowPlaying.value],
   );
 
   const setF = (patch: Partial<SpinFilters>) => saveSettings({ ...settings.value, spin: { ...f, ...patch } });
@@ -35,6 +37,27 @@ export function Spin() {
     if (!result) return;
     await logSpin(result.special.id, 'not_tonight');
     spin();
+  };
+  const done = (msg: string) => { setMessage(msg); setResult(null); };
+  const watchNow = async () => {
+    if (!result) return;
+    const w = bestWatch(result.special, db, settings.value.services);
+    if (w) window.open(w.url, '_blank', 'noopener');
+    await playNow(result.special.id);
+    await logSpin(result.special.id, 'watch');
+    done(`Now playing “${result.special.title}”. It's on the Home screen.`);
+  };
+  const queueIt = async () => {
+    if (!result) return;
+    await addToQueue(result.special.id);
+    await logSpin(result.special.id, 'queued');
+    done(`Added “${result.special.title}” to your queue (#${queue.value.length}).`);
+  };
+  const wantIt = async () => {
+    if (!result) return;
+    if (marks.value.get(result.special.id)?.status !== 'want') await setStatus(result.special.id, 'want');
+    await logSpin(result.special.id, 'want');
+    done(`Added “${result.special.title}” to Want to see.`);
   };
   const markSeen = async () => {
     if (!result) return;
@@ -96,7 +119,8 @@ export function Spin() {
           </div>
         </details>
         {noServices && <p class="warn">You haven't picked your services yet. <a href={href.settings()}>Choose them in Settings</a>. Free specials still count.</p>}
-        <p class="muted small">{pool.length.toLocaleString()} special{pool.length === 1 ? '' : 's'} in the pool</p>
+        <p class="muted small">{pool.length.toLocaleString()} special{pool.length === 1 ? '' : 's'} in the pool
+          {queue.value.length > 0 && ` · your queue (${queue.value.length}) is left out`}</p>
       </div>
 
       {!result && (
@@ -114,7 +138,11 @@ export function Spin() {
           <PlatformChips s={result.special} />
           {result.why.length > 0 && <p class="why">Why this one: {result.why.join(', ')}.</p>}
           <div class="result-actions">
-            <WatchButton s={result.special} onClick={() => logSpin(result.special.id, 'watch')} />
+            <button class="btn primary" onClick={watchNow}>
+              ▶ Watch now{bestWatch(result.special, db, settings.value.services) ? ` on ${bestWatch(result.special, db, settings.value.services)!.label}` : ''}
+            </button>
+            <button class="btn" onClick={queueIt}>+ Queue</button>
+            <button class="btn" onClick={wantIt}>Want to see</button>
             <button class="btn" onClick={spin}>Spin again</button>
             <button class="btn" onClick={notTonight}>Not tonight</button>
             <button class="btn" onClick={markSeen}>Mark seen</button>
