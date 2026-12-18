@@ -1,8 +1,8 @@
 /** App state: the public database (signals) and your local lists (IndexedDB via Dexie). */
 import { computed, signal } from '@preact/signals';
 import { local } from './db';
-import { migrateMarks, mergeMarks, todayIso, type Backup } from './logic';
-import type { Db, Mark, MarkStatus, Settings, SpinEvent } from './types';
+import { migrateMarks, mergeMarks, resolveId, roundRating, todayIso, type Backup } from './logic';
+import type { Db, Mark, MarkStatus, NowPlaying, Settings, SpinEvent } from './types';
 import { DEFAULT_SETTINGS } from './types';
 
 export const data = signal<Db | null>(null);
@@ -13,6 +13,9 @@ export const follows = signal<Set<string>>(new Set());
 export const spins = signal<SpinEvent[]>([]);
 export const settings = signal<Settings>(DEFAULT_SETTINGS);
 export const persisted = signal<boolean | null>(null);
+/** Up next, in order. Separate from Want to see, and never offered by Spin. */
+export const queue = signal<string[]>([]);
+export const nowPlaying = signal<NowPlaying | null>(null);
 export const ready = signal(false);
 
 export const specialsById = computed(() => new Map((data.value?.specials || []).map((s) => [s.id, s])));
@@ -20,14 +23,18 @@ export const specialsById = computed(() => new Map((data.value?.specials || []).
 const DATA_URL = `${import.meta.env.BASE_URL}data/db.json`;
 
 export async function init() {
-  const [cached, s, ms, fs, sp] = await Promise.all([
+  const [cached, s, ms, fs, sp, q, np] = await Promise.all([
     local.getCachedData(),
     local.getSettings(),
     local.marks.toArray(),
     local.follows.toArray(),
     local.spins.orderBy('at').reverse().limit(500).toArray(),
+    local.kv.get('queue'),
+    local.kv.get('nowPlaying'),
   ]);
-  settings.value = { ...DEFAULT_SETTINGS, ...(s || {}), weights: { ...DEFAULT_SETTINGS.weights, ...(s?.weights || {}) }, spin: { ...DEFAULT_SETTINGS.spin, ...(s?.spin || {}) } };
+  queue.value = (q?.value as string[]) || [];
+  nowPlaying.value = (np?.value as NowPlaying) || null;
+  settings.value = { ...DEFAULT_SETTINGS, ...(s || {}), seenComedianExempt: s?.seenComedianExempt || [], weights: { ...DEFAULT_SETTINGS.weights, ...(s?.weights || {}) }, spin: { ...DEFAULT_SETTINGS.spin, ...(s?.spin || {}) } };
   marks.value = new Map(ms.map((m) => [m.id, m]));
   follows.value = new Set(fs.map((f) => f.slug));
   spins.value = sp;
@@ -49,6 +56,11 @@ async function setData(d: Db) {
         await local.marks.bulkPut(keep);
       });
       marks.value = new Map(keep.map((m) => [m.id, m]));
+    }
+    const moved = [...new Set(queue.value.map((id) => resolveId(id, d.redirects)))];
+    if (moved.join() !== queue.value.join()) await saveQueue(moved);
+    if (nowPlaying.value && d.redirects[nowPlaying.value.id]) {
+      await saveNowPlaying({ ...nowPlaying.value, id: resolveId(nowPlaying.value.id, d.redirects) });
     }
   }
   // First launch on this device: pre-follow the comedians marked followed in comedians.yaml.
@@ -90,6 +102,7 @@ export function getMark(id: string): Mark {
 }
 
 export async function updateMark(id: string, patch: Partial<Mark>) {
+  if (patch.rating != null) patch = { ...patch, rating: roundRating(patch.rating) };
   const m: Mark = { ...getMark(id), ...patch, id, updatedAt: Date.now() };
   const empty = !m.status && !m.rating && !m.notes && !m.watches.length;
   const next = new Map(marks.value);
@@ -140,6 +153,74 @@ export async function logSpin(specialId: string, action: SpinEvent['action']) {
   spins.value = [e, ...spins.value].slice(0, 500);
 }
 
+// --- queue & now playing -----------------------------------------------------------
+
+async function saveQueue(q: string[]) {
+  queue.value = q;
+  await local.kv.put({ key: 'queue', value: q });
+}
+
+async function saveNowPlaying(np: NowPlaying | null) {
+  nowPlaying.value = np;
+  await local.kv.put({ key: 'nowPlaying', value: np });
+}
+
+export function inQueue(id: string): boolean {
+  return queue.value.includes(id);
+}
+
+export async function addToQueue(id: string, front = false) {
+  const rest = queue.value.filter((x) => x !== id);
+  await saveQueue(front ? [id, ...rest] : [...rest, id]);
+  requestPersist();
+}
+
+export async function removeFromQueue(id: string) {
+  await saveQueue(queue.value.filter((x) => x !== id));
+}
+
+export async function moveInQueue(id: string, delta: number) {
+  const q = [...queue.value];
+  const i = q.indexOf(id);
+  const j = i + delta;
+  if (i < 0 || j < 0 || j >= q.length) return;
+  [q[i], q[j]] = [q[j], q[i]];
+  await saveQueue(q);
+}
+
+/** Start watching: it leaves the queue and becomes Now playing (one at a time). */
+export async function playNow(id: string) {
+  await saveQueue(queue.value.filter((x) => x !== id));
+  await saveNowPlaying({ id, startedAt: Date.now() });
+  requestPersist();
+}
+
+/** Done watching: log today's watch (marks it Seen) and clear Now playing. */
+export async function finishNowPlaying() {
+  const np = nowPlaying.value;
+  if (!np) return;
+  const m = getMark(np.id);
+  const today = todayIso();
+  await updateMark(np.id, { status: 'seen', watches: m.watches.includes(today) ? m.watches : [...m.watches, today].sort() });
+  await saveNowPlaying(null);
+}
+
+/** Stop without marking it seen. Back to the front of the queue if you want to finish later. */
+export async function stopNowPlaying(requeue: boolean) {
+  const np = nowPlaying.value;
+  if (!np) return;
+  await saveNowPlaying(null);
+  if (requeue) await addToQueue(np.id, true);
+}
+
+export async function toggleSeenComedianWeight(slug: string) {
+  const s = settings.value;
+  const ex = new Set(s.seenComedianExempt || []);
+  if (ex.has(slug)) ex.delete(slug);
+  else ex.add(slug);
+  await saveSettings({ ...s, seenComedianExempt: [...ex] });
+}
+
 export async function saveSettings(s: Settings) {
   settings.value = s;
   await local.putSettings(s);
@@ -150,12 +231,14 @@ export async function saveSettings(s: Settings) {
 export async function exportBackup(): Promise<Backup> {
   return {
     app: 'specials-tracker',
-    version: 1,
+    version: 2,
     exported: new Date().toISOString(),
     marks: await local.marks.toArray(),
     follows: await local.follows.toArray(),
     spins: await local.spins.toArray(),
     settings: settings.value,
+    queue: queue.value,
+    nowPlaying: nowPlaying.value,
   };
 }
 
@@ -174,6 +257,11 @@ export async function importBackup(b: Backup): Promise<{ marks: number; follows:
     if (spinsNoId.length) await local.spins.bulkAdd(spinsNoId as SpinEvent[]);
   });
   if (b.settings) await saveSettings({ ...settings.value, ...b.settings, initialized: true });
+  if (b.queue?.length) {
+    const merged = [...queue.value, ...b.queue.map((id) => resolveId(id, redirects))];
+    await saveQueue([...new Set(merged)]);
+  }
+  if (b.nowPlaying && !nowPlaying.value) await saveNowPlaying({ ...b.nowPlaying, id: resolveId(b.nowPlaying.id, redirects) });
   marks.value = byId;
   follows.value = new Set([...follows.value, ...(b.follows || []).map((f) => f.slug)]);
   spins.value = await local.spins.orderBy('at').reverse().limit(500).toArray();

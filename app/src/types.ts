@@ -47,7 +47,7 @@ export type MarkStatus = 'want' | 'seen' | 'not_interested';
 export interface Mark {
   id: string; // special id
   status: MarkStatus | null;
-  rating?: number; // 1-5
+  rating?: number; // 0.5–5 in half stars
   notes?: string;
   watches: string[]; // YYYY-MM-DD, rewatches allowed
   updatedAt: number;
@@ -62,7 +62,13 @@ export interface SpinEvent {
   id?: number;
   specialId: string;
   at: number;
-  action: 'shown' | 'not_tonight' | 'watch' | 'seen';
+  action: 'shown' | 'not_tonight' | 'watch' | 'seen' | 'queued' | 'want';
+}
+
+/** What you're watching right now (one at a time). */
+export interface NowPlaying {
+  id: string;
+  startedAt: number;
 }
 
 export interface Weights {
@@ -70,6 +76,7 @@ export interface Weights {
   followed: number;
   recent: number;
   skipped: number;
+  seenComedian: number; // a comedian you've already seen a special from
 }
 
 export interface SpinFilters {
@@ -87,10 +94,12 @@ export interface Settings {
   region: string;
   weights: Weights;
   spin: SpinFilters;
+  /** Comedians you've seen whose specials should NOT get the seen-comedian weight. */
+  seenComedianExempt: string[];
   initialized: boolean;
 }
 
-export const DEFAULT_WEIGHTS: Weights = { want: 3, followed: 2, recent: 1.5, skipped: 0.5 };
+export const DEFAULT_WEIGHTS: Weights = { want: 3, followed: 2, recent: 1.5, skipped: 0.5, seenComedian: 1.5 };
 
 export const DEFAULT_SPIN: SpinFilters = {
   pool: 'unseen',
@@ -107,6 +116,7 @@ export const DEFAULT_SETTINGS: Settings = {
   region: 'US',
   weights: DEFAULT_WEIGHTS,
   spin: DEFAULT_SPIN,
+  seenComedianExempt: [],
   initialized: false,
 };
 

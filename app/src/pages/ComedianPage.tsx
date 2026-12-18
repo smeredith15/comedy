@@ -1,6 +1,6 @@
 import { data, follows, marks, toggleFollow } from '../store';
 import { route } from '../router';
-import { Empty, List } from '../components/ui';
+import { Empty, List, SeenComedianToggle } from '../components/ui';
 import { addComedianUrl } from './Settings';
 
 export function ComedianPage() {
@@ -25,6 +25,7 @@ export function ComedianPage() {
           {following ? 'Following' : 'Follow'}
         </button>
       </div>
+      <SeenComedianToggle slugs={[slug]} />
       {!c?.tracked && addComedianUrl([c?.name || slug]) && (
         <p class="card small">
           {c?.name || slug} isn't on the comedian list, so only specials found by chance show up here.{' '}

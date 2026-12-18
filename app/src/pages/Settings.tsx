@@ -3,12 +3,14 @@ import { data, exportBackup, importBackup, persisted, refresh, refreshing, saveS
 import { parseBackup, todayIso } from '../logic';
 import { DEFAULT_WEIGHTS, type Weights } from '../types';
 import { Section } from '../components/ui';
+import { href } from '../router';
 
 const WEIGHT_LABELS: Record<keyof Weights, string> = {
   want: 'On Want to see',
   followed: 'Comedian you follow',
   recent: 'Released in the last 90 days',
   skipped: 'Skipped in an earlier spin',
+  seenComedian: "Comedian you've seen before",
 };
 
 export function repoSlug(): string | null {
@@ -117,7 +119,19 @@ export function Settings() {
             </label>
           ))}
         </div>
-        <button class="link" onClick={() => saveSettings({ ...s, weights: DEFAULT_WEIGHTS })}>Reset to defaults (×3, ×2, ×1.5, ×0.5)</button>
+        <p class="muted small">
+          “Comedian you've seen before” applies to specials by anyone you've seen at least one special from.
+          Above 1 favors comedians you know; below 1 (say 0.5) favors new ones; 1 turns it off. Switch it off for
+          one comedian on their page or a special's page.
+        </p>
+        {(s.seenComedianExempt || []).length > 0 && (
+          <p class="small">Not weighted as seen:{' '}
+            {(s.seenComedianExempt || []).map((slug, i) => (
+              <span key={slug}>{i > 0 && ', '}<a href={href.comedian(slug)}>{db.comedians[slug]?.name || slug}</a></span>
+            ))}
+          </p>
+        )}
+        <button class="link" onClick={() => saveSettings({ ...s, weights: DEFAULT_WEIGHTS })}>Reset to defaults (×3, ×2, ×1.5, ×0.5, ×1.5)</button>
       </Section>
 
       <Section title="Backup">

@@ -1,7 +1,9 @@
 import type { ComponentChildren } from 'preact';
-import { data, getMark, marks, setStatus, settings } from '../store';
+import { addToQueue, data, finishNowPlaying, getMark, marks, nowPlaying, playNow, queue, removeFromQueue, setStatus,
+  settings, specialsById, stopNowPlaying,
+  toggleSeenComedianWeight } from '../store';
 import { href } from '../router';
-import { bestWatch, todayIso } from '../logic';
+import { bestWatch, seenComedians, todayIso } from '../logic';
 import type { MarkStatus, Special } from '../types';
 
 export function formatDate(iso?: string): string {
@@ -70,7 +72,9 @@ export function SpecialRow({ s }: { s: Special }) {
   return (
     <a class="row" href={href.special(s.id)}>
       <div class="row-main">
-        <div class="row-title">{s.title} <StatusBadge id={s.id} /></div>
+        <div class="row-title">{s.title} <StatusBadge id={s.id} /> <RatingBadge id={s.id} />
+          {nowPlaying.value?.id === s.id && <span class="badge badge-playing">Playing</span>}
+          {queue.value.includes(s.id) && <span class="badge badge-queue">Queue</span>}</div>
         <div class="row-sub">
           {s.performers.map((p) => data.value!.comedians[p]?.name || p).join(', ')}
         </div>
@@ -129,5 +133,93 @@ export function List({ items, limit, more }: { items: Special[]; limit?: number;
       {shown.map((s) => <SpecialRow key={s.id} s={s} />)}
       {more && limit && items.length > limit && <a class="more" href={more}>See all {items.length} →</a>}
     </div>
+  );
+}
+
+/** Half-star rating: tap the left half of a star for x.5, the right half for the whole star. */
+export function Stars({ value, onChange }: { value?: number; onChange: (v: number | undefined) => void }) {
+  const v = value || 0;
+  return (
+    <div class="stars" role="radiogroup" aria-label="Rating">
+      {[1, 2, 3, 4, 5].map((n) => {
+        const fill = v >= n ? 100 : v >= n - 0.5 ? 50 : 0;
+        return (
+          <span key={n} class="star" style={{ '--fill': `${fill}%` }}>
+            <span class="star-glyph" aria-hidden="true">★</span>
+            {[n - 0.5, n].map((r) => (
+              <button key={r} type="button" role="radio" class={'half ' + (r === n ? 'right' : 'left')}
+                aria-checked={v === r} aria-label={`${r} star${r === 1 ? '' : 's'}`}
+                onClick={() => onChange(v === r ? undefined : r)} />
+            ))}
+          </span>
+        );
+      })}
+      <span class="rating-num">{v ? `${v} / 5` : 'Not rated'}</span>
+    </div>
+  );
+}
+
+export function RatingBadge({ id }: { id: string }) {
+  const r = marks.value.get(id)?.rating;
+  return r ? <span class="rating-badge" aria-label={`Rated ${r} of 5`}>★ {r}</span> : null;
+}
+
+/** Play now / queue buttons for one special. */
+export function PlayButtons({ s }: { s: Special }) {
+  const playing = nowPlaying.value?.id === s.id;
+  const queued = queue.value.includes(s.id);
+  return (
+    <div class="play-row">
+      <button class={'btn' + (playing ? ' on' : ' primary')} disabled={playing} onClick={() => playNow(s.id)}>
+        {playing ? '▶ Now playing' : '▶ Play now'}
+      </button>
+      <button class={'btn' + (queued ? ' on' : '')} aria-pressed={queued}
+        onClick={() => (queued ? removeFromQueue(s.id) : addToQueue(s.id))}>
+        {queued ? `In queue (#${queue.value.indexOf(s.id) + 1}) · remove` : '+ Add to queue'}
+      </button>
+    </div>
+  );
+}
+
+/** Per-comedian switch for Spin's "comedian you've seen before" weight. Only shown once you've seen them. */
+export function SeenComedianToggle({ slugs }: { slugs: string[] }) {
+  const db = data.value!;
+  const seen = seenComedians(db, marks.value);
+  const weight = settings.value.weights.seenComedian ?? 1;
+  const shown = slugs.filter((p) => seen.has(p));
+  if (!shown.length || weight === 1) return null;
+  const exempt = new Set(settings.value.seenComedianExempt || []);
+  return (
+    <div class="seen-toggles">
+      {shown.map((p) => (
+        <label key={p} class="check small">
+          <input type="checkbox" checked={!exempt.has(p)} onChange={() => toggleSeenComedianWeight(p)} />
+          Spin: weight {db.comedians[p]?.name || p} as a comedian I've seen (×{weight})
+        </label>
+      ))}
+    </div>
+  );
+}
+
+export function NowPlayingCard() {
+  const np = nowPlaying.value;
+  const s = np ? specialsById.value.get(np.id) : undefined;
+  if (!np || !s) return null;
+  const next = queue.value.map((id) => specialsById.value.get(id)).find(Boolean);
+  return (
+    <section class="card now-playing" aria-label="Now playing">
+      <div class="np-label">▶ Now playing</div>
+      <a class="np-title" href={href.special(s.id)}>{s.title}</a>
+      <div class="row-sub">{s.performers.map((p) => data.value!.comedians[p]?.name || p).join(', ')}
+        {runtimeLabel(s) && ` · ${runtimeLabel(s)}`}</div>
+      <div class="np-actions">
+        <WatchButton s={s} />
+        <button class="btn" onClick={() => finishNowPlaying()}>✓ Finished</button>
+        <button class="btn" onClick={() => stopNowPlaying(true)}>Stop, keep in queue</button>
+        <button class="btn" onClick={() => stopNowPlaying(false)}>Stop</button>
+      </div>
+      {next && <p class="muted small">Up next: <a href={href.special(next.id)}>{next.title}</a>{' · '}
+        <button class="link" onClick={async () => { await finishNowPlaying(); await playNow(next.id); }}>Finish and play next</button></p>}
+    </section>
   );
 }

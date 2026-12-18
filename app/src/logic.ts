@@ -1,5 +1,5 @@
 /** Pure logic: filters, availability, Spin weights, redirects, backup. No DOM, no IndexedDB. */
-import type { Db, Mark, PlatformLink, Settings, Special, SpinEvent, SpinFilters, Weights } from './types';
+import type { Db, Mark, NowPlaying, PlatformLink, Settings, Special, SpinEvent, SpinFilters, Weights } from './types';
 import { FREE_KINDS } from './types';
 
 export const DAY = 86_400_000;
@@ -109,6 +109,22 @@ export interface SpinContext {
   spins: SpinEvent[];
   settings: Settings;
   now: number;
+  /** Already lined up: never offered by Spin. */
+  queue?: string[];
+  nowPlaying?: string | null;
+}
+
+function isSeen(m: Mark | undefined): boolean {
+  return !!m && (m.status === 'seen' || m.watches.length > 0);
+}
+
+/** Comedians you've seen at least one special from (whatever the special's status now). */
+export function seenComedians(db: Db, marks: Map<string, Mark>): Set<string> {
+  const out = new Set<string>();
+  for (const s of db.specials) {
+    if (isSeen(marks.get(s.id))) for (const p of s.performers) out.add(p);
+  }
+  return out;
 }
 
 export interface Weighted {
@@ -139,9 +155,14 @@ export function spinPool(ctx: SpinContext, f: SpinFilters = ctx.settings.spin): 
     if (e.action === 'not_tonight' && e.at >= skipCutoff) skipped.set(e.specialId, (skipped.get(e.specialId) || 0) + 1);
   }
   const avoid = f.skipRecentComedianDays ? seenRecently(ctx, f.skipRecentComedianDays) : new Set<string>();
+  const lined = new Set([...(ctx.queue || []), ...(ctx.nowPlaying ? [ctx.nowPlaying] : [])]);
+  const exempt = new Set(ctx.settings.seenComedianExempt || []);
+  const known = [...seenComedians(ctx.db, ctx.marks)].filter((p) => !exempt.has(p));
+  const knownSet = new Set(known);
   const out: Weighted[] = [];
   for (const s of ctx.db.specials) {
     if (!isReleased(s, today)) continue;
+    if (lined.has(s.id)) continue;               // in your queue or playing now
     const m = ctx.marks.get(s.id);
     const status = m?.status ?? null;
     if (status === 'not_interested') continue;
@@ -161,6 +182,11 @@ export function spinPool(ctx: SpinContext, f: SpinFilters = ctx.settings.spin): 
     const why: string[] = [];
     if (status === 'want') { weight *= w.want; why.push('on your Want to see list'); }
     if (s.performers.some((p) => ctx.follows.has(p))) { weight *= w.followed; why.push('a comedian you follow'); }
+    const seenWeight = w.seenComedian ?? 1;
+    if (seenWeight !== 1 && s.performers.some((p) => knownSet.has(p))) {
+      weight *= seenWeight;
+      why.push(seenWeight > 1 ? "a comedian you've seen before" : "you've seen this comedian before");
+    }
     if ((s.release_date || '') >= recentCutoff) { weight *= w.recent; why.push('new in the last 90 days'); }
     if (skipped.has(s.id)) { weight *= w.skipped ** skipped.get(s.id)!; why.push('you skipped it recently'); }
     out.push({ special: s, weight, why });
@@ -219,14 +245,21 @@ export function migrateMarks(marks: Mark[], redirects: Record<string, string>): 
   return { keep: [...out.values()], removed };
 }
 
+/** Half-star ratings: clamp to 0.5–5 in steps of 0.5. */
+export function roundRating(v: number): number {
+  return Math.min(5, Math.max(0.5, Math.round(v * 2) / 2));
+}
+
 export interface Backup {
   app: 'specials-tracker';
-  version: 1;
+  version: 1 | 2;
   exported: string;
   marks: Mark[];
   follows: { slug: string; since: number }[];
   spins: SpinEvent[];
   settings: Settings;
+  queue?: string[];
+  nowPlaying?: NowPlaying | null;
 }
 
 export function parseBackup(text: string): Backup {

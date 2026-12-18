@@ -1,7 +1,7 @@
-import { data, follows } from '../store';
+import { data, follows, nowPlaying, queue, specialsById } from '../store';
 import { addDays, todayIso } from '../logic';
 import { href } from '../router';
-import { Empty, List, Section } from '../components/ui';
+import { Empty, List, NowPlayingCard, Section } from '../components/ui';
 
 export function Home() {
   const db = data.value!;
@@ -17,8 +17,16 @@ export function Home() {
     (s) => s.performers.some((p) => follows.value.has(p)) && (!s.release_date || s.release_date >= halfYear),
   );
 
+  const upNext = queue.value.map((id) => specialsById.value.get(id)).filter((x): x is NonNullable<typeof x> => !!x);
+
   return (
     <div class="page">
+      {nowPlaying.value && <NowPlayingCard />}
+      {upNext.length > 0 && (
+        <Section title="Up next" action={<a href={href.lists('queue')}>Queue ({upNext.length})</a>}>
+          <List items={upNext} limit={3} />
+        </Section>
+      )}
       {db.specials.length === 0 && (
         <div class="card notice">
           <strong>No specials yet.</strong> The database fills in after the first nightly run

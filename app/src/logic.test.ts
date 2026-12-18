@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { browse, EMPTY_BROWSE, mergeMarks, migrateMarks, pick, spinPool, todayIso, type SpinContext } from './logic';
+import { browse, EMPTY_BROWSE, mergeMarks, migrateMarks, pick, roundRating, spinPool, todayIso, type SpinContext } from './logic';
 import type { Db, Mark, Special } from './types';
 import { DEFAULT_SETTINGS } from './types';
 
@@ -86,5 +86,26 @@ describe('browse', () => {
     expect(browse(db, new Map(), { ...EMPTY_BROWSE, includeUpcoming: false }, today)).toHaveLength(3);
     expect(browse(db, new Map(), { ...EMPTY_BROWSE, format: 'half_hour' }, today)).toHaveLength(1);
     expect(browse(db, new Map([mark('a--one', { status: 'seen' })]), { ...EMPTY_BROWSE, unseenOnly: true }, today)).toHaveLength(3);
+  });
+});
+
+describe('queue, now playing and seen-comedian weight', () => {
+  it('never offers what is queued or playing', () => {
+    const ids = spinPool(ctx({ queue: ['a--one'], nowPlaying: 'b--two' })).map((p) => p.special.id);
+    expect(ids).toEqual(['c--three']);
+  });
+
+  it("weights comedians you've seen, unless switched off for that comedian", () => {
+    // Seen a--future? Not released, but it still makes 'a' a comedian you've seen.
+    const marks = new Map([mark('a--future', { status: 'seen', watches: ['2026-02-01'] })]);
+    const w = (s: SpinContext) => Object.fromEntries(spinPool(s).map((p) => [p.special.id, p.weight]));
+    expect(w(ctx({ marks }))['a--one']).toBe(1.5);
+    expect(w(ctx({ marks, settings: { ...DEFAULT_SETTINGS, weights: { ...DEFAULT_SETTINGS.weights, seenComedian: 0.5 } } }))['a--one']).toBe(0.5);
+    expect(w(ctx({ marks, settings: { ...DEFAULT_SETTINGS, seenComedianExempt: ['a'] } }))['a--one']).toBe(1);
+    expect(w(ctx({ marks }))['b--two']).toBe(1);
+  });
+
+  it('rounds ratings to half stars', () => {
+    expect([roundRating(4.4), roundRating(4.5), roundRating(4.76), roundRating(0), roundRating(9)]).toEqual([4.5, 4.5, 5, 0.5, 5]);
   });
 });
