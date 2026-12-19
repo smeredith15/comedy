@@ -640,12 +640,12 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: true
-    resolve_attempted: '2026-11-19'
-    needs_review: 'youtube: no exact channel; closest is The Bugle (UCY9DZKa4SilQC4k9rhS3-5g)'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 84294
     imdb_id: nm2274827
     tmdb_title_search_checked: '2026-12-01'
+    youtube_review: 'youtube: no exact channel; closest is The Bugle (UCY9DZKa4SilQC4k9rhS3-5g)'
+    youtube_attempted: '2026-12-19'
   - slug: angela-barnes
     name: Angela Barnes
     aliases: []
@@ -666,12 +666,13 @@ comedians:
     name: Anjelah Johnson
     aliases: []
     tmdb_id: null
-    youtube_channel_id: null
+    youtube_channel_id: UCYKNWE0oMcAu7MK0KKWTwmg
     followed: false
     tracked: true
-    resolve_attempted: '2026-11-19'
-    needs_review: 'tmdb: no exact match; closest is Anjelah Johnson-Reyes (106934); youtube: no exact channel; closest is Anjelah Johnson-Reyes (UCw4A0C1xVVfGnw7ZVZF0xhQ)'
     tmdb_title_search_checked: '2026-12-01'
+    tmdb_review: 'tmdb: no exact match; closest is Anjelah Johnson-Reyes (106934)'
+    tmdb_attempted: '2026-12-19'
+    youtube_attempted: '2026-12-19'
   - slug: anjelah-johnson-reyes
     name: Anjelah Johnson-Reyes
     aliases: []
@@ -959,12 +960,11 @@ comedians:
     name: Bernie Mac
     aliases: []
     tmdb_id: 1897
-    youtube_channel_id: null
+    youtube_channel_id: UCXtJQwx67FfAaC86n58o8Gg
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is Bernie Mac - Topic (UCHDIFX38Q5yifi8T-IXnguA)'
-    youtube_attempted: '2026-11-19'
+    youtube_attempted: '2026-12-19'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 1897
@@ -1015,7 +1015,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Jay Oakerson (1638417)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-19'
     tmdb_title_search_checked: '2026-12-01'
   - slug: bill-bailey
@@ -1200,15 +1200,14 @@ comedians:
     name: Bobby Lee
     aliases: []
     tmdb_id: 198149
-    youtube_channel_id: null
+    youtube_channel_id: UCeOCsYMX-BiXUyrJpChWcsg
     followed: false
     tracked: true
     flags:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is Bad Friends (UCRBpynZV0b7ww2XMCfC17qg)'
-    youtube_attempted: '2026-11-19'
+    youtube_attempted: '2026-12-19'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 198149
@@ -1223,7 +1222,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bobcat Goldthwait - Topic (UCldENHUiDlMlHzYz_c-vRbg)'
-    youtube_attempted: '2026-11-19'
+    youtube_attempted: '2026-12-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 95024
     imdb_id: nm0001281
@@ -1237,7 +1236,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Bonnie McFarlane - Topic (UCiozIR1JJOcI1C-FgySjajQ)'
-    youtube_attempted: '2026-11-19'
+    youtube_attempted: '2026-12-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1221695
     imdb_id: nm0568796
@@ -1353,7 +1352,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is BrentWeinbach (UCw98-O5dJwfmnZKrblUiTLQ)'
-    youtube_attempted: '2026-11-19'
+    youtube_attempted: '2026-12-19'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 552257
     imdb_id: nm2966054
@@ -1409,7 +1408,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no person found'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-19'
     tmdb_title_search_checked: '2026-12-01'
   - slug: brian-bates
@@ -2987,7 +2986,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Suzy Eddie Izzard (1926)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-22'
     tmdb_title_search_checked: '2026-12-01'
   - slug: eddie-murphy
@@ -3471,7 +3470,7 @@ comedians:
       - looks like a group or band name
     checked: false
     tmdb_review: 'tmdb: no person found'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-22'
     tmdb_title_search_checked: '2026-12-02'
   - slug: gary-gulman
@@ -5382,17 +5381,18 @@ comedians:
   - slug: jonah-ray
     name: Jonah Ray
     aliases: []
-    tmdb_id: null
+    tmdb_id: 6715340
     youtube_channel_id: UCFxpLwVkyyOL5cRIO9MscgA
     followed: false
     tracked: true
     flags:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
-    tmdb_review: 'tmdb: no exact match; closest is Jonah Ray Rodrigues (1350757)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-26'
-    tmdb_title_search_checked: '2026-12-02'
+    tmdb_title_search_checked: '2026-12-19'
+    imdb_lookup: 6715340
+    tmdb_history_checked: '2026-12-19'
   - slug: jonathan-katz
     name: Jonathan Katz
     aliases: []
@@ -6365,7 +6365,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Louis C.K. (52849)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_review: 'youtube: no exact channel; closest is Louis C.K. - Topic (UCEUlUpnbNt6S95RnX9G1jGw)'
     youtube_attempted: '2026-11-27'
     tmdb_title_search_checked: '2026-12-03'
@@ -7393,7 +7393,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Ms. Patty (6201322)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-29'
     tmdb_title_search_checked: '2026-12-03'
   - slug: myq-kaplan
@@ -8190,8 +8190,8 @@ comedians:
     youtube_channel_id: UCdSDjIKhvRBmFRPe4rce6oA
     followed: false
     tracked: true
-    tmdb_review: 'tmdb: no exact match; closest is Rachel MacKall (3495192)'
-    tmdb_attempted: '2026-11-19'
+    tmdb_review: 'tmdb: no exact match; closest is Rachel MacMillan (1053903)'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-30'
     tmdb_title_search_checked: '2026-12-03'
   - slug: rachel-scanlon
@@ -8265,7 +8265,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no person found'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_review: 'youtube: no exact channel; closest is Ralph Barbosa (UCig7yLclHXS2L2tRueSB5Xw)'
     youtube_attempted: '2026-11-30'
     tmdb_title_search_checked: '2026-12-03'
@@ -8476,7 +8476,7 @@ comedians:
     followed: false
     tracked: true
     tmdb_review: 'tmdb: no person found'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_attempted: '2026-11-30'
     tmdb_title_search_checked: '2026-12-03'
   - slug: rick-mercer
@@ -9858,7 +9858,7 @@ comedians:
       - looks like a group or band name
     checked: false
     tmdb_review: 'tmdb: no person found'
-    tmdb_attempted: '2026-11-19'
+    tmdb_attempted: '2026-12-19'
     youtube_review: 'youtube: no exact channel; closest is Sklar Brothers (UCU8S0dJwip8mgp4kUS0BG4g)'
     youtube_attempted: '2026-12-01'
     tmdb_title_search_checked: '2026-12-04'
