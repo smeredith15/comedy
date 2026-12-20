@@ -1511,12 +1511,11 @@ comedians:
     name: Brody Stevens
     aliases: []
     tmdb_id: 142373
-    youtube_channel_id: null
+    youtube_channel_id: UCEHu0RDICHEN0Yf2BpuQX0g
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
-    youtube_review: 'youtube: no exact channel; closest is Brody Scopes (UCa_1_rkTDQ73wOITSItDqng)'
-    youtube_attempted: '2026-11-20'
+    youtube_attempted: '2026-12-20'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 142373
     imdb_id: nm0828290
@@ -1650,7 +1649,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Casey James Salengo - Topic (UCdQVhvUFRzstkxOR02oeutQ)'
-    youtube_attempted: '2026-11-20'
+    youtube_attempted: '2026-12-20'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2600449
     tmdb_title_search_checked: '2026-12-01'
@@ -1836,7 +1835,7 @@ comedians:
     checked: false
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is chrisdcomedy (UCon_vk_hDDMjhecQq-9Dc4Q)'
-    youtube_attempted: '2026-11-20'
+    youtube_attempted: '2026-12-20'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2221185
     imdb_id: nm4023562
@@ -1944,7 +1943,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-12-01'
     youtube_review: 'youtube: no exact channel; closest is Chris Rock - Topic (UCtw2Si4a4YKr69xFNIwaE_g)'
-    youtube_attempted: '2026-11-20'
+    youtube_attempted: '2026-12-20'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 2632
@@ -2021,12 +2020,11 @@ comedians:
     name: Christopher Titus
     aliases: []
     tmdb_id: 80103
-    youtube_channel_id: null
+    youtube_channel_id: UCRzCjfnk-Y2lG5iurAzr35w
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is christophertitustv (UCNUTZU0Xh8Aem_RlYkSSLrQ)'
-    youtube_attempted: '2026-11-20'
+    youtube_attempted: '2026-12-20'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 80103
@@ -6989,6 +6987,13 @@ comedians:
     imdb_lookup: 77297
     imdb_id: nm1829039
     tmdb_title_search_checked: '2026-12-03'
+  - slug: michael-welch
+    name: Michael Welch
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: michelle-buteau
     name: Michelle Buteau
     aliases: []
