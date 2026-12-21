@@ -2361,12 +2361,11 @@ comedians:
     name: Daniel Tosh
     aliases: []
     tmdb_id: 1221694
-    youtube_channel_id: null
+    youtube_channel_id: UCgcNE-IwssKZ1ijv1Kpg0BA
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is tosh show (UCLc1NRldPFA6lI3It3JMBVA)'
-    youtube_attempted: '2026-11-21'
+    youtube_attempted: '2026-12-21'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 1221694
@@ -2635,12 +2634,11 @@ comedians:
     name: Dennis Miller
     aliases: []
     tmdb_id: 18326
-    youtube_channel_id: null
+    youtube_channel_id: UCGah3ch-I7C-18IZnwUlxWw
     followed: false
     tracked: true
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is earl6021 (UCzY8X_NC4_yE-uankRlE-1g)'
-    youtube_attempted: '2026-11-21'
+    youtube_attempted: '2026-12-21'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 18326
@@ -6994,6 +6992,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-21'
   - slug: michelle-buteau
     name: Michelle Buteau
     aliases: []
