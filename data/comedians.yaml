@@ -3585,15 +3585,14 @@ comedians:
     name: George Wallace
     aliases: []
     tmdb_id: 552139
-    youtube_channel_id: null
+    youtube_channel_id: UCZ6Z4QKoid12lp6vcymgy-w
     followed: false
     tracked: true
     flags:
       - name shared with another artist on Pandora (likely a musician)
     checked: false
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is George Wallace TV (UC_3hRmxF1S_Fwok-Bj1q1jQ)'
-    youtube_attempted: '2026-11-23'
+    youtube_attempted: '2026-12-23'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 552139
