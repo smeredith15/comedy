@@ -1343,6 +1343,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-01'
+  - slug: brent-terhune
+    name: Brent Terhune
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: brent-weinbach
     name: Brent Weinbach
     aliases: []
@@ -4818,12 +4825,11 @@ comedians:
     name: Jim Breuer
     aliases: []
     tmdb_id: 57690
-    youtube_channel_id: null
+    youtube_channel_id: UCjX3Trynu59hVhhboCl-n8Q
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
-    youtube_review: "youtube: no exact channel; closest is Jim Breuer's Breuniverse (UCSKahHRdCJatNTZpBFh2Ibw)"
-    youtube_attempted: '2026-11-25'
+    youtube_attempted: '2026-12-25'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 57690
     imdb_id: nm0108028
@@ -5019,7 +5025,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is The Joan Rivers Show: Unboxed (UCECA-pU2M1XmnaWjqNGxdHw)'
-    youtube_attempted: '2026-11-25'
+    youtube_attempted: '2026-12-25'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 14670
     imdb_id: nm0001672
@@ -5349,6 +5355,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-25'
   - slug: jon-richardson
     name: Jon Richardson
     aliases: []
@@ -10526,6 +10533,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-25'
   - slug: yvonne-orji
     name: Yvonne Orji
     aliases: []
