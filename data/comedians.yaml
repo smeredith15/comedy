@@ -6266,7 +6266,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: 'youtube: no exact channel; closest is Lil Rel Howery - Topic (UCYxENBnhD1q8FYMk3PlIpJg)'
-    youtube_attempted: '2026-11-27'
+    youtube_attempted: '2026-12-27'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1488961
     imdb_id: nm2577076
@@ -6375,8 +6375,8 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: no exact match; closest is Louis C.K. (52849)'
     tmdb_attempted: '2026-12-19'
-    youtube_review: 'youtube: no exact channel; closest is Louis C.K. - Topic (UCEUlUpnbNt6S95RnX9G1jGw)'
-    youtube_attempted: '2026-11-27'
+    youtube_review: 'youtube: no exact channel; closest is Louis C.K. (UCf7G_gKaSEn_8xMr-ldZvHA)'
+    youtube_attempted: '2026-12-27'
     tmdb_title_search_checked: '2026-12-03'
   - slug: louis-katz
     name: Louis Katz
