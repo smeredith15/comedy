@@ -7433,8 +7433,8 @@ comedians:
     followed: false
     tracked: true
     tmdb_attempted: '2026-11-19'
-    youtube_review: 'youtube: no exact channel; closest is Couples Therapy Podcast (UCBMhZaDCebGNamziVMIHguw)'
-    youtube_attempted: '2026-11-29'
+    youtube_review: 'youtube: no exact channel; closest is BlacktressComedy (UCh1BLJ3hURuVNJ__OIkDNVA)'
+    youtube_attempted: '2026-12-29'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 1974164
     imdb_id: nm4047115
@@ -7864,7 +7864,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-11-19'
     youtube_review: "youtube: no exact channel; closest is Patrice O'Neal - Topic (UC89U4mXuBUZ_6p58FgdaEkg)"
-    youtube_attempted: '2026-11-29'
+    youtube_attempted: '2026-12-29'
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 543256
     imdb_id: nm1169306
@@ -9490,6 +9490,7 @@ comedians:
     youtube_channel_id: null
     followed: false
     tracked: false
+    tmdb_title_search_checked: '2026-12-29'
   - slug: slade-ham
     name: Slade Ham
     aliases: []
