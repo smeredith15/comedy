@@ -541,6 +541,13 @@ comedians:
     tmdb_history_checked: '2026-11-30'
     imdb_lookup: 2600540
     tmdb_title_search_checked: '2026-12-01'
+  - slug: andrea-marie-comedy
+    name: Andrea Marie Comedy
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: andrea-martin
     name: Andrea Martin
     aliases: []
@@ -3089,6 +3096,13 @@ comedians:
     imdb_lookup: 144227
     imdb_id: nm0324968
     tmdb_title_search_checked: '2026-12-02'
+  - slug: eman-morgan
+    name: Eman Morgan
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: emily-catalano
     name: Emily Catalano
     aliases: []
@@ -8102,7 +8116,7 @@ comedians:
     tracked: true
     tmdb_attempted: '2026-12-01'
     youtube_review: 'youtube: no exact channel; closest is Phyllis Diller - Topic (UCjExUzCVsMj_eTwiGQkTYvw)'
-    youtube_attempted: '2026-11-30'
+    youtube_attempted: '2026-12-30'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 89784
@@ -8243,8 +8257,8 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: 6 people named Rafael Barbosa (3976608, 2602097, 3094278, 4854499, 4895157, 5831295); none has special-shaped credits; picked 4854499'
     tmdb_attempted: '2026-12-01'
-    youtube_review: 'youtube: no exact channel; closest is Ralph Barbosa (UCig7yLclHXS2L2tRueSB5Xw)'
-    youtube_attempted: '2026-11-30'
+    youtube_review: 'youtube: no exact channel; closest is Prof. Rafael Barbosa (UCN_Ay1BNyozXM0R3Tk1jEzQ)'
+    youtube_attempted: '2026-12-30'
     tmdb_history_checked: '2026-11-30'
     tmdb_rescored: true
     imdb_lookup: 4854499
@@ -8282,8 +8296,8 @@ comedians:
     tracked: true
     tmdb_review: 'tmdb: no person found'
     tmdb_attempted: '2026-12-19'
-    youtube_review: 'youtube: no exact channel; closest is Ralph Barbosa (UCig7yLclHXS2L2tRueSB5Xw)'
-    youtube_attempted: '2026-11-30'
+    youtube_review: 'youtube: no exact channel; closest is Formula Bean (UCL12nlxGFK3S0k3Ac2_Iuyw)'
+    youtube_attempted: '2026-12-30'
     tmdb_title_search_checked: '2026-12-03'
   - slug: ralphie-may
     name: Ralphie May
@@ -9011,7 +9025,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     youtube_review: 'youtube: no exact channel; closest is Sam Jay Network (UCSLUq4Z_lsCR8LAnqCVjK0A)'
-    youtube_attempted: '2026-11-30'
+    youtube_attempted: '2026-12-30'
     imdb_lookup: 1859727
     imdb_id: nm7615637
     tmdb_title_search_checked: '2026-12-03'
@@ -9225,7 +9239,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     youtube_review: 'youtube: no exact channel; closest is Best Friends (UC5g5h1SlrrST9y6q-aEBJHg)'
-    youtube_attempted: '2026-11-30'
+    youtube_attempted: '2026-12-30'
     imdb_lookup: 1395348
     imdb_id: nm3550886
     tmdb_title_search_checked: '2026-12-04'
@@ -9374,7 +9388,7 @@ comedians:
     tmdb_attempted: '2026-11-19'
     tmdb_history_checked: '2026-11-30'
     youtube_review: 'youtube: no exact channel; closest is Shalewa Sharpe - Topic (UCeHE2g9vVf1Hg3AuSgn-jhQ)'
-    youtube_attempted: '2026-11-30'
+    youtube_attempted: '2026-12-30'
     imdb_lookup: 2269090
     tmdb_title_search_checked: '2026-12-04'
   - slug: shane-gillis
@@ -9739,6 +9753,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-04'
+  - slug: stuart-foreman
+    name: Stuart Foreman
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: stuart-laws
     name: Stuart Laws
     aliases: []
