@@ -1,16 +1,16 @@
 {
   "counts": {
-    "candidates_pending": 456,
+    "candidates_pending": 464,
     "comedians_tracked": 390,
     "created_this_run": 1,
-    "merged_this_run": 152,
-    "rejected_by_rules_this_run": 4163,
-    "released": 3198,
-    "specials": 3226,
-    "upcoming": 28
+    "merged_this_run": 151,
+    "rejected_by_rules_this_run": 4166,
+    "released": 3203,
+    "specials": 3227,
+    "upcoming": 24
   },
   "imdb_last_run": "2026-12-29",
-  "last_run": "2026-12-31T17:24:11+00:00",
+  "last_run": "2027-01-01T17:37:37+00:00",
   "mode": "nightly",
   "sources": {
     "imdb": {
@@ -24,12 +24,12 @@
       "needs_review": 51,
       "tmdb": 0,
       "tmdb_tried": 0,
-      "youtube": 1,
-      "youtube_tried": 5
+      "youtube": 0,
+      "youtube_tried": 2
     },
     "tmdb": {
-      "items": 48,
-      "seconds": 29.1,
+      "items": 50,
+      "seconds": 11.6,
       "status": "ok",
       "warnings": [
         "tmdb: movie 1171765: HTTP 404 for https://api.themoviedb.org/3/movie/1171765: {\"success\":false,\"status_code\":34,\"status_message\":\"The resource you requested could not be found.\"}"
@@ -39,13 +39,16 @@
       "status": "disabled"
     },
     "wikipedia": {
-      "items": 113,
+      "items": 114,
       "seconds": 0.2,
-      "status": "ok"
+      "status": "ok",
+      "warnings": [
+        "wikipedia: 2027_in_stand-up_comedy: The page you specified doesn't exist."
+      ]
     },
     "youtube_feeds": {
       "items": 4125,
-      "seconds": 61.8,
+      "seconds": 37.2,
       "status": "ok",
       "warnings": [
         "youtube_feeds: UCiYnc7ysI6SokAtHVdGsDgg: HTTP 404 for https://www.youtube.com/feeds/videos.xml: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{ma",
@@ -54,8 +57,8 @@
       ]
     },
     "youtube_search": {
-      "items": 50,
-      "seconds": 1.1,
+      "items": 51,
+      "seconds": 1.2,
       "status": "ok"
     }
   }

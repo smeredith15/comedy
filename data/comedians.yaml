@@ -5823,6 +5823,13 @@ comedians:
     followed: false
     tracked: false
     tmdb_title_search_checked: '2026-12-02'
+  - slug: kevin-bozeman
+    name: Kevin Bozeman
+    aliases: []
+    tmdb_id: null
+    youtube_channel_id: null
+    followed: false
+    tracked: false
   - slug: kevin-brennan
     name: Kevin Brennan
     aliases: []
@@ -10469,7 +10476,7 @@ comedians:
     imdb_lookup: 1402892
     imdb_id: nm0587262
     youtube_review: 'youtube: no exact channel; closest is Will Miles - Topic (UCZgxmvQ9__qogarHViAH3wg)'
-    youtube_attempted: '2026-12-02'
+    youtube_attempted: '2027-01-01'
     tmdb_title_search_checked: '2026-12-04'
   - slug: will-wood
     name: Will Wood
@@ -10533,7 +10540,7 @@ comedians:
     imdb_lookup: 2603651
     imdb_id: nm3347186
     youtube_review: 'youtube: no exact channel; closest is Yamaneika (UChnT0XLJ8dFaMgKlbFNd2XA)'
-    youtube_attempted: '2026-12-02'
+    youtube_attempted: '2027-01-01'
     tmdb_title_search_checked: '2026-12-04'
   - slug: yannis-pappas
     name: Yannis Pappas
